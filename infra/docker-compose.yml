@@ -1,0 +1,42 @@
+# docker compose -f infra/docker-compose.yml --env-file .env up --build     -> http://localhost:8000
+# Vectors are held in memory by the Portfolio server (a few hundred chunks per user), so there is no vector database.
+x-app: &app
+  build: {context: .., dockerfile: infra/docker/Dockerfile}
+  image: gigbid
+  restart: unless-stopped
+  volumes: [data:/app/var]
+  environment: &env
+    APP_ENV: ${APP_ENV:-development}
+    APP_SECRET_KEY: ${APP_SECRET_KEY:?set APP_SECRET_KEY in .env}
+    REVIEWER_EMAIL: ${REVIEWER_EMAIL:-reviewer@gigbid.example}
+    REVIEWER_PASSWORD: ${REVIEWER_PASSWORD:?set REVIEWER_PASSWORD in .env}
+    DATABASE_URL: postgresql+psycopg://gigbid:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@postgres:5432/gigbid
+    REDIS_URL: redis://redis:6379/0
+    MCP_TRANSPORT: http
+    MCP_HOST: 0.0.0.0
+    MCP_SERVICE_TOKEN: ${MCP_SERVICE_TOKEN:?set MCP_SERVICE_TOKEN in .env}
+    GIGSIM_API_TOKEN: ${GIGSIM_API_TOKEN:?set GIGSIM_API_TOKEN in .env}
+    GIGSIM_BASE_URL: http://gigsim:8081
+    MARKETPLACE_MCP_URL: http://marketplace-mcp:8101/mcp
+    PORTFOLIO_MCP_URL: http://portfolio-mcp:8102/mcp
+    WORKSPACE_MCP_URL: http://workspace-mcp:8103/mcp
+    MARKETPLACE_MODE: ${MARKETPLACE_MODE:-gigsim}
+    MODEL_PROFILE: ${MODEL_PROFILE:-offline}
+    OPEN_MODEL_API_KEY: ${OPEN_MODEL_API_KEY:-}
+    OTEL_EXPORTER_OTLP_ENDPOINT: http://phoenix:6006
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment: {POSTGRES_USER: gigbid, POSTGRES_DB: gigbid, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}"}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck: {test: [CMD-SHELL, pg_isready -U gigbid], interval: 3s, retries: 20}
+  redis: {image: redis:7-alpine}
+  phoenix: {image: "arizephoenix/phoenix:latest", ports: ["127.0.0.1:6006:6006"]}
+  gigsim: {<<: *app, command: uvicorn gigsim.app:make --factory --host 0.0.0.0 --port 8081}
+  marketplace-mcp: {<<: *app, command: python -m mcp_servers.marketplace.server --http, depends_on: [gigsim]}
+  portfolio-mcp: {<<: *app, command: python -m mcp_servers.portfolio.server --http}
+  workspace-mcp: {<<: *app, command: python -m mcp_servers.workspace.server --http}
+  api: {<<: *app, ports: ["8000:8000"], depends_on: {postgres: {condition: service_healthy}}}
+  worker: {<<: *app, command: arq worker.main.WorkerSettings, depends_on: {postgres: {condition: service_healthy}, api: {condition: service_started}, redis: {condition: service_started}}}
+  ollama: {image: ollama/ollama, profiles: [open], volumes: ["ollama:/root/.ollama"]}
+volumes: {pg: {}, data: {}, ollama: {}}

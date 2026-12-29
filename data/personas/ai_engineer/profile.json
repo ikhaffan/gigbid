@@ -1,0 +1,23 @@
+{
+ "freelancer_id": "ai_engineer",
+ "display_name": "Alex Morgan (synthetic)",
+ "headline": "AI/ML Engineer",
+ "category": "ai",
+ "skills": [
+  "scikit-learn",
+  "PyTorch",
+  "RAG",
+  "LangGraph",
+  "Pinecone",
+  "Celery",
+  "MLflow",
+  "OpenCV",
+  "time series forecasting",
+  "NLP",
+  "FastAPI",
+  "Docker"
+ ],
+ "hourly_rate_usd": 45,
+ "minimum_project_budget_usd": 300,
+ "weekly_connects_budget": 80
+}

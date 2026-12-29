@@ -1,0 +1,178 @@
+{
+ "scikit-learn": [
+  "classical models on tabular records",
+  "a baseline classifier with cross validation"
+ ],
+ "PyTorch": [
+  "training a neural network from scratch",
+  "a custom deep learning loop on GPUs"
+ ],
+ "RAG": [
+  "a chatbot that answers from our own documents",
+  "question answering grounded in internal files"
+ ],
+ "LangGraph": [
+  "several AI agents that hand work to each other",
+  "a stateful assistant with human sign-off"
+ ],
+ "Pinecone": [
+  "semantic lookup over millions of passages",
+  "a hosted similarity index"
+ ],
+ "Celery": [
+  "background jobs that survive restarts",
+  "a queue of slow tasks processed out of band"
+ ],
+ "MLflow": [
+  "keeping track of experiments and model versions",
+  "a registry so we know which model is live"
+ ],
+ "OpenCV": [
+  "finding objects in camera footage",
+  "cleaning up scanned images before reading them"
+ ],
+ "time series forecasting": [
+  "predicting next month's demand",
+  "estimating future sales per store"
+ ],
+ "NLP": [
+  "sorting customer messages by topic",
+  "pulling names and dates out of free text"
+ ],
+ "FastAPI": [
+  "exposing the model to our app over HTTP",
+  "a small Python web service"
+ ],
+ "Docker": [
+  "shipping it so it runs the same everywhere",
+  "packaging the service for our servers"
+ ],
+ "React": [
+  "a snappy single page front end",
+  "an interactive interface in the browser"
+ ],
+ "Next.js": [
+  "server rendered pages that rank on Google",
+  "a marketing site with fast first load"
+ ],
+ "TypeScript": [
+  "typed front end code we can maintain",
+  "catching bugs before the browser does"
+ ],
+ "Node.js": [
+  "a JavaScript backend",
+  "an event driven API server"
+ ],
+ "PostgreSQL": [
+  "a reliable relational database",
+  "moving our data out of spreadsheets into tables"
+ ],
+ "Stripe": [
+  "taking card payments and subscriptions",
+  "a checkout flow with monthly plans"
+ ],
+ "GraphQL": [
+  "one endpoint where clients ask for the fields they need",
+  "a flexible query layer for mobile and web"
+ ],
+ "Tailwind CSS": [
+  "a clean responsive look",
+  "matching our Figma design on every screen size"
+ ],
+ "Playwright": [
+  "automated checks that click through the site",
+  "end to end browser tests"
+ ],
+ "AWS": [
+  "hosting that scales with traffic",
+  "running it in the cloud with backups"
+ ],
+ "Redis": [
+  "caching slow pages",
+  "keeping sessions fast under load"
+ ],
+ "WebSockets": [
+  "live updates without refreshing",
+  "real time chat between users"
+ ],
+ "SQL": [
+  "pulling numbers out of our warehouse",
+  "joining order and customer tables"
+ ],
+ "dbt": [
+  "tested, documented transformations in the warehouse",
+  "one agreed definition of each metric"
+ ],
+ "Power BI": [
+  "a dashboard our managers open every Monday",
+  "interactive reports inside Microsoft tools"
+ ],
+ "Tableau": [
+  "visual reports executives can filter",
+  "a polished chart workbook"
+ ],
+ "pandas": [
+  "cleaning messy CSV exports",
+  "reshaping spreadsheets with a script"
+ ],
+ "Airflow": [
+  "scheduling nightly data loads",
+  "a pipeline that alerts us when a step fails"
+ ],
+ "Snowflake": [
+  "a cloud warehouse for all our sources",
+  "centralising data from five systems"
+ ],
+ "A/B testing": [
+  "deciding which version of the page is better",
+  "measuring whether the change really worked"
+ ],
+ "Excel": [
+  "tidying up a complicated workbook",
+  "a budget sheet with formulas that do not break"
+ ],
+ "customer segmentation": [
+  "grouping shoppers by behaviour",
+  "finding our most valuable buyers"
+ ],
+ "Google Analytics": [
+  "understanding where visitors come from",
+  "tracking what people do on our site"
+ ],
+ "statistics": [
+  "checking whether a difference is just noise",
+  "confidence intervals on survey results"
+ ],
+ "Unity": [
+  "a mobile game prototype",
+  "3D gameplay scripting"
+ ],
+ "Blender": [
+  "modelling and animating characters",
+  "rendering product visuals"
+ ],
+ "Solidity": [
+  "an audited smart contract",
+  "token logic on chain"
+ ],
+ "SAP ABAP": [
+  "custom reports in our ERP",
+  "legacy enterprise modules"
+ ],
+ "video editing": [
+  "cutting short clips for social media",
+  "colour grading a promo"
+ ],
+ "Swift": [
+  "a native iPhone app",
+  "publishing to the App Store"
+ ],
+ "copywriting": [
+  "persuasive landing page text",
+  "a series of launch emails"
+ ],
+ "WordPress": [
+  "a theme and plugin tweak on our blog",
+  "a small CMS site"
+ ]
+}

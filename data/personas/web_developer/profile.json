@@ -1,0 +1,23 @@
+{
+ "freelancer_id": "web_developer",
+ "display_name": "Sam Rivera (synthetic)",
+ "headline": "Full-Stack Web Developer",
+ "category": "web",
+ "skills": [
+  "React",
+  "Next.js",
+  "TypeScript",
+  "Node.js",
+  "PostgreSQL",
+  "Stripe",
+  "GraphQL",
+  "Tailwind CSS",
+  "Playwright",
+  "AWS",
+  "Redis",
+  "WebSockets"
+ ],
+ "hourly_rate_usd": 40,
+ "minimum_project_budget_usd": 250,
+ "weekly_connects_budget": 80
+}

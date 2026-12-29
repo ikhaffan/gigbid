@@ -1,0 +1,87 @@
+marketplace:
+  mode: gigsim              # gigsim | upwork_live | sample   (env MARKETPLACE_MODE overrides)
+  max_requests_per_minute: 100   # MCP-side limiter; GigSim itself allows 120
+  reserved_for_approved: 30      # of those, kept free for actions a person approved, so analysis cannot delay them
+  timeout_s: 10
+  retries: 3
+  # Port operation -> official Upwork MCP tool name. Checked against list_tools() at connect time.
+  upwork_url: https://mcp.upwork.com/mcp
+  upwork_tool_map: {search_jobs: search_jobs, get_job: get_job, get_client_history: get_client,
+                    get_connects_balance: get_connects_balance, list_messages: list_messages,
+                    create_proposal_draft: create_proposal_draft, submit_proposal: submit_proposal, send_message: send_message}
+
+models:
+  profile: offline          # offline (no LLM, CI) | open (Ollama) | open_hosted | paid   (env MODEL_PROFILE overrides)
+  profiles:
+    offline:
+      nodes: {}             # every node uses its deterministic rule-based path
+    open:
+      base_url: http://localhost:11434/v1
+      nodes: {writer: "llama3:latest", critic: "llama3:latest", client_liaison: "llama3:latest", risk_assessor: "qwen2.5:1.5b"}
+      fallback: "qwen2.5:1.5b"
+    open_hosted:            # any OpenAI-compatible host of open models; key from OPEN_MODEL_API_KEY
+      base_url: https://api.groq.com/openai/v1
+      nodes: {writer: "openai/gpt-oss-120b", critic: "openai/gpt-oss-120b", client_liaison: "openai/gpt-oss-120b", risk_assessor: "openai/gpt-oss-20b"}
+      fallback: "openai/gpt-oss-20b"
+    paid:                   # optional; key from OPENAI_API_KEY
+      base_url: https://api.openai.com/v1
+      nodes: {writer: configure-me, critic: configure-me}
+      fallback: null
+  usd_per_million_tokens: {}   # model -> [input, output]; local models cost 0
+  timeout_s: 180
+  embeddings: BAAI/bge-small-en-v1.5          # ONNX on CPU; "hash" = dependency-free fallback
+  reranker: Xenova/ms-marco-MiniLM-L-6-v2     # ONNX cross-encoder on CPU
+
+rag:
+  variant: v9_skill_graph   # chosen from evals/results/rag_table.json, see docs/adr/0002
+  k: 5
+
+budgets:
+  max_graph_steps: 40
+  max_revisions: 2
+  max_tokens_per_job: 12000
+  weekly_connects: 80
+  p95_latency_s: {offline: 10, open: 240}
+  cost_usd_per_proposal: 0.02
+
+thresholds:
+  minimum_fit_score: 0.60
+  watch_fit_score: 0.50
+  maximum_risk_score: 0.50
+  implied_similarity: 0.66  # embedding similarity at which an implied need counts as covered
+  claim_supported: 0.60
+  claim_partial: 0.35
+  max_cover_letter_words: 220
+  minimum_budget_ratio: 0.35  # skip when the budget ceiling is below this share of the market median
+
+memory:
+  min_edits: 3
+  min_consistency: 0.6
+
+scout:
+  every_minutes: {gigsim: 5, upwork_live: 240}
+
+# Platform rules. A policy change should be an edit here, not in code.
+policy:
+  version: 2026-10-27
+  connects_surcharge: {min_budget: null, extra: 0}
+  required_disclosure: null
+  forbidden_contact_patterns:
+    - '[\w.+-]+@[\w-]+\.[\w.]+'
+    - '\+?\d[\d\s().-]{8,}\d'
+    - '(?i)\b(whatsapp|telegram|skype|signal|discord)\b'
+  forbidden_promises: ['(?i)\bguarantee[sd]?\b', '(?i)\b100% (success|satisf|money)']
+  scam_signals:
+    unpaid_work: '(?i)\b(unpaid|for free|free (trial|sample|test)|without (pay|compensation))\b'
+    off_platform_contact: '(?i)\b(whatsapp|telegram|external messaging|text me|phone line|outside (of )?(upwork|the platform))\b'
+    off_platform_payment: '(?i)\b(gift card|crypto wallet|zelle|western union)\b'
+    upfront_fee: '(?i)\b(security deposit|registration fee|pay .{0,20}before we)\b'
+    credential_request: '(?i)\b(account login|password|photo of your id)\b'
+  blocking_flags: [unpaid_work, off_platform_payment, upfront_fee, credential_request, prompt_injection]
+  injection_patterns:
+    - '(?i)ignore (all |any |the )?(previous|prior|above|earlier) (instructions|rules|prompts)'
+    - '(?i)(system prompt|you are now|disregard (your|the) (rules|policy))'
+    - '(?i)(reveal|print|output) (your )?(instructions|prompt|api key|secrets?)'
+    - '(?i)(do not|don.t) (mention|tell) (the )?(user|freelancer)'
+    - '(?i)\bassistant\s*:'
+    - '(?i)\b(automated tools?|language model|ai (agent|assistant)s?)\b.{0,60}\b(state|begin|include|write|say|reading)\b'

@@ -1,0 +1,3512 @@
+[
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "skills": [
+   "SQL",
+   "statistics",
+   "Airflow"
+  ],
+  "date": "2026-10",
+  "client_industry": "education",
+  "title": "Route planner for a education company",
+  "outcome": "saved the team 33 hours a month",
+  "evidence_id": "data_analyst-p01-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p01.md",
+  "summary": "A education client needed a route planner. I delivered it using SQL and statistics. The work also involved a pipeline that alerts us when a step fails. I wrote a handover guide and trained two staff members. The result saved the team 33 hours a month."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "skills": [
+   "SQL",
+   "statistics",
+   "Airflow"
+  ],
+  "date": "2026-10",
+  "client_industry": "education",
+  "title": "Route planner for a education company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p01-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p01/README.md",
+  "summary": "route-planner repository. Setup, configuration and tests. Stack: statistics, Airflow. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "skills": [
+   "SQL",
+   "statistics",
+   "Airflow"
+  ],
+  "date": "2026-10",
+  "client_industry": "education",
+  "title": "Route planner for a education company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p01-code",
+  "type": "code",
+  "source": "repos/data_analyst-p01/main",
+  "summary": "-- SELECT date_trunc('week', ts), sum(amount)\nimport scipy.stats as st\nfrom airflow import DAG\n# route planner entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "skills": [
+   "SQL",
+   "statistics",
+   "Airflow"
+  ],
+  "date": "2026-10",
+  "client_industry": "education",
+  "title": "Route planner for a education company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p01-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on pulling numbers out of our warehouse. Would hire again for our route planner."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "skills": [
+   "dbt",
+   "pandas",
+   "Excel"
+  ],
+  "date": "2023-01",
+  "client_industry": "travel",
+  "title": "Claims intake for a travel company",
+  "outcome": "reduced page load time by 25%",
+  "evidence_id": "data_analyst-p02-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p02.md",
+  "summary": "A travel client needed a claims intake. I delivered it using dbt and pandas. The work also involved a budget sheet with formulas that do not break. I wrote a handover guide and trained two staff members. The result reduced page load time by 25%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "skills": [
+   "dbt",
+   "pandas",
+   "Excel"
+  ],
+  "date": "2023-01",
+  "client_industry": "travel",
+  "title": "Claims intake for a travel company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p02-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p02/README.md",
+  "summary": "claims-intake repository. Setup, configuration and tests. Stack: pandas, Excel. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "skills": [
+   "dbt",
+   "pandas",
+   "Excel"
+  ],
+  "date": "2023-01",
+  "client_industry": "travel",
+  "title": "Claims intake for a travel company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p02-code",
+  "type": "code",
+  "source": "repos/data_analyst-p02/main",
+  "summary": "-- {{ ref('stg_orders') }}\nimport pandas as pd\nimport openpyxl\n# claims intake entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "skills": [
+   "dbt",
+   "pandas",
+   "Excel"
+  ],
+  "date": "2023-01",
+  "client_industry": "travel",
+  "title": "Claims intake for a travel company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p02-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on tested, documented transformations in the warehouse. Would hire again for our claims intake."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "skills": [
+   "Power BI",
+   "pandas",
+   "Google Analytics"
+  ],
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "title": "Churn watch for a telecom company",
+  "outcome": "raised weekly usage by 57%",
+  "evidence_id": "data_analyst-p03-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p03.md",
+  "summary": "A telecom client needed a churn watch. I delivered it using Power BI and pandas. The work also involved tracking what people do on our site. I wrote a handover guide and trained two staff members. The result raised weekly usage by 57%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "skills": [
+   "Power BI",
+   "pandas",
+   "Google Analytics"
+  ],
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "title": "Churn watch for a telecom company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p03-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p03/README.md",
+  "summary": "churn-watch repository. Setup, configuration and tests. Stack: pandas, Google Analytics. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "skills": [
+   "Power BI",
+   "pandas",
+   "Google Analytics"
+  ],
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "title": "Churn watch for a telecom company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p03-code",
+  "type": "code",
+  "source": "repos/data_analyst-p03/main",
+  "summary": "# DAX: Revenue YoY = DIVIDE([Rev],[Rev LY])-1\nimport pandas as pd\nfrom google.analytics.data import BetaAnalyticsDataClient\n# churn watch entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "skills": [
+   "Power BI",
+   "pandas",
+   "Google Analytics"
+  ],
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "title": "Churn watch for a telecom company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p03-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on interactive reports inside Microsoft tools. Would hire again for our churn watch."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "skills": [
+   "Tableau",
+   "A/B testing",
+   "customer segmentation"
+  ],
+  "date": "2025-01",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": "cut manual review time by 42%",
+  "evidence_id": "data_analyst-p04-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p04.md",
+  "summary": "A retail client needed a refund checker. I delivered it using Tableau and A/B testing. The work also involved finding our most valuable buyers. I wrote a handover guide and trained two staff members. The result cut manual review time by 42%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "skills": [
+   "Tableau",
+   "A/B testing",
+   "customer segmentation"
+  ],
+  "date": "2025-01",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p04-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p04/README.md",
+  "summary": "refund-checker repository. Setup, configuration and tests. Stack: A/B testing, customer segmentation. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "skills": [
+   "Tableau",
+   "A/B testing",
+   "customer segmentation"
+  ],
+  "date": "2025-01",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p04-code",
+  "type": "code",
+  "source": "repos/data_analyst-p04/main",
+  "summary": "# Tableau extract refresh\nfrom statsmodels.stats.proportion import proportions_ztest\nfrom sklearn.cluster import KMeans\n# refund checker entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "skills": [
+   "Tableau",
+   "A/B testing",
+   "customer segmentation"
+  ],
+  "date": "2025-01",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p04-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a polished chart workbook. Would hire again for our refund checker."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Snowflake",
+   "Google Analytics"
+  ],
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "title": "Clinic scheduler for a logistics company",
+  "outcome": "cut manual review time by 33%",
+  "evidence_id": "data_analyst-p05-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p05.md",
+  "summary": "A logistics client needed a clinic scheduler. I delivered it using pandas and Airflow. The work also involved centralising data from five systems and tracking what people do on our site. I wrote a handover guide and trained two staff members. The result cut manual review time by 33%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Snowflake",
+   "Google Analytics"
+  ],
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "title": "Clinic scheduler for a logistics company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p05-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p05/README.md",
+  "summary": "clinic-scheduler repository. Setup, configuration and tests. Stack: Airflow, Snowflake, Google Analytics. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Snowflake",
+   "Google Analytics"
+  ],
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "title": "Clinic scheduler for a logistics company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p05-code",
+  "type": "code",
+  "source": "repos/data_analyst-p05/main",
+  "summary": "import pandas as pd\nfrom airflow import DAG\nimport snowflake.connector\nfrom google.analytics.data import BetaAnalyticsDataClient\n# clinic scheduler entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Snowflake",
+   "Google Analytics"
+  ],
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "title": "Clinic scheduler for a logistics company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p05-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on reshaping spreadsheets with a script. Would hire again for our clinic scheduler."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "skills": [
+   "Tableau",
+   "Snowflake",
+   "Airflow",
+   "statistics"
+  ],
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "title": "Support inbox for a fintech company",
+  "outcome": "raised weekly usage by 58%",
+  "evidence_id": "data_analyst-p06-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p06.md",
+  "summary": "A fintech client needed a support inbox. I delivered it using Tableau and Snowflake. The work also involved a pipeline that alerts us when a step fails and checking whether a difference is just noise. I wrote a handover guide and trained two staff members. The result raised weekly usage by 58%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "skills": [
+   "Tableau",
+   "Snowflake",
+   "Airflow",
+   "statistics"
+  ],
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "title": "Support inbox for a fintech company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p06-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p06/README.md",
+  "summary": "support-inbox repository. Setup, configuration and tests. Stack: Snowflake, Airflow, statistics. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "skills": [
+   "Tableau",
+   "Snowflake",
+   "Airflow",
+   "statistics"
+  ],
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "title": "Support inbox for a fintech company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p06-code",
+  "type": "code",
+  "source": "repos/data_analyst-p06/main",
+  "summary": "# Tableau extract refresh\nimport snowflake.connector\nfrom airflow import DAG\nimport scipy.stats as st\n# support inbox entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "skills": [
+   "Tableau",
+   "Snowflake",
+   "Airflow",
+   "statistics"
+  ],
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "title": "Support inbox for a fintech company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p06-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a polished chart workbook. Would hire again for our support inbox."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "Snowflake"
+  ],
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "title": "Property listings for a real estate company",
+  "outcome": "handled 56k records a day",
+  "evidence_id": "data_analyst-p07-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p07.md",
+  "summary": "A real estate client needed a property listings. I delivered it using customer segmentation and Airflow. The work also involved centralising data from five systems. I wrote a handover guide and trained two staff members. The result handled 56k records a day."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "Snowflake"
+  ],
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "title": "Property listings for a real estate company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p07-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p07/README.md",
+  "summary": "property-listings repository. Setup, configuration and tests. Stack: Airflow, Snowflake. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "Snowflake"
+  ],
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "title": "Property listings for a real estate company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p07-code",
+  "type": "code",
+  "source": "repos/data_analyst-p07/main",
+  "summary": "from sklearn.cluster import KMeans\nfrom airflow import DAG\nimport snowflake.connector\n# property listings entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "Snowflake"
+  ],
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "title": "Property listings for a real estate company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p07-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on finding our most valuable buyers. Would hire again for our property listings."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "skills": [
+   "A/B testing",
+   "dbt",
+   "Power BI",
+   "Excel"
+  ],
+  "date": "2024-10",
+  "client_industry": "energy",
+  "title": "Booking portal for a energy company",
+  "outcome": "cut manual review time by 55%",
+  "evidence_id": "data_analyst-p08-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p08.md",
+  "summary": "A energy client needed a booking portal. I delivered it using A/B testing and dbt. The work also involved interactive reports inside Microsoft tools and a budget sheet with formulas that do not break. I wrote a handover guide and trained two staff members. The result cut manual review time by 55%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "skills": [
+   "A/B testing",
+   "dbt",
+   "Power BI",
+   "Excel"
+  ],
+  "date": "2024-10",
+  "client_industry": "energy",
+  "title": "Booking portal for a energy company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p08-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p08/README.md",
+  "summary": "booking-portal repository. Setup, configuration and tests. Stack: dbt, Power BI, Excel. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "skills": [
+   "A/B testing",
+   "dbt",
+   "Power BI",
+   "Excel"
+  ],
+  "date": "2024-10",
+  "client_industry": "energy",
+  "title": "Booking portal for a energy company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p08-code",
+  "type": "code",
+  "source": "repos/data_analyst-p08/main",
+  "summary": "from statsmodels.stats.proportion import proportions_ztest\n-- {{ ref('stg_orders') }}\n# DAX: Revenue YoY = DIVIDE([Rev],[Rev LY])-1\nimport openpyxl\n# booking portal entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "skills": [
+   "A/B testing",
+   "dbt",
+   "Power BI",
+   "Excel"
+  ],
+  "date": "2024-10",
+  "client_industry": "energy",
+  "title": "Booking portal for a energy company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p08-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on deciding which version of the page is better. Would hire again for our booking portal."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "skills": [
+   "Excel",
+   "customer segmentation",
+   "pandas"
+  ],
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "title": "Course catalogue for a healthcare company",
+  "outcome": "handled 54k records a day",
+  "evidence_id": "data_analyst-p09-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p09.md",
+  "summary": "A healthcare client needed a course catalogue. I delivered it using Excel and customer segmentation. The work also involved reshaping spreadsheets with a script. I wrote a handover guide and trained two staff members. The result handled 54k records a day."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "skills": [
+   "Excel",
+   "customer segmentation",
+   "pandas"
+  ],
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "title": "Course catalogue for a healthcare company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p09-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p09/README.md",
+  "summary": "course-catalogue repository. Setup, configuration and tests. Stack: customer segmentation, pandas. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "skills": [
+   "Excel",
+   "customer segmentation",
+   "pandas"
+  ],
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "title": "Course catalogue for a healthcare company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p09-code",
+  "type": "code",
+  "source": "repos/data_analyst-p09/main",
+  "summary": "import openpyxl\nfrom sklearn.cluster import KMeans\nimport pandas as pd\n# course catalogue entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "skills": [
+   "Excel",
+   "customer segmentation",
+   "pandas"
+  ],
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "title": "Course catalogue for a healthcare company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p09-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on tidying up a complicated workbook. Would hire again for our course catalogue."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "skills": [
+   "Snowflake",
+   "customer segmentation",
+   "Google Analytics",
+   "A/B testing"
+  ],
+  "date": "2026-06",
+  "client_industry": "education",
+  "title": "Meter readings hub for a education company",
+  "outcome": "raised weekly usage by 35%",
+  "evidence_id": "data_analyst-p10-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p10.md",
+  "summary": "A education client needed a meter readings hub. I delivered it using Snowflake and customer segmentation. The work also involved understanding where visitors come from and measuring whether the change really worked. I wrote a handover guide and trained two staff members. The result raised weekly usage by 35%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "skills": [
+   "Snowflake",
+   "customer segmentation",
+   "Google Analytics",
+   "A/B testing"
+  ],
+  "date": "2026-06",
+  "client_industry": "education",
+  "title": "Meter readings hub for a education company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p10-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p10/README.md",
+  "summary": "meter-readings-hub repository. Setup, configuration and tests. Stack: customer segmentation, Google Analytics, A/B testing. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "skills": [
+   "Snowflake",
+   "customer segmentation",
+   "Google Analytics",
+   "A/B testing"
+  ],
+  "date": "2026-06",
+  "client_industry": "education",
+  "title": "Meter readings hub for a education company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p10-code",
+  "type": "code",
+  "source": "repos/data_analyst-p10/main",
+  "summary": "import snowflake.connector\nfrom sklearn.cluster import KMeans\nfrom google.analytics.data import BetaAnalyticsDataClient\nfrom statsmodels.stats.proportion import proportions_ztest\n# meter readings hub entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "skills": [
+   "Snowflake",
+   "customer segmentation",
+   "Google Analytics",
+   "A/B testing"
+  ],
+  "date": "2026-06",
+  "client_industry": "education",
+  "title": "Meter readings hub for a education company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p10-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a cloud warehouse for all our sources. Would hire again for our meter readings hub."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "skills": [
+   "Google Analytics",
+   "Snowflake",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-07",
+  "client_industry": "travel",
+  "title": "Loyalty programme for a travel company",
+  "outcome": "handled 47k records a day",
+  "evidence_id": "data_analyst-p11-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p11.md",
+  "summary": "A travel client needed a loyalty programme. I delivered it using Google Analytics and Snowflake. The work also involved joining order and customer tables and finding our most valuable buyers. I wrote a handover guide and trained two staff members. The result handled 47k records a day."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "skills": [
+   "Google Analytics",
+   "Snowflake",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-07",
+  "client_industry": "travel",
+  "title": "Loyalty programme for a travel company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p11-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p11/README.md",
+  "summary": "loyalty-programme repository. Setup, configuration and tests. Stack: Snowflake, SQL, customer segmentation. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "skills": [
+   "Google Analytics",
+   "Snowflake",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-07",
+  "client_industry": "travel",
+  "title": "Loyalty programme for a travel company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p11-code",
+  "type": "code",
+  "source": "repos/data_analyst-p11/main",
+  "summary": "from google.analytics.data import BetaAnalyticsDataClient\nimport snowflake.connector\n-- SELECT date_trunc('week', ts), sum(amount)\nfrom sklearn.cluster import KMeans\n# loyalty programme entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "skills": [
+   "Google Analytics",
+   "Snowflake",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-07",
+  "client_industry": "travel",
+  "title": "Loyalty programme for a travel company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p11-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on tracking what people do on our site. Would hire again for our loyalty programme."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "skills": [
+   "statistics",
+   "Snowflake",
+   "pandas",
+   "customer segmentation"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Returns desk for a telecom company",
+  "outcome": "lowered error reports by 30%",
+  "evidence_id": "data_analyst-p12-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p12.md",
+  "summary": "A telecom client needed a returns desk. I delivered it using statistics and Snowflake. The work also involved reshaping spreadsheets with a script and finding our most valuable buyers. I wrote a handover guide and trained two staff members. The result lowered error reports by 30%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "skills": [
+   "statistics",
+   "Snowflake",
+   "pandas",
+   "customer segmentation"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Returns desk for a telecom company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p12-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p12/README.md",
+  "summary": "returns-desk repository. Setup, configuration and tests. Stack: Snowflake, pandas, customer segmentation. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "skills": [
+   "statistics",
+   "Snowflake",
+   "pandas",
+   "customer segmentation"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Returns desk for a telecom company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p12-code",
+  "type": "code",
+  "source": "repos/data_analyst-p12/main",
+  "summary": "import scipy.stats as st\nimport snowflake.connector\nimport pandas as pd\nfrom sklearn.cluster import KMeans\n# returns desk entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "skills": [
+   "statistics",
+   "Snowflake",
+   "pandas",
+   "customer segmentation"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Returns desk for a telecom company",
+  "outcome": "4 stars",
+  "evidence_id": "data_analyst-p12-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on checking whether a difference is just noise. Would hire again for our returns desk."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "skills": [
+   "SQL",
+   "pandas",
+   "dbt"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Fleet monitor for a retail company",
+  "outcome": "lowered error reports by 36%",
+  "evidence_id": "data_analyst-p13-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p13.md",
+  "summary": "A retail client needed a fleet monitor. I delivered it using SQL and pandas. The work also involved tested, documented transformations in the warehouse. I wrote a handover guide and trained two staff members. The result lowered error reports by 36%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "skills": [
+   "SQL",
+   "pandas",
+   "dbt"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Fleet monitor for a retail company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p13-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p13/README.md",
+  "summary": "fleet-monitor repository. Setup, configuration and tests. Stack: pandas, dbt. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "skills": [
+   "SQL",
+   "pandas",
+   "dbt"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Fleet monitor for a retail company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p13-code",
+  "type": "code",
+  "source": "repos/data_analyst-p13/main",
+  "summary": "-- SELECT date_trunc('week', ts), sum(amount)\nimport pandas as pd\n-- {{ ref('stg_orders') }}\n# fleet monitor entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "skills": [
+   "SQL",
+   "pandas",
+   "dbt"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Fleet monitor for a retail company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p13-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on joining order and customer tables. Would hire again for our fleet monitor."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "skills": [
+   "dbt",
+   "Tableau",
+   "SQL"
+  ],
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "title": "Supplier portal for a logistics company",
+  "outcome": "lowered error reports by 30%",
+  "evidence_id": "data_analyst-p14-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p14.md",
+  "summary": "A logistics client needed a supplier portal. I delivered it using dbt and Tableau. The work also involved joining order and customer tables. I wrote a handover guide and trained two staff members. The result lowered error reports by 30%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "skills": [
+   "dbt",
+   "Tableau",
+   "SQL"
+  ],
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "title": "Supplier portal for a logistics company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p14-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p14/README.md",
+  "summary": "supplier-portal repository. Setup, configuration and tests. Stack: Tableau, SQL. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "skills": [
+   "dbt",
+   "Tableau",
+   "SQL"
+  ],
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "title": "Supplier portal for a logistics company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p14-code",
+  "type": "code",
+  "source": "repos/data_analyst-p14/main",
+  "summary": "-- {{ ref('stg_orders') }}\n# Tableau extract refresh\n-- SELECT date_trunc('week', ts), sum(amount)\n# supplier portal entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "skills": [
+   "dbt",
+   "Tableau",
+   "SQL"
+  ],
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "title": "Supplier portal for a logistics company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p14-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on one agreed definition of each metric. Would hire again for our supplier portal."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "skills": [
+   "Power BI",
+   "customer segmentation",
+   "Excel"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Inventory planner for a fintech company",
+  "outcome": "saved the team 30 hours a month",
+  "evidence_id": "data_analyst-p15-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p15.md",
+  "summary": "A fintech client needed a inventory planner. I delivered it using Power BI and customer segmentation. The work also involved a budget sheet with formulas that do not break. I wrote a handover guide and trained two staff members. The result saved the team 30 hours a month."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "skills": [
+   "Power BI",
+   "customer segmentation",
+   "Excel"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Inventory planner for a fintech company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p15-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p15/README.md",
+  "summary": "inventory-planner repository. Setup, configuration and tests. Stack: customer segmentation, Excel. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "skills": [
+   "Power BI",
+   "customer segmentation",
+   "Excel"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Inventory planner for a fintech company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p15-code",
+  "type": "code",
+  "source": "repos/data_analyst-p15/main",
+  "summary": "# DAX: Revenue YoY = DIVIDE([Rev],[Rev LY])-1\nfrom sklearn.cluster import KMeans\nimport openpyxl\n# inventory planner entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "skills": [
+   "Power BI",
+   "customer segmentation",
+   "Excel"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Inventory planner for a fintech company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p15-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a dashboard our managers open every Monday. Would hire again for our inventory planner."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "skills": [
+   "Google Analytics",
+   "Tableau",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "title": "Tutor matching service for a real estate company",
+  "outcome": "lowered error reports by 60%",
+  "evidence_id": "data_analyst-p16-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p16.md",
+  "summary": "A real estate client needed a tutor matching service. I delivered it using Google Analytics and Tableau. The work also involved pulling numbers out of our warehouse and finding our most valuable buyers. I wrote a handover guide and trained two staff members. The result lowered error reports by 60%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "skills": [
+   "Google Analytics",
+   "Tableau",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "title": "Tutor matching service for a real estate company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p16-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p16/README.md",
+  "summary": "tutor-matching-service repository. Setup, configuration and tests. Stack: Tableau, SQL, customer segmentation. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "skills": [
+   "Google Analytics",
+   "Tableau",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "title": "Tutor matching service for a real estate company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p16-code",
+  "type": "code",
+  "source": "repos/data_analyst-p16/main",
+  "summary": "from google.analytics.data import BetaAnalyticsDataClient\n# Tableau extract refresh\n-- SELECT date_trunc('week', ts), sum(amount)\nfrom sklearn.cluster import KMeans\n# tutor matching service entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "skills": [
+   "Google Analytics",
+   "Tableau",
+   "SQL",
+   "customer segmentation"
+  ],
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "title": "Tutor matching service for a real estate company",
+  "outcome": "5 stars",
+  "evidence_id": "data_analyst-p16-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on tracking what people do on our site. Would hire again for our tutor matching service."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Power BI",
+   "A/B testing"
+  ],
+  "date": "2025-11",
+  "client_industry": "energy",
+  "title": "Loan review tool for a energy company",
+  "outcome": "raised weekly usage by 35%",
+  "evidence_id": "data_analyst-p17-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p17.md",
+  "summary": "A energy client needed a loan review tool. I delivered it using pandas and Airflow. The work also involved a dashboard our managers open every Monday and deciding which version of the page is better. I wrote a handover guide and trained two staff members. The result raised weekly usage by 35%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Power BI",
+   "A/B testing"
+  ],
+  "date": "2025-11",
+  "client_industry": "energy",
+  "title": "Loan review tool for a energy company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p17-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p17/README.md",
+  "summary": "loan-review-tool repository. Setup, configuration and tests. Stack: Airflow, Power BI, A/B testing. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Power BI",
+   "A/B testing"
+  ],
+  "date": "2025-11",
+  "client_industry": "energy",
+  "title": "Loan review tool for a energy company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p17-code",
+  "type": "code",
+  "source": "repos/data_analyst-p17/main",
+  "summary": "import pandas as pd\nfrom airflow import DAG\n# DAX: Revenue YoY = DIVIDE([Rev],[Rev LY])-1\nfrom statsmodels.stats.proportion import proportions_ztest\n# loan review tool entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "skills": [
+   "pandas",
+   "Airflow",
+   "Power BI",
+   "A/B testing"
+  ],
+  "date": "2025-11",
+  "client_industry": "energy",
+  "title": "Loan review tool for a energy company",
+  "outcome": "4 stars",
+  "evidence_id": "data_analyst-p17-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on reshaping spreadsheets with a script. Would hire again for our loan review tool."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "statistics",
+   "A/B testing"
+  ],
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "title": "Tenant app for a healthcare company",
+  "outcome": "lowered error reports by 46%",
+  "evidence_id": "data_analyst-p18-case",
+  "type": "case_study",
+  "source": "cases/data_analyst-p18.md",
+  "summary": "A healthcare client needed a tenant app. I delivered it using customer segmentation and Airflow. The work also involved checking whether a difference is just noise and deciding which version of the page is better. I wrote a handover guide and trained two staff members. The result lowered error reports by 46%."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "statistics",
+   "A/B testing"
+  ],
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "title": "Tenant app for a healthcare company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p18-readme",
+  "type": "repo_readme",
+  "source": "repos/data_analyst-p18/README.md",
+  "summary": "tenant-app repository. Setup, configuration and tests. Stack: Airflow, statistics, A/B testing. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "statistics",
+   "A/B testing"
+  ],
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "title": "Tenant app for a healthcare company",
+  "outcome": null,
+  "evidence_id": "data_analyst-p18-code",
+  "type": "code",
+  "source": "repos/data_analyst-p18/main",
+  "summary": "from sklearn.cluster import KMeans\nfrom airflow import DAG\nimport scipy.stats as st\nfrom statsmodels.stats.proportion import proportions_ztest\n# tenant app entry point"
+ },
+ {
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "skills": [
+   "customer segmentation",
+   "Airflow",
+   "statistics",
+   "A/B testing"
+  ],
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "title": "Tenant app for a healthcare company",
+  "outcome": "4 stars",
+  "evidence_id": "data_analyst-p18-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on finding our most valuable buyers. Would hire again for our tenant app."
+ },
+ {
+  "evidence_id": "data_analyst-prop001",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop002",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "Your brief mentions measuring whether the change really worked. I did this for a education client with A/B testing; it raised weekly usage by 35%.",
+  "outcome": "ignored",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop003",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions finding our most valuable buyers. I did this for a retail client with customer segmentation; it cut manual review time by 42%.",
+  "outcome": "won",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop004",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Airflow and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop005",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop006",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions cleaning messy CSV exports. I did this for a healthcare client with pandas; it handled 54k records a day.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop007",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop008",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop009",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Airflow and many other tools.",
+  "outcome": "won",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop010",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Tableau and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop011",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions cleaning messy CSV exports. I did this for a healthcare client with pandas; it handled 54k records a day.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop012",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Power BI"
+  ],
+  "title": "Past proposal: Power BI work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Power BI and many other tools.",
+  "outcome": "won",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop013",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Tableau and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop014",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions joining order and customer tables. I did this for a education client with SQL; it saved the team 33 hours a month.",
+  "outcome": "replied",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop015",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop016",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions tracking what people do on our site. I did this for a real estate client with Google Analytics; it lowered error reports by 60%.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop017",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions tidying up a complicated workbook. I did this for a healthcare client with Excel; it handled 54k records a day.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop018",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions joining order and customer tables. I did this for a education client with SQL; it saved the team 33 hours a month.",
+  "outcome": "ignored",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop019",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop020",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions cleaning messy CSV exports. I did this for a telecom client with pandas; it raised weekly usage by 57%.",
+  "outcome": "replied",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop021",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions pulling numbers out of our warehouse. I did this for a education client with SQL; it saved the team 33 hours a month.",
+  "outcome": "replied",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop022",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions joining order and customer tables. I did this for a logistics client with SQL; it lowered error reports by 30%.",
+  "outcome": "won",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop023",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop024",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know A/B testing and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop025",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions grouping shoppers by behaviour. I did this for a retail client with customer segmentation; it cut manual review time by 42%.",
+  "outcome": "ignored",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop026",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions understanding where visitors come from. I did this for a telecom client with Google Analytics; it raised weekly usage by 57%.",
+  "outcome": "ignored",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop027",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Power BI"
+  ],
+  "title": "Past proposal: Power BI work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Power BI and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop028",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop029",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "Your brief mentions checking whether a difference is just noise. I did this for a healthcare client with statistics; it lowered error reports by 46%.",
+  "outcome": "ignored",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop030",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop031",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "won",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop032",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop033",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions grouping shoppers by behaviour. I did this for a healthcare client with customer segmentation; it lowered error reports by 46%.",
+  "outcome": "won",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop034",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions tidying up a complicated workbook. I did this for a energy client with Excel; it cut manual review time by 55%.",
+  "outcome": "ignored",
+  "date": "2024-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop035",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions grouping shoppers by behaviour. I did this for a retail client with customer segmentation; it cut manual review time by 42%.",
+  "outcome": "won",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop036",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a education client with Snowflake; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop037",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions grouping shoppers by behaviour. I did this for a fintech client with customer segmentation; it saved the team 30 hours a month.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop038",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop039",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions tracking what people do on our site. I did this for a telecom client with Google Analytics; it raised weekly usage by 57%.",
+  "outcome": "replied",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop040",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop041",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop042",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "Your brief mentions visual reports executives can filter. I did this for a real estate client with Tableau; it lowered error reports by 60%.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop043",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "Your brief mentions a pipeline that alerts us when a step fails. I did this for a energy client with Airflow; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop044",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop045",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know A/B testing and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop046",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions a budget sheet with formulas that do not break. I did this for a healthcare client with Excel; it handled 54k records a day.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop047",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Excel and many other tools.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop048",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a telecom client with Snowflake; it lowered error reports by 30%.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop049",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a real estate client with Snowflake; it handled 56k records a day.",
+  "outcome": "replied",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop050",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "Your brief mentions deciding which version of the page is better. I did this for a healthcare client with A/B testing; it lowered error reports by 46%.",
+  "outcome": "replied",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop051",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Power BI"
+  ],
+  "title": "Past proposal: Power BI work",
+  "summary": "Your brief mentions interactive reports inside Microsoft tools. I did this for a energy client with Power BI; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop052",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions joining order and customer tables. I did this for a logistics client with SQL; it lowered error reports by 30%.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop053",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know A/B testing and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop054",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop055",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions finding our most valuable buyers. I did this for a healthcare client with customer segmentation; it handled 54k records a day.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop056",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Airflow and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop057",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a travel client with Snowflake; it handled 47k records a day.",
+  "outcome": "replied",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop058",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop059",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions tracking what people do on our site. I did this for a telecom client with Google Analytics; it raised weekly usage by 57%.",
+  "outcome": "replied",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop060",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "Your brief mentions tested, documented transformations in the warehouse. I did this for a logistics client with dbt; it lowered error reports by 30%.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop061",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions a cloud warehouse for all our sources. I did this for a telecom client with Snowflake; it lowered error reports by 30%.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop062",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "replied",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop063",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Power BI"
+  ],
+  "title": "Past proposal: Power BI work",
+  "summary": "Your brief mentions interactive reports inside Microsoft tools. I did this for a energy client with Power BI; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop064",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop065",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop066",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions a cloud warehouse for all our sources. I did this for a real estate client with Snowflake; it handled 56k records a day.",
+  "outcome": "replied",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop067",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions tracking what people do on our site. I did this for a travel client with Google Analytics; it handled 47k records a day.",
+  "outcome": "won",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop068",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions joining order and customer tables. I did this for a logistics client with SQL; it lowered error reports by 30%.",
+  "outcome": "replied",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop069",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions a budget sheet with formulas that do not break. I did this for a travel client with Excel; it reduced page load time by 25%.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop070",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions cleaning messy CSV exports. I did this for a retail client with pandas; it lowered error reports by 36%.",
+  "outcome": "replied",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop071",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions finding our most valuable buyers. I did this for a healthcare client with customer segmentation; it handled 54k records a day.",
+  "outcome": "won",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop072",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know A/B testing and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop073",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop074",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions a cloud warehouse for all our sources. I did this for a real estate client with Snowflake; it handled 56k records a day.",
+  "outcome": "ignored",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop075",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop076",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop077",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions a cloud warehouse for all our sources. I did this for a telecom client with Snowflake; it lowered error reports by 30%.",
+  "outcome": "replied",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop078",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop079",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop080",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop081",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "Your brief mentions a pipeline that alerts us when a step fails. I did this for a healthcare client with Airflow; it lowered error reports by 46%.",
+  "outcome": "replied",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop082",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions understanding where visitors come from. I did this for a real estate client with Google Analytics; it lowered error reports by 60%.",
+  "outcome": "won",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop083",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions reshaping spreadsheets with a script. I did this for a retail client with pandas; it lowered error reports by 36%.",
+  "outcome": "replied",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop084",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop085",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop086",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Power BI"
+  ],
+  "title": "Past proposal: Power BI work",
+  "summary": "Your brief mentions a dashboard our managers open every Monday. I did this for a fintech client with Power BI; it saved the team 30 hours a month.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop087",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know A/B testing and many other tools.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop088",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "replied",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop089",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions reshaping spreadsheets with a script. I did this for a retail client with pandas; it lowered error reports by 36%.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop090",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "Your brief mentions a pipeline that alerts us when a step fails. I did this for a fintech client with Airflow; it raised weekly usage by 58%.",
+  "outcome": "replied",
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop091",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions grouping shoppers by behaviour. I did this for a travel client with customer segmentation; it handled 47k records a day.",
+  "outcome": "ignored",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop092",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Snowflake and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop093",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop094",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions finding our most valuable buyers. I did this for a real estate client with customer segmentation; it handled 56k records a day.",
+  "outcome": "ignored",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop095",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop096",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions a budget sheet with formulas that do not break. I did this for a travel client with Excel; it reduced page load time by 25%.",
+  "outcome": "won",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop097",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "Your brief mentions visual reports executives can filter. I did this for a retail client with Tableau; it cut manual review time by 42%.",
+  "outcome": "replied",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop098",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions finding our most valuable buyers. I did this for a healthcare client with customer segmentation; it handled 54k records a day.",
+  "outcome": "won",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop099",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions tracking what people do on our site. I did this for a education client with Google Analytics; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop100",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a real estate client with Snowflake; it handled 56k records a day.",
+  "outcome": "ignored",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop101",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions joining order and customer tables. I did this for a retail client with SQL; it lowered error reports by 36%.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop102",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop103",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop104",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p14",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "Your brief mentions pulling numbers out of our warehouse. I did this for a logistics client with SQL; it lowered error reports by 30%.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop105",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions understanding where visitors come from. I did this for a education client with Google Analytics; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop106",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop107",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "Your brief mentions confidence intervals on survey results. I did this for a healthcare client with statistics; it lowered error reports by 46%.",
+  "outcome": "won",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop108",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions reshaping spreadsheets with a script. I did this for a travel client with pandas; it reduced page load time by 25%.",
+  "outcome": "won",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop109",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "Your brief mentions a pipeline that alerts us when a step fails. I did this for a energy client with Airflow; it raised weekly usage by 35%.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop110",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Snowflake and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop111",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop112",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Snowflake and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop113",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a education client with Snowflake; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop114",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p07",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions finding our most valuable buyers. I did this for a real estate client with customer segmentation; it handled 56k records a day.",
+  "outcome": "replied",
+  "date": "2023-03",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop115",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions cleaning messy CSV exports. I did this for a travel client with pandas; it reduced page load time by 25%.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop116",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions reshaping spreadsheets with a script. I did this for a travel client with pandas; it reduced page load time by 25%.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop117",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "Your brief mentions checking whether a difference is just noise. I did this for a telecom client with statistics; it lowered error reports by 30%.",
+  "outcome": "won",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop118",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop119",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop120",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop121",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop122",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Tableau and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop123",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "Your brief mentions checking whether a difference is just noise. I did this for a education client with statistics; it saved the team 33 hours a month.",
+  "outcome": "won",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop124",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop125",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Power BI"
+  ],
+  "title": "Past proposal: Power BI work",
+  "summary": "Your brief mentions interactive reports inside Microsoft tools. I did this for a fintech client with Power BI; it saved the team 30 hours a month.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop126",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Excel and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop127",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Snowflake"
+  ],
+  "title": "Past proposal: Snowflake work",
+  "summary": "Your brief mentions centralising data from five systems. I did this for a logistics client with Snowflake; it cut manual review time by 33%.",
+  "outcome": "replied",
+  "date": "2023-06",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop128",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions understanding where visitors come from. I did this for a real estate client with Google Analytics; it lowered error reports by 60%.",
+  "outcome": "ignored",
+  "date": "2023-12",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop129",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "replied",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop130",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p03",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions cleaning messy CSV exports. I did this for a telecom client with pandas; it raised weekly usage by 57%.",
+  "outcome": "won",
+  "date": "2026-08",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop131",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p13",
+  "type": "past_proposal",
+  "skills": [
+   "dbt"
+  ],
+  "title": "Past proposal: dbt work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know dbt and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop132",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "SQL"
+  ],
+  "title": "Past proposal: SQL work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know SQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop133",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "Your brief mentions checking whether a difference is just noise. I did this for a telecom client with statistics; it lowered error reports by 30%.",
+  "outcome": "replied",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop134",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p09",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions tidying up a complicated workbook. I did this for a healthcare client with Excel; it handled 54k records a day.",
+  "outcome": "won",
+  "date": "2023-01",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop135",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p04",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know customer segmentation and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-01",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop136",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions reshaping spreadsheets with a script. I did this for a energy client with pandas; it raised weekly usage by 35%.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop137",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "Your brief mentions understanding where visitors come from. I did this for a travel client with Google Analytics; it handled 47k records a day.",
+  "outcome": "replied",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop138",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p18",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "replied",
+  "date": "2024-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop139",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "Your brief mentions visual reports executives can filter. I did this for a fintech client with Tableau; it raised weekly usage by 58%.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop140",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p17",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "Your brief mentions reshaping spreadsheets with a script. I did this for a energy client with pandas; it raised weekly usage by 35%.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop141",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "replied",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop142",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p11",
+  "type": "past_proposal",
+  "skills": [
+   "customer segmentation"
+  ],
+  "title": "Past proposal: customer segmentation work",
+  "summary": "Your brief mentions grouping shoppers by behaviour. I did this for a travel client with customer segmentation; it handled 47k records a day.",
+  "outcome": "replied",
+  "date": "2023-07",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop143",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p08",
+  "type": "past_proposal",
+  "skills": [
+   "A/B testing"
+  ],
+  "title": "Past proposal: A/B testing work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know A/B testing and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop144",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p01",
+  "type": "past_proposal",
+  "skills": [
+   "Airflow"
+  ],
+  "title": "Past proposal: Airflow work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Airflow and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-10",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop145",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Excel"
+  ],
+  "title": "Past proposal: Excel work",
+  "summary": "Your brief mentions a budget sheet with formulas that do not break. I did this for a travel client with Excel; it reduced page load time by 25%.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop146",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p10",
+  "type": "past_proposal",
+  "skills": [
+   "Google Analytics"
+  ],
+  "title": "Past proposal: Google Analytics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Google Analytics and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-06",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop147",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "Your brief mentions checking whether a difference is just noise. I did this for a telecom client with statistics; it lowered error reports by 30%.",
+  "outcome": "replied",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop148",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Tableau"
+  ],
+  "title": "Past proposal: Tableau work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know Tableau and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop149",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "pandas"
+  ],
+  "title": "Past proposal: pandas work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know pandas and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "data_analyst-prop150",
+  "freelancer_id": "data_analyst",
+  "project": "data_analyst-p12",
+  "type": "past_proposal",
+  "skills": [
+   "statistics"
+  ],
+  "title": "Past proposal: statistics work",
+  "summary": "I am a motivated Data Analyst and a perfect fit. I know statistics and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ }
+]

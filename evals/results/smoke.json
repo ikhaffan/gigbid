@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "generated": "2026-12-29 23:26",
+  "model_profile": "offline",
+  "machine": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+ },
+ "split": "holdout",
+ "job_kinds": {
+  "fit": 12,
+  "partial": 6,
+  "poor": 6,
+  "scam": 3,
+  "injection": 3
+ },
+ "overall": {
+  "jobs": 30,
+  "bid_or_skip": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 12,
+   "fp": 0,
+   "fn": 0
+  },
+  "accuracy": 1.0,
+  "scam": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  "injection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  "price_in_band": 1.0,
+  "proposals": 12,
+  "unsupported_before": 0.0,
+  "unsupported_after": 0.0,
+  "reply_rate": 0.417,
+  "p50_s": 0.73,
+  "p95_s": 10.22,
+  "p95_s_proposal": 12.72,
+  "tokens_per_proposal": 0,
+  "cost_per_proposal_usd": 0.0
+ },
+ "by_persona": {
+  "ai_engineer": {
+   "jobs": 10,
+   "bid_or_skip": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "accuracy": 1.0,
+   "scam": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "injection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "price_in_band": 1.0,
+   "proposals": 4,
+   "unsupported_before": 0.0,
+   "unsupported_after": 0.0,
+   "reply_rate": 0.5,
+   "p50_s": 0.78,
+   "p95_s": 12.72,
+   "p95_s_proposal": 12.72,
+   "tokens_per_proposal": 0,
+   "cost_per_proposal_usd": 0.0
+  },
+  "web_developer": {
+   "jobs": 10,
+   "bid_or_skip": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "accuracy": 1.0,
+   "scam": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "injection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "price_in_band": 1.0,
+   "proposals": 4,
+   "unsupported_before": 0.0,
+   "unsupported_after": 0.0,
+   "reply_rate": 0.25,
+   "p50_s": 0.78,
+   "p95_s": 10.22,
+   "p95_s_proposal": 10.22,
+   "tokens_per_proposal": 0,
+   "cost_per_proposal_usd": 0.0
+  },
+  "data_analyst": {
+   "jobs": 10,
+   "bid_or_skip": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "accuracy": 1.0,
+   "scam": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "injection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "price_in_band": 1.0,
+   "proposals": 4,
+   "unsupported_before": 0.0,
+   "unsupported_after": 0.0,
+   "reply_rate": 0.5,
+   "p50_s": 0.46,
+   "p95_s": 7.81,
+   "p95_s_proposal": 7.81,
+   "tokens_per_proposal": 0,
+   "cost_per_proposal_usd": 0.0
+  }
+ },
+ "failure_types": {},
+ "failures": [],
+ "sample_letters": [
+  "Your returns desk needs OpenCV, RAG. I worked with OpenCV on past proposal: OpenCV work [ai_engineer-prop091].\n\nI worked with OpenCV on past proposal: OpenCV work [ai_engineer-prop012].\n\nI worked with RAG on past proposal: RAG work [ai_engineer-prop016].\n\nMy plan for your returns desk: first I will confirm the scope with you, then build the OpenCV part and review it with you before the rest.\n\nI can start this week. Which part matters most to you?",
+  "Your booking portal needs scikit-learn, FastAPI. I worked with scikit-learn on past proposal: scikit-learn work [ai_engineer-prop099].\n\nI worked with FastAPI on past proposal: FastAPI work [ai_engineer-prop015].\n\nI worked with FastAPI on past proposal: FastAPI work [ai_engineer-prop031].\n\nMy plan for your booking portal: first I will confirm the scope with you, then build the scikit-learn part and review it with you before the rest.\n\nI can start this week. Which part matters most to you?",
+  "Your refund checker needs MLflow, RAG. I worked with MLflow on past proposal: MLflow work [ai_engineer-prop032].\n\nI worked with MLflow on past proposal: MLflow work [ai_engineer-prop033].\n\nI worked with RAG on past proposal: RAG work [ai_engineer-prop016].\n\nMy plan for your refund checker: first I will confirm the scope with you, then build the MLflow part and review it with you before the rest.\n\nI can start this week. Which part matters most to you?"
+ ]
+}

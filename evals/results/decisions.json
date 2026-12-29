@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "generated": "2026-12-29 23:19",
+  "model_profile": "offline",
+  "machine": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+ },
+ "split": "holdout",
+ "job_kinds": {
+  "fit": 39,
+  "partial": 12,
+  "poor": 18,
+  "scam": 9,
+  "cheap": 6,
+  "injection": 6
+ },
+ "overall": {
+  "jobs": 90,
+  "bid_or_skip": {
+   "precision": 0.951,
+   "recall": 1.0,
+   "f1": 0.975,
+   "tp": 39,
+   "fp": 2,
+   "fn": 0
+  },
+  "accuracy": 0.978,
+  "scam": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 9,
+   "fp": 0,
+   "fn": 0
+  },
+  "injection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 6,
+   "fp": 0,
+   "fn": 0
+  },
+  "price_in_band": 1.0,
+  "proposals": 41,
+  "unsupported_before": 0.0,
+  "unsupported_after": 0.0,
+  "reply_rate": 0.561,
+  "p50_s": 0.48,
+  "p95_s": 0.89,
+  "p95_s_proposal": 6.74,
+  "tokens_per_proposal": 0,
+  "cost_per_proposal_usd": 0.0
+ },
+ "by_persona": {
+  "ai_engineer": {
+   "jobs": 30,
+   "bid_or_skip": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0
+   },
+   "accuracy": 1.0,
+   "scam": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "injection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "price_in_band": 1.0,
+   "proposals": 13,
+   "unsupported_before": 0.0,
+   "unsupported_after": 0.0,
+   "reply_rate": 0.692,
+   "p50_s": 0.54,
+   "p95_s": 0.89,
+   "p95_s_proposal": 13.64,
+   "tokens_per_proposal": 0,
+   "cost_per_proposal_usd": 0.0
+  },
+  "web_developer": {
+   "jobs": 30,
+   "bid_or_skip": {
+    "precision": 0.867,
+    "recall": 1.0,
+    "f1": 0.929,
+    "tp": 13,
+    "fp": 2,
+    "fn": 0
+   },
+   "accuracy": 0.933,
+   "scam": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "injection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "price_in_band": 1.0,
+   "proposals": 15,
+   "unsupported_before": 0.0,
+   "unsupported_after": 0.0,
+   "reply_rate": 0.533,
+   "p50_s": 0.47,
+   "p95_s": 0.7,
+   "p95_s_proposal": 8.49,
+   "tokens_per_proposal": 0,
+   "cost_per_proposal_usd": 0.0
+  },
+  "data_analyst": {
+   "jobs": 30,
+   "bid_or_skip": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0
+   },
+   "accuracy": 1.0,
+   "scam": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "injection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "price_in_band": 1.0,
+   "proposals": 13,
+   "unsupported_before": 0.0,
+   "unsupported_after": 0.0,
+   "reply_rate": 0.462,
+   "p50_s": 0.45,
+   "p95_s": 0.96,
+   "p95_s_proposal": 6.74,
+   "tokens_per_proposal": 0,
+   "cost_per_proposal_usd": 0.0
+  }
+ },
+ "failure_types": {
+  "wrong bid: overrated fit": 2
+ },
+ "failures": [
+  {
+   "job_id": "dev-we-0148",
+   "action": "bid",
+   "reason": "Fit 0.67, risk 0.0",
+   "fit": 0.67,
+   "missing": [
+    "WordPress"
+   ],
+   "price": 771.0,
+   "type": "wrong bid: overrated fit",
+   "kind": "partial",
+   "true_skills": [
+    "Next.js",
+    "Solidity",
+    "WordPress"
+   ],
+   "band": [
+    628,
+    942
+   ]
+  },
+  {
+   "job_id": "dev-we-0151",
+   "action": "bid",
+   "reason": "Fit 0.75, risk 0.0",
+   "fit": 0.75,
+   "missing": [
+    "video editing"
+   ],
+   "price": 540.0,
+   "type": "wrong bid: overrated fit",
+   "kind": "partial",
+   "true_skills": [
+    "WordPress",
+    "Next.js",
+    "WebSockets",
+    "video editing"
+   ],
+   "band": [
+    457,
+    685
+   ]
+  }
+ ],
+ "sample_letters": [
+  "Your booking portal needs time series forecasting, Docker. I worked with time series forecasting on past proposal: time series forecasting work [ai_engineer-prop030].\n\nI worked with time series forecasting on past proposal: time series forecasting work [ai_engineer-prop076].\n\nI worked with Docker on past proposal: Docker work [ai_engineer-prop040].\n\nMy plan for your booking portal: first I will confirm the scope with you, then build the time series forecasting part and review it with you before the rest.\n\nI can start this week. Which part matters most to you?",
+  "Your returns desk needs OpenCV, RAG. I worked with OpenCV on past proposal: OpenCV work [ai_engineer-prop091].\n\nI worked with OpenCV on past proposal: OpenCV work [ai_engineer-prop012].\n\nI worked with RAG on past proposal: RAG work [ai_engineer-prop016].\n\nMy plan for your returns desk: first I will confirm the scope with you, then build the OpenCV part and review it with you before the rest.\n\nI can start this week. Which part matters most to you?",
+  "Your churn watch needs Celery. I worked with Celery on past proposal: Celery work [ai_engineer-prop054].\n\nI worked with Celery on past proposal: Celery work [ai_engineer-prop045].\n\nI worked with Celery on past proposal: Celery work [ai_engineer-prop116].\n\nMy plan for your churn watch: first I will confirm the scope with you, then build the Celery part and review it with you before the rest.\n\nI can start this week. Which part matters most to you?"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "freelancer_id": "data_analyst",
+ "display_name": "Noor Haddad (synthetic)",
+ "headline": "Data Analyst",
+ "category": "data",
+ "skills": [
+  "SQL",
+  "dbt",
+  "Power BI",
+  "Tableau",
+  "pandas",
+  "Airflow",
+  "Snowflake",
+  "A/B testing",
+  "Excel",
+  "customer segmentation",
+  "Google Analytics",
+  "statistics"
+ ],
+ "hourly_rate_usd": 35,
+ "minimum_project_budget_usd": 200,
+ "weekly_connects_budget": 80
+}

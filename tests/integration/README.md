@@ -1,0 +1,1 @@
+The bid graph, the full journey through API, worker and MCP servers, an outage, and a crash drill in separate processes. They use this repository's own GigSim, because the instructor's was not available.

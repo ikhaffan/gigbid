@@ -1,0 +1,21 @@
+# Student Implementation Checklist
+
+- [ ] Read the assignment and the supplied GigSim documentation.
+- [x] Implement the marketplace port and GigSim adapter. (own stand-in GigSim)
+- [x] Implement Portfolio MCP tools, resources and prompts.
+- [x] Implement Marketplace MCP read/write tools with schemas and idempotency.
+- [x] Implement Workspace MCP tools or documented local mock. (local mock)
+- [x] Ingest CVs, case studies, READMEs, code, reviews and past proposals.
+- [x] Implement V0 dense retrieval and at least four additional required variants. (V1, V2, V3, V4, V5, V8, V9)
+- [x] Implement claim splitting and evidence verification.
+- [x] Implement the bid graph with parallel analysis branches.
+- [x] Implement the conversation graph.
+- [x] Add bounded Critic loop and Compliance Guard.
+- [x] Add LangGraph interrupts for all external actions and Connects spend.
+- [x] Add durable checkpointing and crash/resume test.
+- [x] Build all required UI screens and approval interactions.
+- [x] Add worker scheduling, tracing, budgets and guardrails. (Phoenix export not run)
+- [x] Add unit, integration, contract and Playwright tests.
+- [ ] Run evaluations and commit reproducible results.
+- [ ] Deploy and verify reviewer access.
+- [ ] Complete report, demo, technical write-up and AI usage disclosure.

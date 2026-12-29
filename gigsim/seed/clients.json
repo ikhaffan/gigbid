@@ -1,0 +1,6212 @@
+{
+ "c-dev-ai-0000": {
+  "client_id": "c-dev-ai-0000",
+  "name": "Client 0000",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 7,
+  "total_spent": 16834,
+  "hire_rate": 0.7
+ },
+ "c-dev-ai-0001": {
+  "client_id": "c-dev-ai-0001",
+  "name": "Client 0001",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 25,
+  "total_spent": 44695,
+  "hire_rate": 0.47
+ },
+ "c-dev-ai-0002": {
+  "client_id": "c-dev-ai-0002",
+  "name": "Client 0002",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 24,
+  "total_spent": 14918,
+  "hire_rate": 0.38
+ },
+ "c-dev-ai-0003": {
+  "client_id": "c-dev-ai-0003",
+  "name": "Client 0003",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 21,
+  "total_spent": 4128,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0004": {
+  "client_id": "c-dev-ai-0004",
+  "name": "Client 0004",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 12,
+  "total_spent": 20085,
+  "hire_rate": 0.65
+ },
+ "c-dev-ai-0005": {
+  "client_id": "c-dev-ai-0005",
+  "name": "Client 0005",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 28,
+  "total_spent": 23022,
+  "hire_rate": 0.74
+ },
+ "c-dev-ai-0006": {
+  "client_id": "c-dev-ai-0006",
+  "name": "Client 0006",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 24,
+  "total_spent": 15285,
+  "hire_rate": 0.55
+ },
+ "c-dev-ai-0007": {
+  "client_id": "c-dev-ai-0007",
+  "name": "Client 0007",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 13,
+  "total_spent": 19071,
+  "hire_rate": 0.82
+ },
+ "c-dev-ai-0008": {
+  "client_id": "c-dev-ai-0008",
+  "name": "Client 0008",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 36,
+  "total_spent": 26689,
+  "hire_rate": 0.92
+ },
+ "c-dev-ai-0009": {
+  "client_id": "c-dev-ai-0009",
+  "name": "Client 0009",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 29,
+  "total_spent": 19164,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0010": {
+  "client_id": "c-dev-ai-0010",
+  "name": "Client 0010",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 15,
+  "total_spent": 26539,
+  "hire_rate": 0.52
+ },
+ "c-dev-ai-0011": {
+  "client_id": "c-dev-ai-0011",
+  "name": "Client 0011",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 24,
+  "total_spent": 18338,
+  "hire_rate": 0.82
+ },
+ "c-dev-ai-0012": {
+  "client_id": "c-dev-ai-0012",
+  "name": "Client 0012",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 8,
+  "total_spent": 47249,
+  "hire_rate": 0.36
+ },
+ "c-dev-ai-0013": {
+  "client_id": "c-dev-ai-0013",
+  "name": "Client 0013",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 26,
+  "total_spent": 1483,
+  "hire_rate": 0.79
+ },
+ "c-dev-ai-0014": {
+  "client_id": "c-dev-ai-0014",
+  "name": "Client 0014",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 8,
+  "total_spent": 9163,
+  "hire_rate": 0.91
+ },
+ "c-dev-ai-0015": {
+  "client_id": "c-dev-ai-0015",
+  "name": "Client 0015",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 5,
+  "total_spent": 3771,
+  "hire_rate": 0.62
+ },
+ "c-dev-ai-0016": {
+  "client_id": "c-dev-ai-0016",
+  "name": "Client 0016",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 26,
+  "total_spent": 49739,
+  "hire_rate": 0.42
+ },
+ "c-dev-ai-0017": {
+  "client_id": "c-dev-ai-0017",
+  "name": "Client 0017",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 28,
+  "total_spent": 4923,
+  "hire_rate": 0.55
+ },
+ "c-dev-ai-0018": {
+  "client_id": "c-dev-ai-0018",
+  "name": "Client 0018",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 9,
+  "total_spent": 31390,
+  "hire_rate": 0.94
+ },
+ "c-dev-ai-0019": {
+  "client_id": "c-dev-ai-0019",
+  "name": "Client 0019",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 37,
+  "total_spent": 50089,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0020": {
+  "client_id": "c-dev-ai-0020",
+  "name": "Client 0020",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 11,
+  "total_spent": 56860,
+  "hire_rate": 0.45
+ },
+ "c-dev-ai-0021": {
+  "client_id": "c-dev-ai-0021",
+  "name": "Client 0021",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 13,
+  "total_spent": 46776,
+  "hire_rate": 0.34
+ },
+ "c-dev-ai-0022": {
+  "client_id": "c-dev-ai-0022",
+  "name": "Client 0022",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 2,
+  "total_spent": 9831,
+  "hire_rate": 0.4
+ },
+ "c-dev-ai-0023": {
+  "client_id": "c-dev-ai-0023",
+  "name": "Client 0023",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 12,
+  "total_spent": 9374,
+  "hire_rate": 0.93
+ },
+ "c-dev-ai-0024": {
+  "client_id": "c-dev-ai-0024",
+  "name": "Client 0024",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 39,
+  "total_spent": 56558,
+  "hire_rate": 0.45
+ },
+ "c-dev-ai-0025": {
+  "client_id": "c-dev-ai-0025",
+  "name": "Client 0025",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 19,
+  "total_spent": 6316,
+  "hire_rate": 0.83
+ },
+ "c-dev-ai-0026": {
+  "client_id": "c-dev-ai-0026",
+  "name": "Client 0026",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 11,
+  "total_spent": 37674,
+  "hire_rate": 0.38
+ },
+ "c-dev-ai-0027": {
+  "client_id": "c-dev-ai-0027",
+  "name": "Client 0027",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 39,
+  "total_spent": 9586,
+  "hire_rate": 0.77
+ },
+ "c-dev-ai-0028": {
+  "client_id": "c-dev-ai-0028",
+  "name": "Client 0028",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 9,
+  "total_spent": 15470,
+  "hire_rate": 0.34
+ },
+ "c-dev-ai-0029": {
+  "client_id": "c-dev-ai-0029",
+  "name": "Client 0029",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 40,
+  "total_spent": 8618,
+  "hire_rate": 0.93
+ },
+ "c-dev-ai-0030": {
+  "client_id": "c-dev-ai-0030",
+  "name": "Client 0030",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 29,
+  "total_spent": 3844,
+  "hire_rate": 0.94
+ },
+ "c-dev-ai-0031": {
+  "client_id": "c-dev-ai-0031",
+  "name": "Client 0031",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 26,
+  "total_spent": 35972,
+  "hire_rate": 0.92
+ },
+ "c-dev-ai-0032": {
+  "client_id": "c-dev-ai-0032",
+  "name": "Client 0032",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 24,
+  "total_spent": 47516,
+  "hire_rate": 0.89
+ },
+ "c-dev-ai-0033": {
+  "client_id": "c-dev-ai-0033",
+  "name": "Client 0033",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 24,
+  "total_spent": 10360,
+  "hire_rate": 0.62
+ },
+ "c-dev-ai-0034": {
+  "client_id": "c-dev-ai-0034",
+  "name": "Client 0034",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 16,
+  "total_spent": 13112,
+  "hire_rate": 0.92
+ },
+ "c-dev-ai-0035": {
+  "client_id": "c-dev-ai-0035",
+  "name": "Client 0035",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 34,
+  "total_spent": 48620,
+  "hire_rate": 0.47
+ },
+ "c-dev-ai-0036": {
+  "client_id": "c-dev-ai-0036",
+  "name": "Client 0036",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 19,
+  "total_spent": 54002,
+  "hire_rate": 0.3
+ },
+ "c-dev-ai-0037": {
+  "client_id": "c-dev-ai-0037",
+  "name": "Client 0037",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 12,
+  "total_spent": 53520,
+  "hire_rate": 0.39
+ },
+ "c-dev-ai-0038": {
+  "client_id": "c-dev-ai-0038",
+  "name": "Client 0038",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 14,
+  "total_spent": 39572,
+  "hire_rate": 0.78
+ },
+ "c-dev-ai-0039": {
+  "client_id": "c-dev-ai-0039",
+  "name": "Client 0039",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 35,
+  "total_spent": 1050,
+  "hire_rate": 0.84
+ },
+ "c-dev-ai-0040": {
+  "client_id": "c-dev-ai-0040",
+  "name": "Client 0040",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 32,
+  "total_spent": 54205,
+  "hire_rate": 0.45
+ },
+ "c-dev-ai-0041": {
+  "client_id": "c-dev-ai-0041",
+  "name": "Client 0041",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 5,
+  "total_spent": 8446,
+  "hire_rate": 0.86
+ },
+ "c-dev-ai-0042": {
+  "client_id": "c-dev-ai-0042",
+  "name": "Client 0042",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 10,
+  "total_spent": 17331,
+  "hire_rate": 0.69
+ },
+ "c-dev-ai-0043": {
+  "client_id": "c-dev-ai-0043",
+  "name": "Client 0043",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 2,
+  "total_spent": 20766,
+  "hire_rate": 0.73
+ },
+ "c-dev-ai-0044": {
+  "client_id": "c-dev-ai-0044",
+  "name": "Client 0044",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 37,
+  "total_spent": 55709,
+  "hire_rate": 0.46
+ },
+ "c-dev-ai-0045": {
+  "client_id": "c-dev-ai-0045",
+  "name": "Client 0045",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 38,
+  "total_spent": 7021,
+  "hire_rate": 0.31
+ },
+ "c-dev-ai-0046": {
+  "client_id": "c-dev-ai-0046",
+  "name": "Client 0046",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 6,
+  "total_spent": 53175,
+  "hire_rate": 0.84
+ },
+ "c-dev-ai-0047": {
+  "client_id": "c-dev-ai-0047",
+  "name": "Client 0047",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 22,
+  "total_spent": 24378,
+  "hire_rate": 0.38
+ },
+ "c-dev-ai-0048": {
+  "client_id": "c-dev-ai-0048",
+  "name": "Client 0048",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 6,
+  "total_spent": 1046,
+  "hire_rate": 0.7
+ },
+ "c-dev-ai-0049": {
+  "client_id": "c-dev-ai-0049",
+  "name": "Client 0049",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 5,
+  "total_spent": 54969,
+  "hire_rate": 0.34
+ },
+ "c-dev-ai-0050": {
+  "client_id": "c-dev-ai-0050",
+  "name": "Client 0050",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 8,
+  "total_spent": 15658,
+  "hire_rate": 0.37
+ },
+ "c-dev-ai-0051": {
+  "client_id": "c-dev-ai-0051",
+  "name": "Client 0051",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 8,
+  "total_spent": 5538,
+  "hire_rate": 0.73
+ },
+ "c-dev-ai-0052": {
+  "client_id": "c-dev-ai-0052",
+  "name": "Client 0052",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 1,
+  "total_spent": 34724,
+  "hire_rate": 0.45
+ },
+ "c-dev-ai-0053": {
+  "client_id": "c-dev-ai-0053",
+  "name": "Client 0053",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 18,
+  "total_spent": 28819,
+  "hire_rate": 0.75
+ },
+ "c-dev-ai-0054": {
+  "client_id": "c-dev-ai-0054",
+  "name": "Client 0054",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 2,
+  "total_spent": 28793,
+  "hire_rate": 0.54
+ },
+ "c-dev-ai-0055": {
+  "client_id": "c-dev-ai-0055",
+  "name": "Client 0055",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 40,
+  "total_spent": 36550,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0056": {
+  "client_id": "c-dev-ai-0056",
+  "name": "Client 0056",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 12,
+  "total_spent": 23493,
+  "hire_rate": 0.76
+ },
+ "c-dev-ai-0057": {
+  "client_id": "c-dev-ai-0057",
+  "name": "Client 0057",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 9,
+  "total_spent": 50074,
+  "hire_rate": 0.39
+ },
+ "c-dev-ai-0058": {
+  "client_id": "c-dev-ai-0058",
+  "name": "Client 0058",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 8,
+  "total_spent": 36673,
+  "hire_rate": 0.41
+ },
+ "c-dev-ai-0059": {
+  "client_id": "c-dev-ai-0059",
+  "name": "Client 0059",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 2,
+  "total_spent": 36602,
+  "hire_rate": 0.72
+ },
+ "c-dev-ai-0060": {
+  "client_id": "c-dev-ai-0060",
+  "name": "Client 0060",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 8,
+  "total_spent": 22112,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0061": {
+  "client_id": "c-dev-ai-0061",
+  "name": "Client 0061",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 30,
+  "total_spent": 30264,
+  "hire_rate": 0.68
+ },
+ "c-dev-ai-0062": {
+  "client_id": "c-dev-ai-0062",
+  "name": "Client 0062",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 18,
+  "total_spent": 48678,
+  "hire_rate": 0.54
+ },
+ "c-dev-ai-0063": {
+  "client_id": "c-dev-ai-0063",
+  "name": "Client 0063",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 23,
+  "total_spent": 42223,
+  "hire_rate": 0.61
+ },
+ "c-dev-ai-0064": {
+  "client_id": "c-dev-ai-0064",
+  "name": "Client 0064",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 12,
+  "total_spent": 28643,
+  "hire_rate": 0.62
+ },
+ "c-dev-ai-0065": {
+  "client_id": "c-dev-ai-0065",
+  "name": "Client 0065",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 26,
+  "total_spent": 38238,
+  "hire_rate": 0.64
+ },
+ "c-dev-ai-0066": {
+  "client_id": "c-dev-ai-0066",
+  "name": "Client 0066",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 36,
+  "total_spent": 26253,
+  "hire_rate": 0.65
+ },
+ "c-dev-ai-0067": {
+  "client_id": "c-dev-ai-0067",
+  "name": "Client 0067",
+  "payment_verified": false,
+  "average_rating": 4.6,
+  "completed_projects": 17,
+  "total_spent": 30450,
+  "hire_rate": 0.83
+ },
+ "c-dev-ai-0068": {
+  "client_id": "c-dev-ai-0068",
+  "name": "Client 0068",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 13,
+  "total_spent": 18185,
+  "hire_rate": 0.39
+ },
+ "c-dev-ai-0069": {
+  "client_id": "c-dev-ai-0069",
+  "name": "Client 0069",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 4,
+  "total_spent": 2315,
+  "hire_rate": 0.45
+ },
+ "c-dev-ai-0070": {
+  "client_id": "c-dev-ai-0070",
+  "name": "Client 0070",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 2,
+  "total_spent": 7818,
+  "hire_rate": 0.92
+ },
+ "c-dev-ai-0071": {
+  "client_id": "c-dev-ai-0071",
+  "name": "Client 0071",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 15,
+  "total_spent": 19149,
+  "hire_rate": 0.51
+ },
+ "c-dev-ai-0072": {
+  "client_id": "c-dev-ai-0072",
+  "name": "Client 0072",
+  "payment_verified": false,
+  "average_rating": 4.1,
+  "completed_projects": 40,
+  "total_spent": 34309,
+  "hire_rate": 0.88
+ },
+ "c-dev-ai-0073": {
+  "client_id": "c-dev-ai-0073",
+  "name": "Client 0073",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 12,
+  "total_spent": 57696,
+  "hire_rate": 0.66
+ },
+ "c-dev-ai-0074": {
+  "client_id": "c-dev-ai-0074",
+  "name": "Client 0074",
+  "payment_verified": false,
+  "average_rating": 4.6,
+  "completed_projects": 6,
+  "total_spent": 24317,
+  "hire_rate": 0.92
+ },
+ "c-dev-ai-0075": {
+  "client_id": "c-dev-ai-0075",
+  "name": "Client 0075",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 4,
+  "total_spent": 52258,
+  "hire_rate": 0.81
+ },
+ "c-dev-ai-0076": {
+  "client_id": "c-dev-ai-0076",
+  "name": "Client 0076",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 6,
+  "total_spent": 57587,
+  "hire_rate": 0.42
+ },
+ "c-dev-ai-0077": {
+  "client_id": "c-dev-ai-0077",
+  "name": "Client 0077",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 26,
+  "total_spent": 32206,
+  "hire_rate": 0.46
+ },
+ "c-dev-ai-0078": {
+  "client_id": "c-dev-ai-0078",
+  "name": "Client 0078",
+  "payment_verified": false,
+  "average_rating": 2.2,
+  "completed_projects": 1,
+  "total_spent": 184,
+  "hire_rate": 0.01
+ },
+ "c-dev-ai-0079": {
+  "client_id": "c-dev-ai-0079",
+  "name": "Client 0079",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 26,
+  "total_spent": 562,
+  "hire_rate": 0.76
+ },
+ "c-dev-ai-0080": {
+  "client_id": "c-dev-ai-0080",
+  "name": "Client 0080",
+  "payment_verified": false,
+  "average_rating": 4.1,
+  "completed_projects": 17,
+  "total_spent": 10568,
+  "hire_rate": 0.9
+ },
+ "c-dev-ai-0081": {
+  "client_id": "c-dev-ai-0081",
+  "name": "Client 0081",
+  "payment_verified": false,
+  "average_rating": 3.0,
+  "completed_projects": 0,
+  "total_spent": 30,
+  "hire_rate": 0.18
+ },
+ "c-dev-ai-0082": {
+  "client_id": "c-dev-ai-0082",
+  "name": "Client 0082",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 12,
+  "total_spent": 47589,
+  "hire_rate": 0.49
+ },
+ "c-dev-ai-0083": {
+  "client_id": "c-dev-ai-0083",
+  "name": "Client 0083",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 7,
+  "total_spent": 14367,
+  "hire_rate": 0.72
+ },
+ "c-dev-ai-0084": {
+  "client_id": "c-dev-ai-0084",
+  "name": "Client 0084",
+  "payment_verified": false,
+  "average_rating": 2.3,
+  "completed_projects": 0,
+  "total_spent": 153,
+  "hire_rate": 0.15
+ },
+ "c-dev-ai-0085": {
+  "client_id": "c-dev-ai-0085",
+  "name": "Client 0085",
+  "payment_verified": false,
+  "average_rating": 3.1,
+  "completed_projects": 1,
+  "total_spent": 38,
+  "hire_rate": 0.15
+ },
+ "c-dev-ai-0086": {
+  "client_id": "c-dev-ai-0086",
+  "name": "Client 0086",
+  "payment_verified": false,
+  "average_rating": 2.1,
+  "completed_projects": 2,
+  "total_spent": 7,
+  "hire_rate": 0.12
+ },
+ "c-dev-ai-0087": {
+  "client_id": "c-dev-ai-0087",
+  "name": "Client 0087",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 15,
+  "total_spent": 37188,
+  "hire_rate": 0.36
+ },
+ "c-dev-ai-0088": {
+  "client_id": "c-dev-ai-0088",
+  "name": "Client 0088",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 26,
+  "total_spent": 34648,
+  "hire_rate": 0.83
+ },
+ "c-dev-ai-0089": {
+  "client_id": "c-dev-ai-0089",
+  "name": "Client 0089",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 26,
+  "total_spent": 11201,
+  "hire_rate": 0.74
+ },
+ "c-dev-ai-0090": {
+  "client_id": "c-dev-ai-0090",
+  "name": "Client 0090",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 24,
+  "total_spent": 29325,
+  "hire_rate": 0.43
+ },
+ "c-dev-ai-0091": {
+  "client_id": "c-dev-ai-0091",
+  "name": "Client 0091",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 25,
+  "total_spent": 26957,
+  "hire_rate": 0.83
+ },
+ "c-dev-ai-0092": {
+  "client_id": "c-dev-ai-0092",
+  "name": "Client 0092",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 35,
+  "total_spent": 4831,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0093": {
+  "client_id": "c-dev-ai-0093",
+  "name": "Client 0093",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 4,
+  "total_spent": 39200,
+  "hire_rate": 0.74
+ },
+ "c-dev-ai-0094": {
+  "client_id": "c-dev-ai-0094",
+  "name": "Client 0094",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 25,
+  "total_spent": 20514,
+  "hire_rate": 0.43
+ },
+ "c-dev-ai-0095": {
+  "client_id": "c-dev-ai-0095",
+  "name": "Client 0095",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 11,
+  "total_spent": 57642,
+  "hire_rate": 0.63
+ },
+ "c-dev-ai-0096": {
+  "client_id": "c-dev-ai-0096",
+  "name": "Client 0096",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 2,
+  "total_spent": 21979,
+  "hire_rate": 0.57
+ },
+ "c-dev-ai-0097": {
+  "client_id": "c-dev-ai-0097",
+  "name": "Client 0097",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 32,
+  "total_spent": 55627,
+  "hire_rate": 0.63
+ },
+ "c-dev-ai-0098": {
+  "client_id": "c-dev-ai-0098",
+  "name": "Client 0098",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 17,
+  "total_spent": 38924,
+  "hire_rate": 0.65
+ },
+ "c-dev-ai-0099": {
+  "client_id": "c-dev-ai-0099",
+  "name": "Client 0099",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 18,
+  "total_spent": 28403,
+  "hire_rate": 0.35
+ },
+ "c-dev-ai-0100": {
+  "client_id": "c-dev-ai-0100",
+  "name": "Client 0100",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 34,
+  "total_spent": 56848,
+  "hire_rate": 0.44
+ },
+ "c-dev-ai-0101": {
+  "client_id": "c-dev-ai-0101",
+  "name": "Client 0101",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 13,
+  "total_spent": 44973,
+  "hire_rate": 0.62
+ },
+ "c-dev-ai-0102": {
+  "client_id": "c-dev-ai-0102",
+  "name": "Client 0102",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 39,
+  "total_spent": 19642,
+  "hire_rate": 0.47
+ },
+ "c-dev-ai-0103": {
+  "client_id": "c-dev-ai-0103",
+  "name": "Client 0103",
+  "payment_verified": false,
+  "average_rating": 4.9,
+  "completed_projects": 32,
+  "total_spent": 43753,
+  "hire_rate": 0.71
+ },
+ "c-dev-ai-0104": {
+  "client_id": "c-dev-ai-0104",
+  "name": "Client 0104",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 13,
+  "total_spent": 40482,
+  "hire_rate": 0.82
+ },
+ "c-dev-ai-0105": {
+  "client_id": "c-dev-ai-0105",
+  "name": "Client 0105",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 26,
+  "total_spent": 24385,
+  "hire_rate": 0.58
+ },
+ "c-dev-ai-0106": {
+  "client_id": "c-dev-ai-0106",
+  "name": "Client 0106",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 38,
+  "total_spent": 57484,
+  "hire_rate": 0.67
+ },
+ "c-dev-ai-0107": {
+  "client_id": "c-dev-ai-0107",
+  "name": "Client 0107",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 10,
+  "total_spent": 11894,
+  "hire_rate": 0.37
+ },
+ "c-dev-ai-0108": {
+  "client_id": "c-dev-ai-0108",
+  "name": "Client 0108",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 23,
+  "total_spent": 7079,
+  "hire_rate": 0.91
+ },
+ "c-dev-ai-0109": {
+  "client_id": "c-dev-ai-0109",
+  "name": "Client 0109",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 18,
+  "total_spent": 6164,
+  "hire_rate": 0.78
+ },
+ "c-dev-ai-0110": {
+  "client_id": "c-dev-ai-0110",
+  "name": "Client 0110",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 36,
+  "total_spent": 16924,
+  "hire_rate": 0.62
+ },
+ "c-dev-ai-0111": {
+  "client_id": "c-dev-ai-0111",
+  "name": "Client 0111",
+  "payment_verified": false,
+  "average_rating": 4.8,
+  "completed_projects": 3,
+  "total_spent": 11323,
+  "hire_rate": 0.58
+ },
+ "c-dev-ai-0112": {
+  "client_id": "c-dev-ai-0112",
+  "name": "Client 0112",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 38,
+  "total_spent": 18281,
+  "hire_rate": 0.89
+ },
+ "c-dev-ai-0113": {
+  "client_id": "c-dev-ai-0113",
+  "name": "Client 0113",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 28,
+  "total_spent": 47663,
+  "hire_rate": 0.91
+ },
+ "c-dev-ai-0114": {
+  "client_id": "c-dev-ai-0114",
+  "name": "Client 0114",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 35,
+  "total_spent": 3467,
+  "hire_rate": 0.37
+ },
+ "c-dev-ai-0115": {
+  "client_id": "c-dev-ai-0115",
+  "name": "Client 0115",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 13,
+  "total_spent": 27718,
+  "hire_rate": 0.31
+ },
+ "c-dev-ai-0116": {
+  "client_id": "c-dev-ai-0116",
+  "name": "Client 0116",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 3,
+  "total_spent": 22505,
+  "hire_rate": 0.5
+ },
+ "c-dev-ai-0117": {
+  "client_id": "c-dev-ai-0117",
+  "name": "Client 0117",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 15,
+  "total_spent": 58928,
+  "hire_rate": 0.4
+ },
+ "c-dev-ai-0118": {
+  "client_id": "c-dev-ai-0118",
+  "name": "Client 0118",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 7,
+  "total_spent": 27917,
+  "hire_rate": 0.84
+ },
+ "c-dev-ai-0119": {
+  "client_id": "c-dev-ai-0119",
+  "name": "Client 0119",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 40,
+  "total_spent": 23397,
+  "hire_rate": 0.67
+ },
+ "c-dev-ai-0120": {
+  "client_id": "c-dev-ai-0120",
+  "name": "Client 0120",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 38,
+  "total_spent": 38899,
+  "hire_rate": 0.35
+ },
+ "c-dev-ai-0121": {
+  "client_id": "c-dev-ai-0121",
+  "name": "Client 0121",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 15,
+  "total_spent": 7459,
+  "hire_rate": 0.89
+ },
+ "c-dev-ai-0122": {
+  "client_id": "c-dev-ai-0122",
+  "name": "Client 0122",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 1,
+  "total_spent": 14034,
+  "hire_rate": 0.85
+ },
+ "c-dev-ai-0123": {
+  "client_id": "c-dev-ai-0123",
+  "name": "Client 0123",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 23,
+  "total_spent": 11502,
+  "hire_rate": 0.92
+ },
+ "c-dev-ai-0124": {
+  "client_id": "c-dev-ai-0124",
+  "name": "Client 0124",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 38,
+  "total_spent": 9739,
+  "hire_rate": 0.39
+ },
+ "c-dev-ai-0125": {
+  "client_id": "c-dev-ai-0125",
+  "name": "Client 0125",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 28,
+  "total_spent": 15446,
+  "hire_rate": 0.7
+ },
+ "c-dev-ai-0126": {
+  "client_id": "c-dev-ai-0126",
+  "name": "Client 0126",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 1,
+  "total_spent": 1619,
+  "hire_rate": 0.47
+ },
+ "c-dev-ai-0127": {
+  "client_id": "c-dev-ai-0127",
+  "name": "Client 0127",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 34,
+  "total_spent": 31634,
+  "hire_rate": 0.41
+ },
+ "c-dev-ai-0128": {
+  "client_id": "c-dev-ai-0128",
+  "name": "Client 0128",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 30,
+  "total_spent": 20335,
+  "hire_rate": 0.75
+ },
+ "c-dev-ai-0129": {
+  "client_id": "c-dev-ai-0129",
+  "name": "Client 0129",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 25,
+  "total_spent": 19877,
+  "hire_rate": 0.63
+ },
+ "c-dev-ai-0130": {
+  "client_id": "c-dev-ai-0130",
+  "name": "Client 0130",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 26,
+  "total_spent": 44674,
+  "hire_rate": 0.78
+ },
+ "c-dev-ai-0131": {
+  "client_id": "c-dev-ai-0131",
+  "name": "Client 0131",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 39,
+  "total_spent": 11167,
+  "hire_rate": 0.49
+ },
+ "c-dev-ai-0132": {
+  "client_id": "c-dev-ai-0132",
+  "name": "Client 0132",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 12,
+  "total_spent": 25842,
+  "hire_rate": 0.39
+ },
+ "c-dev-ai-0133": {
+  "client_id": "c-dev-ai-0133",
+  "name": "Client 0133",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 8,
+  "total_spent": 50790,
+  "hire_rate": 0.81
+ },
+ "c-dev-ai-0134": {
+  "client_id": "c-dev-ai-0134",
+  "name": "Client 0134",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 1,
+  "total_spent": 9016,
+  "hire_rate": 0.35
+ },
+ "c-dev-ai-0135": {
+  "client_id": "c-dev-ai-0135",
+  "name": "Client 0135",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 29,
+  "total_spent": 7569,
+  "hire_rate": 0.4
+ },
+ "c-dev-ai-0136": {
+  "client_id": "c-dev-ai-0136",
+  "name": "Client 0136",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 37,
+  "total_spent": 30923,
+  "hire_rate": 0.67
+ },
+ "c-dev-ai-0137": {
+  "client_id": "c-dev-ai-0137",
+  "name": "Client 0137",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 40,
+  "total_spent": 37412,
+  "hire_rate": 0.71
+ },
+ "c-dev-ai-0138": {
+  "client_id": "c-dev-ai-0138",
+  "name": "Client 0138",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 24,
+  "total_spent": 15524,
+  "hire_rate": 0.41
+ },
+ "c-dev-ai-0139": {
+  "client_id": "c-dev-ai-0139",
+  "name": "Client 0139",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 6,
+  "total_spent": 37524,
+  "hire_rate": 0.37
+ },
+ "c-dev-ai-0140": {
+  "client_id": "c-dev-ai-0140",
+  "name": "Client 0140",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 27,
+  "total_spent": 12432,
+  "hire_rate": 0.93
+ },
+ "c-dev-ai-0141": {
+  "client_id": "c-dev-ai-0141",
+  "name": "Client 0141",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 36,
+  "total_spent": 21744,
+  "hire_rate": 0.51
+ },
+ "c-dev-ai-0142": {
+  "client_id": "c-dev-ai-0142",
+  "name": "Client 0142",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 13,
+  "total_spent": 54912,
+  "hire_rate": 0.82
+ },
+ "c-dev-ai-0143": {
+  "client_id": "c-dev-ai-0143",
+  "name": "Client 0143",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 9,
+  "total_spent": 7301,
+  "hire_rate": 0.44
+ },
+ "c-dev-ai-0144": {
+  "client_id": "c-dev-ai-0144",
+  "name": "Client 0144",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 22,
+  "total_spent": 42021,
+  "hire_rate": 0.89
+ },
+ "c-dev-ai-0145": {
+  "client_id": "c-dev-ai-0145",
+  "name": "Client 0145",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 33,
+  "total_spent": 29526,
+  "hire_rate": 0.58
+ },
+ "c-dev-ai-0146": {
+  "client_id": "c-dev-ai-0146",
+  "name": "Client 0146",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 14,
+  "total_spent": 59807,
+  "hire_rate": 0.91
+ },
+ "c-dev-ai-0147": {
+  "client_id": "c-dev-ai-0147",
+  "name": "Client 0147",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 8,
+  "total_spent": 56784,
+  "hire_rate": 0.35
+ },
+ "c-dev-ai-0148": {
+  "client_id": "c-dev-ai-0148",
+  "name": "Client 0148",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 32,
+  "total_spent": 25021,
+  "hire_rate": 0.65
+ },
+ "c-dev-ai-0149": {
+  "client_id": "c-dev-ai-0149",
+  "name": "Client 0149",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 28,
+  "total_spent": 17226,
+  "hire_rate": 0.72
+ },
+ "c-dev-ai-0150": {
+  "client_id": "c-dev-ai-0150",
+  "name": "Client 0150",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 31,
+  "total_spent": 12020,
+  "hire_rate": 0.65
+ },
+ "c-dev-ai-0151": {
+  "client_id": "c-dev-ai-0151",
+  "name": "Client 0151",
+  "payment_verified": false,
+  "average_rating": 4.9,
+  "completed_projects": 1,
+  "total_spent": 10004,
+  "hire_rate": 0.34
+ },
+ "c-dev-ai-0152": {
+  "client_id": "c-dev-ai-0152",
+  "name": "Client 0152",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 36,
+  "total_spent": 30427,
+  "hire_rate": 0.36
+ },
+ "c-dev-ai-0153": {
+  "client_id": "c-dev-ai-0153",
+  "name": "Client 0153",
+  "payment_verified": false,
+  "average_rating": 4.6,
+  "completed_projects": 37,
+  "total_spent": 24595,
+  "hire_rate": 0.58
+ },
+ "c-dev-ai-0154": {
+  "client_id": "c-dev-ai-0154",
+  "name": "Client 0154",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 9,
+  "total_spent": 44703,
+  "hire_rate": 0.67
+ },
+ "c-dev-ai-0155": {
+  "client_id": "c-dev-ai-0155",
+  "name": "Client 0155",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 34,
+  "total_spent": 38076,
+  "hire_rate": 0.86
+ },
+ "c-dev-ai-0156": {
+  "client_id": "c-dev-ai-0156",
+  "name": "Client 0156",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 23,
+  "total_spent": 5311,
+  "hire_rate": 0.94
+ },
+ "c-dev-ai-0157": {
+  "client_id": "c-dev-ai-0157",
+  "name": "Client 0157",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 38,
+  "total_spent": 12076,
+  "hire_rate": 0.86
+ },
+ "c-dev-ai-0158": {
+  "client_id": "c-dev-ai-0158",
+  "name": "Client 0158",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 15,
+  "total_spent": 58144,
+  "hire_rate": 0.32
+ },
+ "c-dev-ai-0159": {
+  "client_id": "c-dev-ai-0159",
+  "name": "Client 0159",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 13,
+  "total_spent": 24415,
+  "hire_rate": 0.55
+ },
+ "c-dev-ai-0160": {
+  "client_id": "c-dev-ai-0160",
+  "name": "Client 0160",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 7,
+  "total_spent": 54897,
+  "hire_rate": 0.87
+ },
+ "c-dev-ai-0161": {
+  "client_id": "c-dev-ai-0161",
+  "name": "Client 0161",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 27,
+  "total_spent": 4674,
+  "hire_rate": 0.52
+ },
+ "c-dev-ai-0162": {
+  "client_id": "c-dev-ai-0162",
+  "name": "Client 0162",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 32,
+  "total_spent": 13910,
+  "hire_rate": 0.58
+ },
+ "c-dev-ai-0163": {
+  "client_id": "c-dev-ai-0163",
+  "name": "Client 0163",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 22,
+  "total_spent": 51536,
+  "hire_rate": 0.49
+ },
+ "c-dev-ai-0164": {
+  "client_id": "c-dev-ai-0164",
+  "name": "Client 0164",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 22,
+  "total_spent": 9836,
+  "hire_rate": 0.67
+ },
+ "c-dev-ai-0165": {
+  "client_id": "c-dev-ai-0165",
+  "name": "Client 0165",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 37,
+  "total_spent": 34807,
+  "hire_rate": 0.35
+ },
+ "c-dev-ai-0166": {
+  "client_id": "c-dev-ai-0166",
+  "name": "Client 0166",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 17,
+  "total_spent": 27268,
+  "hire_rate": 0.49
+ },
+ "c-dev-ai-0167": {
+  "client_id": "c-dev-ai-0167",
+  "name": "Client 0167",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 19,
+  "total_spent": 10014,
+  "hire_rate": 0.44
+ },
+ "c-dev-ai-0168": {
+  "client_id": "c-dev-ai-0168",
+  "name": "Client 0168",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 21,
+  "total_spent": 48045,
+  "hire_rate": 0.81
+ },
+ "c-dev-ai-0169": {
+  "client_id": "c-dev-ai-0169",
+  "name": "Client 0169",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 27,
+  "total_spent": 20385,
+  "hire_rate": 0.53
+ },
+ "c-dev-ai-0170": {
+  "client_id": "c-dev-ai-0170",
+  "name": "Client 0170",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 1,
+  "total_spent": 56117,
+  "hire_rate": 0.95
+ },
+ "c-dev-ai-0171": {
+  "client_id": "c-dev-ai-0171",
+  "name": "Client 0171",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 30,
+  "total_spent": 53632,
+  "hire_rate": 0.43
+ },
+ "c-dev-ai-0172": {
+  "client_id": "c-dev-ai-0172",
+  "name": "Client 0172",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 10,
+  "total_spent": 37651,
+  "hire_rate": 0.73
+ },
+ "c-dev-ai-0173": {
+  "client_id": "c-dev-ai-0173",
+  "name": "Client 0173",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 4,
+  "total_spent": 7483,
+  "hire_rate": 0.31
+ },
+ "c-dev-ai-0174": {
+  "client_id": "c-dev-ai-0174",
+  "name": "Client 0174",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 1,
+  "total_spent": 55134,
+  "hire_rate": 0.65
+ },
+ "c-dev-ai-0175": {
+  "client_id": "c-dev-ai-0175",
+  "name": "Client 0175",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 22,
+  "total_spent": 38082,
+  "hire_rate": 0.78
+ },
+ "c-dev-ai-0176": {
+  "client_id": "c-dev-ai-0176",
+  "name": "Client 0176",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 25,
+  "total_spent": 34605,
+  "hire_rate": 0.9
+ },
+ "c-dev-ai-0177": {
+  "client_id": "c-dev-ai-0177",
+  "name": "Client 0177",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 21,
+  "total_spent": 55278,
+  "hire_rate": 0.57
+ },
+ "c-dev-ai-0178": {
+  "client_id": "c-dev-ai-0178",
+  "name": "Client 0178",
+  "payment_verified": false,
+  "average_rating": 3.2,
+  "completed_projects": 2,
+  "total_spent": 148,
+  "hire_rate": 0.12
+ },
+ "c-dev-ai-0179": {
+  "client_id": "c-dev-ai-0179",
+  "name": "Client 0179",
+  "payment_verified": false,
+  "average_rating": 1.6,
+  "completed_projects": 0,
+  "total_spent": 52,
+  "hire_rate": 0.15
+ },
+ "c-dev-ai-0180": {
+  "client_id": "c-dev-ai-0180",
+  "name": "Client 0180",
+  "payment_verified": false,
+  "average_rating": 2.7,
+  "completed_projects": 0,
+  "total_spent": 140,
+  "hire_rate": 0.0
+ },
+ "c-dev-ai-0181": {
+  "client_id": "c-dev-ai-0181",
+  "name": "Client 0181",
+  "payment_verified": false,
+  "average_rating": 3.0,
+  "completed_projects": 0,
+  "total_spent": 185,
+  "hire_rate": 0.17
+ },
+ "c-dev-ai-0182": {
+  "client_id": "c-dev-ai-0182",
+  "name": "Client 0182",
+  "payment_verified": false,
+  "average_rating": 2.9,
+  "completed_projects": 1,
+  "total_spent": 82,
+  "hire_rate": 0.15
+ },
+ "c-dev-ai-0183": {
+  "client_id": "c-dev-ai-0183",
+  "name": "Client 0183",
+  "payment_verified": false,
+  "average_rating": 2.3,
+  "completed_projects": 2,
+  "total_spent": 191,
+  "hire_rate": 0.14
+ },
+ "c-dev-ai-0184": {
+  "client_id": "c-dev-ai-0184",
+  "name": "Client 0184",
+  "payment_verified": false,
+  "average_rating": 2.7,
+  "completed_projects": 2,
+  "total_spent": 125,
+  "hire_rate": 0.14
+ },
+ "c-dev-ai-0185": {
+  "client_id": "c-dev-ai-0185",
+  "name": "Client 0185",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 38,
+  "total_spent": 43604,
+  "hire_rate": 0.42
+ },
+ "c-dev-ai-0186": {
+  "client_id": "c-dev-ai-0186",
+  "name": "Client 0186",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 12,
+  "total_spent": 4132,
+  "hire_rate": 0.74
+ },
+ "c-dev-ai-0187": {
+  "client_id": "c-dev-ai-0187",
+  "name": "Client 0187",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 23,
+  "total_spent": 18411,
+  "hire_rate": 0.82
+ },
+ "c-dev-ai-0188": {
+  "client_id": "c-dev-ai-0188",
+  "name": "Client 0188",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 25,
+  "total_spent": 3442,
+  "hire_rate": 0.8
+ },
+ "c-dev-ai-0189": {
+  "client_id": "c-dev-ai-0189",
+  "name": "Client 0189",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 14,
+  "total_spent": 3567,
+  "hire_rate": 0.54
+ },
+ "c-dev-ai-0190": {
+  "client_id": "c-dev-ai-0190",
+  "name": "Client 0190",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 32,
+  "total_spent": 47956,
+  "hire_rate": 0.43
+ },
+ "c-dev-ai-0191": {
+  "client_id": "c-dev-ai-0191",
+  "name": "Client 0191",
+  "payment_verified": false,
+  "average_rating": 4.1,
+  "completed_projects": 4,
+  "total_spent": 1639,
+  "hire_rate": 0.43
+ },
+ "c-dev-ai-0192": {
+  "client_id": "c-dev-ai-0192",
+  "name": "Client 0192",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 20,
+  "total_spent": 58368,
+  "hire_rate": 0.6
+ },
+ "c-dev-ai-0193": {
+  "client_id": "c-dev-ai-0193",
+  "name": "Client 0193",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 3,
+  "total_spent": 59800,
+  "hire_rate": 0.88
+ },
+ "c-dev-ai-0194": {
+  "client_id": "c-dev-ai-0194",
+  "name": "Client 0194",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 1,
+  "total_spent": 21181,
+  "hire_rate": 0.73
+ },
+ "c-dev-ai-0195": {
+  "client_id": "c-dev-ai-0195",
+  "name": "Client 0195",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 18,
+  "total_spent": 31202,
+  "hire_rate": 0.94
+ },
+ "c-dev-ai-0196": {
+  "client_id": "c-dev-ai-0196",
+  "name": "Client 0196",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 24,
+  "total_spent": 39942,
+  "hire_rate": 0.42
+ },
+ "c-dev-ai-0197": {
+  "client_id": "c-dev-ai-0197",
+  "name": "Client 0197",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 20,
+  "total_spent": 14531,
+  "hire_rate": 0.49
+ },
+ "c-dev-ai-0198": {
+  "client_id": "c-dev-ai-0198",
+  "name": "Client 0198",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 17,
+  "total_spent": 35611,
+  "hire_rate": 0.35
+ },
+ "c-dev-ai-0199": {
+  "client_id": "c-dev-ai-0199",
+  "name": "Client 0199",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 25,
+  "total_spent": 48519,
+  "hire_rate": 0.52
+ },
+ "c-dev-we-0000": {
+  "client_id": "c-dev-we-0000",
+  "name": "Client 0000",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 16,
+  "total_spent": 18185,
+  "hire_rate": 0.39
+ },
+ "c-dev-we-0001": {
+  "client_id": "c-dev-we-0001",
+  "name": "Client 0001",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 26,
+  "total_spent": 53280,
+  "hire_rate": 0.88
+ },
+ "c-dev-we-0002": {
+  "client_id": "c-dev-we-0002",
+  "name": "Client 0002",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 6,
+  "total_spent": 38234,
+  "hire_rate": 0.92
+ },
+ "c-dev-we-0003": {
+  "client_id": "c-dev-we-0003",
+  "name": "Client 0003",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 1,
+  "total_spent": 32298,
+  "hire_rate": 0.92
+ },
+ "c-dev-we-0004": {
+  "client_id": "c-dev-we-0004",
+  "name": "Client 0004",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 36,
+  "total_spent": 29619,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0005": {
+  "client_id": "c-dev-we-0005",
+  "name": "Client 0005",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 32,
+  "total_spent": 48037,
+  "hire_rate": 0.33
+ },
+ "c-dev-we-0006": {
+  "client_id": "c-dev-we-0006",
+  "name": "Client 0006",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 16,
+  "total_spent": 26047,
+  "hire_rate": 0.94
+ },
+ "c-dev-we-0007": {
+  "client_id": "c-dev-we-0007",
+  "name": "Client 0007",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 10,
+  "total_spent": 9080,
+  "hire_rate": 0.61
+ },
+ "c-dev-we-0008": {
+  "client_id": "c-dev-we-0008",
+  "name": "Client 0008",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 25,
+  "total_spent": 52967,
+  "hire_rate": 0.77
+ },
+ "c-dev-we-0009": {
+  "client_id": "c-dev-we-0009",
+  "name": "Client 0009",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 39,
+  "total_spent": 42373,
+  "hire_rate": 0.65
+ },
+ "c-dev-we-0010": {
+  "client_id": "c-dev-we-0010",
+  "name": "Client 0010",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 24,
+  "total_spent": 9772,
+  "hire_rate": 0.48
+ },
+ "c-dev-we-0011": {
+  "client_id": "c-dev-we-0011",
+  "name": "Client 0011",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 20,
+  "total_spent": 30503,
+  "hire_rate": 0.48
+ },
+ "c-dev-we-0012": {
+  "client_id": "c-dev-we-0012",
+  "name": "Client 0012",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 20,
+  "total_spent": 51258,
+  "hire_rate": 0.81
+ },
+ "c-dev-we-0013": {
+  "client_id": "c-dev-we-0013",
+  "name": "Client 0013",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 37,
+  "total_spent": 7139,
+  "hire_rate": 0.48
+ },
+ "c-dev-we-0014": {
+  "client_id": "c-dev-we-0014",
+  "name": "Client 0014",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 3,
+  "total_spent": 53862,
+  "hire_rate": 0.35
+ },
+ "c-dev-we-0015": {
+  "client_id": "c-dev-we-0015",
+  "name": "Client 0015",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 35,
+  "total_spent": 53129,
+  "hire_rate": 0.7
+ },
+ "c-dev-we-0016": {
+  "client_id": "c-dev-we-0016",
+  "name": "Client 0016",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 31,
+  "total_spent": 32138,
+  "hire_rate": 0.39
+ },
+ "c-dev-we-0017": {
+  "client_id": "c-dev-we-0017",
+  "name": "Client 0017",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 29,
+  "total_spent": 13440,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0018": {
+  "client_id": "c-dev-we-0018",
+  "name": "Client 0018",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 24,
+  "total_spent": 14943,
+  "hire_rate": 0.62
+ },
+ "c-dev-we-0019": {
+  "client_id": "c-dev-we-0019",
+  "name": "Client 0019",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 13,
+  "total_spent": 47495,
+  "hire_rate": 0.44
+ },
+ "c-dev-we-0020": {
+  "client_id": "c-dev-we-0020",
+  "name": "Client 0020",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 36,
+  "total_spent": 40285,
+  "hire_rate": 0.33
+ },
+ "c-dev-we-0021": {
+  "client_id": "c-dev-we-0021",
+  "name": "Client 0021",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 33,
+  "total_spent": 16630,
+  "hire_rate": 0.49
+ },
+ "c-dev-we-0022": {
+  "client_id": "c-dev-we-0022",
+  "name": "Client 0022",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 37,
+  "total_spent": 40799,
+  "hire_rate": 0.59
+ },
+ "c-dev-we-0023": {
+  "client_id": "c-dev-we-0023",
+  "name": "Client 0023",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 3,
+  "total_spent": 2713,
+  "hire_rate": 0.72
+ },
+ "c-dev-we-0024": {
+  "client_id": "c-dev-we-0024",
+  "name": "Client 0024",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 28,
+  "total_spent": 11293,
+  "hire_rate": 0.35
+ },
+ "c-dev-we-0025": {
+  "client_id": "c-dev-we-0025",
+  "name": "Client 0025",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 1,
+  "total_spent": 24292,
+  "hire_rate": 0.84
+ },
+ "c-dev-we-0026": {
+  "client_id": "c-dev-we-0026",
+  "name": "Client 0026",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 23,
+  "total_spent": 15923,
+  "hire_rate": 0.58
+ },
+ "c-dev-we-0027": {
+  "client_id": "c-dev-we-0027",
+  "name": "Client 0027",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 23,
+  "total_spent": 7421,
+  "hire_rate": 0.51
+ },
+ "c-dev-we-0028": {
+  "client_id": "c-dev-we-0028",
+  "name": "Client 0028",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 30,
+  "total_spent": 20888,
+  "hire_rate": 0.84
+ },
+ "c-dev-we-0029": {
+  "client_id": "c-dev-we-0029",
+  "name": "Client 0029",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 38,
+  "total_spent": 15364,
+  "hire_rate": 0.56
+ },
+ "c-dev-we-0030": {
+  "client_id": "c-dev-we-0030",
+  "name": "Client 0030",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 30,
+  "total_spent": 26935,
+  "hire_rate": 0.43
+ },
+ "c-dev-we-0031": {
+  "client_id": "c-dev-we-0031",
+  "name": "Client 0031",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 39,
+  "total_spent": 57700,
+  "hire_rate": 0.75
+ },
+ "c-dev-we-0032": {
+  "client_id": "c-dev-we-0032",
+  "name": "Client 0032",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 2,
+  "total_spent": 28533,
+  "hire_rate": 0.74
+ },
+ "c-dev-we-0033": {
+  "client_id": "c-dev-we-0033",
+  "name": "Client 0033",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 21,
+  "total_spent": 10406,
+  "hire_rate": 0.41
+ },
+ "c-dev-we-0034": {
+  "client_id": "c-dev-we-0034",
+  "name": "Client 0034",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 7,
+  "total_spent": 1938,
+  "hire_rate": 0.8
+ },
+ "c-dev-we-0035": {
+  "client_id": "c-dev-we-0035",
+  "name": "Client 0035",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 16,
+  "total_spent": 25914,
+  "hire_rate": 0.87
+ },
+ "c-dev-we-0036": {
+  "client_id": "c-dev-we-0036",
+  "name": "Client 0036",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 33,
+  "total_spent": 20056,
+  "hire_rate": 0.75
+ },
+ "c-dev-we-0037": {
+  "client_id": "c-dev-we-0037",
+  "name": "Client 0037",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 23,
+  "total_spent": 7367,
+  "hire_rate": 0.52
+ },
+ "c-dev-we-0038": {
+  "client_id": "c-dev-we-0038",
+  "name": "Client 0038",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 39,
+  "total_spent": 12664,
+  "hire_rate": 0.36
+ },
+ "c-dev-we-0039": {
+  "client_id": "c-dev-we-0039",
+  "name": "Client 0039",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 19,
+  "total_spent": 52612,
+  "hire_rate": 0.57
+ },
+ "c-dev-we-0040": {
+  "client_id": "c-dev-we-0040",
+  "name": "Client 0040",
+  "payment_verified": false,
+  "average_rating": 4.8,
+  "completed_projects": 21,
+  "total_spent": 21869,
+  "hire_rate": 0.83
+ },
+ "c-dev-we-0041": {
+  "client_id": "c-dev-we-0041",
+  "name": "Client 0041",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 18,
+  "total_spent": 38156,
+  "hire_rate": 0.38
+ },
+ "c-dev-we-0042": {
+  "client_id": "c-dev-we-0042",
+  "name": "Client 0042",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 39,
+  "total_spent": 56510,
+  "hire_rate": 0.4
+ },
+ "c-dev-we-0043": {
+  "client_id": "c-dev-we-0043",
+  "name": "Client 0043",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 8,
+  "total_spent": 32445,
+  "hire_rate": 0.71
+ },
+ "c-dev-we-0044": {
+  "client_id": "c-dev-we-0044",
+  "name": "Client 0044",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 11,
+  "total_spent": 32538,
+  "hire_rate": 0.64
+ },
+ "c-dev-we-0045": {
+  "client_id": "c-dev-we-0045",
+  "name": "Client 0045",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 24,
+  "total_spent": 40074,
+  "hire_rate": 0.86
+ },
+ "c-dev-we-0046": {
+  "client_id": "c-dev-we-0046",
+  "name": "Client 0046",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 1,
+  "total_spent": 1507,
+  "hire_rate": 0.34
+ },
+ "c-dev-we-0047": {
+  "client_id": "c-dev-we-0047",
+  "name": "Client 0047",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 39,
+  "total_spent": 12225,
+  "hire_rate": 0.77
+ },
+ "c-dev-we-0048": {
+  "client_id": "c-dev-we-0048",
+  "name": "Client 0048",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 16,
+  "total_spent": 16112,
+  "hire_rate": 0.88
+ },
+ "c-dev-we-0049": {
+  "client_id": "c-dev-we-0049",
+  "name": "Client 0049",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 1,
+  "total_spent": 1609,
+  "hire_rate": 0.67
+ },
+ "c-dev-we-0050": {
+  "client_id": "c-dev-we-0050",
+  "name": "Client 0050",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 15,
+  "total_spent": 45570,
+  "hire_rate": 0.4
+ },
+ "c-dev-we-0051": {
+  "client_id": "c-dev-we-0051",
+  "name": "Client 0051",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 1,
+  "total_spent": 51530,
+  "hire_rate": 0.37
+ },
+ "c-dev-we-0052": {
+  "client_id": "c-dev-we-0052",
+  "name": "Client 0052",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 17,
+  "total_spent": 9923,
+  "hire_rate": 0.95
+ },
+ "c-dev-we-0053": {
+  "client_id": "c-dev-we-0053",
+  "name": "Client 0053",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 39,
+  "total_spent": 58349,
+  "hire_rate": 0.56
+ },
+ "c-dev-we-0054": {
+  "client_id": "c-dev-we-0054",
+  "name": "Client 0054",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 1,
+  "total_spent": 10370,
+  "hire_rate": 0.73
+ },
+ "c-dev-we-0055": {
+  "client_id": "c-dev-we-0055",
+  "name": "Client 0055",
+  "payment_verified": false,
+  "average_rating": 3.9,
+  "completed_projects": 7,
+  "total_spent": 39513,
+  "hire_rate": 0.33
+ },
+ "c-dev-we-0056": {
+  "client_id": "c-dev-we-0056",
+  "name": "Client 0056",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 38,
+  "total_spent": 53455,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0057": {
+  "client_id": "c-dev-we-0057",
+  "name": "Client 0057",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 30,
+  "total_spent": 30712,
+  "hire_rate": 0.36
+ },
+ "c-dev-we-0058": {
+  "client_id": "c-dev-we-0058",
+  "name": "Client 0058",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 5,
+  "total_spent": 43360,
+  "hire_rate": 0.75
+ },
+ "c-dev-we-0059": {
+  "client_id": "c-dev-we-0059",
+  "name": "Client 0059",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 13,
+  "total_spent": 6908,
+  "hire_rate": 0.66
+ },
+ "c-dev-we-0060": {
+  "client_id": "c-dev-we-0060",
+  "name": "Client 0060",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 14,
+  "total_spent": 55647,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0061": {
+  "client_id": "c-dev-we-0061",
+  "name": "Client 0061",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 37,
+  "total_spent": 22587,
+  "hire_rate": 0.53
+ },
+ "c-dev-we-0062": {
+  "client_id": "c-dev-we-0062",
+  "name": "Client 0062",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 30,
+  "total_spent": 11442,
+  "hire_rate": 0.47
+ },
+ "c-dev-we-0063": {
+  "client_id": "c-dev-we-0063",
+  "name": "Client 0063",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 27,
+  "total_spent": 12005,
+  "hire_rate": 0.73
+ },
+ "c-dev-we-0064": {
+  "client_id": "c-dev-we-0064",
+  "name": "Client 0064",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 28,
+  "total_spent": 36376,
+  "hire_rate": 0.68
+ },
+ "c-dev-we-0065": {
+  "client_id": "c-dev-we-0065",
+  "name": "Client 0065",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 31,
+  "total_spent": 53601,
+  "hire_rate": 0.84
+ },
+ "c-dev-we-0066": {
+  "client_id": "c-dev-we-0066",
+  "name": "Client 0066",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 20,
+  "total_spent": 6592,
+  "hire_rate": 0.92
+ },
+ "c-dev-we-0067": {
+  "client_id": "c-dev-we-0067",
+  "name": "Client 0067",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 3,
+  "total_spent": 26161,
+  "hire_rate": 0.31
+ },
+ "c-dev-we-0068": {
+  "client_id": "c-dev-we-0068",
+  "name": "Client 0068",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 2,
+  "total_spent": 51135,
+  "hire_rate": 0.57
+ },
+ "c-dev-we-0069": {
+  "client_id": "c-dev-we-0069",
+  "name": "Client 0069",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 26,
+  "total_spent": 685,
+  "hire_rate": 0.59
+ },
+ "c-dev-we-0070": {
+  "client_id": "c-dev-we-0070",
+  "name": "Client 0070",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 35,
+  "total_spent": 17606,
+  "hire_rate": 0.54
+ },
+ "c-dev-we-0071": {
+  "client_id": "c-dev-we-0071",
+  "name": "Client 0071",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 10,
+  "total_spent": 16092,
+  "hire_rate": 0.55
+ },
+ "c-dev-we-0072": {
+  "client_id": "c-dev-we-0072",
+  "name": "Client 0072",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 24,
+  "total_spent": 9789,
+  "hire_rate": 0.92
+ },
+ "c-dev-we-0073": {
+  "client_id": "c-dev-we-0073",
+  "name": "Client 0073",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 3,
+  "total_spent": 50836,
+  "hire_rate": 0.73
+ },
+ "c-dev-we-0074": {
+  "client_id": "c-dev-we-0074",
+  "name": "Client 0074",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 13,
+  "total_spent": 12735,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0075": {
+  "client_id": "c-dev-we-0075",
+  "name": "Client 0075",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 30,
+  "total_spent": 18086,
+  "hire_rate": 0.32
+ },
+ "c-dev-we-0076": {
+  "client_id": "c-dev-we-0076",
+  "name": "Client 0076",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 8,
+  "total_spent": 24059,
+  "hire_rate": 0.72
+ },
+ "c-dev-we-0077": {
+  "client_id": "c-dev-we-0077",
+  "name": "Client 0077",
+  "payment_verified": false,
+  "average_rating": 3.5,
+  "completed_projects": 2,
+  "total_spent": 26,
+  "hire_rate": 0.19
+ },
+ "c-dev-we-0078": {
+  "client_id": "c-dev-we-0078",
+  "name": "Client 0078",
+  "payment_verified": false,
+  "average_rating": 3.5,
+  "completed_projects": 0,
+  "total_spent": 50,
+  "hire_rate": 0.17
+ },
+ "c-dev-we-0079": {
+  "client_id": "c-dev-we-0079",
+  "name": "Client 0079",
+  "payment_verified": false,
+  "average_rating": 2.3,
+  "completed_projects": 0,
+  "total_spent": 57,
+  "hire_rate": 0.1
+ },
+ "c-dev-we-0080": {
+  "client_id": "c-dev-we-0080",
+  "name": "Client 0080",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 24,
+  "total_spent": 19183,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0081": {
+  "client_id": "c-dev-we-0081",
+  "name": "Client 0081",
+  "payment_verified": false,
+  "average_rating": 3.3,
+  "completed_projects": 2,
+  "total_spent": 131,
+  "hire_rate": 0.05
+ },
+ "c-dev-we-0082": {
+  "client_id": "c-dev-we-0082",
+  "name": "Client 0082",
+  "payment_verified": false,
+  "average_rating": 1.5,
+  "completed_projects": 0,
+  "total_spent": 131,
+  "hire_rate": 0.14
+ },
+ "c-dev-we-0083": {
+  "client_id": "c-dev-we-0083",
+  "name": "Client 0083",
+  "payment_verified": false,
+  "average_rating": 1.6,
+  "completed_projects": 2,
+  "total_spent": 47,
+  "hire_rate": 0.01
+ },
+ "c-dev-we-0084": {
+  "client_id": "c-dev-we-0084",
+  "name": "Client 0084",
+  "payment_verified": false,
+  "average_rating": 3.6,
+  "completed_projects": 0,
+  "total_spent": 110,
+  "hire_rate": 0.04
+ },
+ "c-dev-we-0085": {
+  "client_id": "c-dev-we-0085",
+  "name": "Client 0085",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 1,
+  "total_spent": 33306,
+  "hire_rate": 0.68
+ },
+ "c-dev-we-0086": {
+  "client_id": "c-dev-we-0086",
+  "name": "Client 0086",
+  "payment_verified": false,
+  "average_rating": 3.0,
+  "completed_projects": 1,
+  "total_spent": 34,
+  "hire_rate": 0.09
+ },
+ "c-dev-we-0087": {
+  "client_id": "c-dev-we-0087",
+  "name": "Client 0087",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 23,
+  "total_spent": 37832,
+  "hire_rate": 0.32
+ },
+ "c-dev-we-0088": {
+  "client_id": "c-dev-we-0088",
+  "name": "Client 0088",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 2,
+  "total_spent": 28651,
+  "hire_rate": 0.89
+ },
+ "c-dev-we-0089": {
+  "client_id": "c-dev-we-0089",
+  "name": "Client 0089",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 24,
+  "total_spent": 57696,
+  "hire_rate": 0.79
+ },
+ "c-dev-we-0090": {
+  "client_id": "c-dev-we-0090",
+  "name": "Client 0090",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 35,
+  "total_spent": 18590,
+  "hire_rate": 0.65
+ },
+ "c-dev-we-0091": {
+  "client_id": "c-dev-we-0091",
+  "name": "Client 0091",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 19,
+  "total_spent": 23186,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0092": {
+  "client_id": "c-dev-we-0092",
+  "name": "Client 0092",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 37,
+  "total_spent": 20191,
+  "hire_rate": 0.87
+ },
+ "c-dev-we-0093": {
+  "client_id": "c-dev-we-0093",
+  "name": "Client 0093",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 20,
+  "total_spent": 58107,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0094": {
+  "client_id": "c-dev-we-0094",
+  "name": "Client 0094",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 19,
+  "total_spent": 18510,
+  "hire_rate": 0.61
+ },
+ "c-dev-we-0095": {
+  "client_id": "c-dev-we-0095",
+  "name": "Client 0095",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 34,
+  "total_spent": 33616,
+  "hire_rate": 0.88
+ },
+ "c-dev-we-0096": {
+  "client_id": "c-dev-we-0096",
+  "name": "Client 0096",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 18,
+  "total_spent": 50620,
+  "hire_rate": 0.58
+ },
+ "c-dev-we-0097": {
+  "client_id": "c-dev-we-0097",
+  "name": "Client 0097",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 1,
+  "total_spent": 35636,
+  "hire_rate": 0.42
+ },
+ "c-dev-we-0098": {
+  "client_id": "c-dev-we-0098",
+  "name": "Client 0098",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 8,
+  "total_spent": 570,
+  "hire_rate": 0.62
+ },
+ "c-dev-we-0099": {
+  "client_id": "c-dev-we-0099",
+  "name": "Client 0099",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 37,
+  "total_spent": 26953,
+  "hire_rate": 0.36
+ },
+ "c-dev-we-0100": {
+  "client_id": "c-dev-we-0100",
+  "name": "Client 0100",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 13,
+  "total_spent": 7113,
+  "hire_rate": 0.39
+ },
+ "c-dev-we-0101": {
+  "client_id": "c-dev-we-0101",
+  "name": "Client 0101",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 13,
+  "total_spent": 34345,
+  "hire_rate": 0.38
+ },
+ "c-dev-we-0102": {
+  "client_id": "c-dev-we-0102",
+  "name": "Client 0102",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 37,
+  "total_spent": 48968,
+  "hire_rate": 0.74
+ },
+ "c-dev-we-0103": {
+  "client_id": "c-dev-we-0103",
+  "name": "Client 0103",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 38,
+  "total_spent": 50450,
+  "hire_rate": 0.36
+ },
+ "c-dev-we-0104": {
+  "client_id": "c-dev-we-0104",
+  "name": "Client 0104",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 6,
+  "total_spent": 51004,
+  "hire_rate": 0.87
+ },
+ "c-dev-we-0105": {
+  "client_id": "c-dev-we-0105",
+  "name": "Client 0105",
+  "payment_verified": false,
+  "average_rating": 4.6,
+  "completed_projects": 17,
+  "total_spent": 46539,
+  "hire_rate": 0.41
+ },
+ "c-dev-we-0106": {
+  "client_id": "c-dev-we-0106",
+  "name": "Client 0106",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 32,
+  "total_spent": 38795,
+  "hire_rate": 0.71
+ },
+ "c-dev-we-0107": {
+  "client_id": "c-dev-we-0107",
+  "name": "Client 0107",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 2,
+  "total_spent": 28424,
+  "hire_rate": 0.6
+ },
+ "c-dev-we-0108": {
+  "client_id": "c-dev-we-0108",
+  "name": "Client 0108",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 2,
+  "total_spent": 19516,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0109": {
+  "client_id": "c-dev-we-0109",
+  "name": "Client 0109",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 36,
+  "total_spent": 20152,
+  "hire_rate": 0.44
+ },
+ "c-dev-we-0110": {
+  "client_id": "c-dev-we-0110",
+  "name": "Client 0110",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 28,
+  "total_spent": 52665,
+  "hire_rate": 0.65
+ },
+ "c-dev-we-0111": {
+  "client_id": "c-dev-we-0111",
+  "name": "Client 0111",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 11,
+  "total_spent": 17675,
+  "hire_rate": 0.32
+ },
+ "c-dev-we-0112": {
+  "client_id": "c-dev-we-0112",
+  "name": "Client 0112",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 11,
+  "total_spent": 12052,
+  "hire_rate": 0.51
+ },
+ "c-dev-we-0113": {
+  "client_id": "c-dev-we-0113",
+  "name": "Client 0113",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 24,
+  "total_spent": 53165,
+  "hire_rate": 0.31
+ },
+ "c-dev-we-0114": {
+  "client_id": "c-dev-we-0114",
+  "name": "Client 0114",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 3,
+  "total_spent": 40693,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0115": {
+  "client_id": "c-dev-we-0115",
+  "name": "Client 0115",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 38,
+  "total_spent": 25357,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0116": {
+  "client_id": "c-dev-we-0116",
+  "name": "Client 0116",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 35,
+  "total_spent": 47406,
+  "hire_rate": 0.37
+ },
+ "c-dev-we-0117": {
+  "client_id": "c-dev-we-0117",
+  "name": "Client 0117",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 40,
+  "total_spent": 33957,
+  "hire_rate": 0.71
+ },
+ "c-dev-we-0118": {
+  "client_id": "c-dev-we-0118",
+  "name": "Client 0118",
+  "payment_verified": false,
+  "average_rating": 4.5,
+  "completed_projects": 40,
+  "total_spent": 30345,
+  "hire_rate": 0.34
+ },
+ "c-dev-we-0119": {
+  "client_id": "c-dev-we-0119",
+  "name": "Client 0119",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 15,
+  "total_spent": 11933,
+  "hire_rate": 0.58
+ },
+ "c-dev-we-0120": {
+  "client_id": "c-dev-we-0120",
+  "name": "Client 0120",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 13,
+  "total_spent": 4148,
+  "hire_rate": 0.74
+ },
+ "c-dev-we-0121": {
+  "client_id": "c-dev-we-0121",
+  "name": "Client 0121",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 5,
+  "total_spent": 29315,
+  "hire_rate": 0.33
+ },
+ "c-dev-we-0122": {
+  "client_id": "c-dev-we-0122",
+  "name": "Client 0122",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 15,
+  "total_spent": 25414,
+  "hire_rate": 0.63
+ },
+ "c-dev-we-0123": {
+  "client_id": "c-dev-we-0123",
+  "name": "Client 0123",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 26,
+  "total_spent": 12506,
+  "hire_rate": 0.35
+ },
+ "c-dev-we-0124": {
+  "client_id": "c-dev-we-0124",
+  "name": "Client 0124",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 9,
+  "total_spent": 34184,
+  "hire_rate": 0.41
+ },
+ "c-dev-we-0125": {
+  "client_id": "c-dev-we-0125",
+  "name": "Client 0125",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 20,
+  "total_spent": 57316,
+  "hire_rate": 0.55
+ },
+ "c-dev-we-0126": {
+  "client_id": "c-dev-we-0126",
+  "name": "Client 0126",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 19,
+  "total_spent": 35656,
+  "hire_rate": 0.68
+ },
+ "c-dev-we-0127": {
+  "client_id": "c-dev-we-0127",
+  "name": "Client 0127",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 18,
+  "total_spent": 17344,
+  "hire_rate": 0.73
+ },
+ "c-dev-we-0128": {
+  "client_id": "c-dev-we-0128",
+  "name": "Client 0128",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 10,
+  "total_spent": 37521,
+  "hire_rate": 0.85
+ },
+ "c-dev-we-0129": {
+  "client_id": "c-dev-we-0129",
+  "name": "Client 0129",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 3,
+  "total_spent": 51595,
+  "hire_rate": 0.64
+ },
+ "c-dev-we-0130": {
+  "client_id": "c-dev-we-0130",
+  "name": "Client 0130",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 27,
+  "total_spent": 57408,
+  "hire_rate": 0.62
+ },
+ "c-dev-we-0131": {
+  "client_id": "c-dev-we-0131",
+  "name": "Client 0131",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 30,
+  "total_spent": 53385,
+  "hire_rate": 0.31
+ },
+ "c-dev-we-0132": {
+  "client_id": "c-dev-we-0132",
+  "name": "Client 0132",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 32,
+  "total_spent": 12861,
+  "hire_rate": 0.33
+ },
+ "c-dev-we-0133": {
+  "client_id": "c-dev-we-0133",
+  "name": "Client 0133",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 4,
+  "total_spent": 32903,
+  "hire_rate": 0.93
+ },
+ "c-dev-we-0134": {
+  "client_id": "c-dev-we-0134",
+  "name": "Client 0134",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 35,
+  "total_spent": 44226,
+  "hire_rate": 0.65
+ },
+ "c-dev-we-0135": {
+  "client_id": "c-dev-we-0135",
+  "name": "Client 0135",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 24,
+  "total_spent": 12855,
+  "hire_rate": 0.89
+ },
+ "c-dev-we-0136": {
+  "client_id": "c-dev-we-0136",
+  "name": "Client 0136",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 6,
+  "total_spent": 10176,
+  "hire_rate": 0.71
+ },
+ "c-dev-we-0137": {
+  "client_id": "c-dev-we-0137",
+  "name": "Client 0137",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 17,
+  "total_spent": 48330,
+  "hire_rate": 0.72
+ },
+ "c-dev-we-0138": {
+  "client_id": "c-dev-we-0138",
+  "name": "Client 0138",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 40,
+  "total_spent": 41924,
+  "hire_rate": 0.39
+ },
+ "c-dev-we-0139": {
+  "client_id": "c-dev-we-0139",
+  "name": "Client 0139",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 36,
+  "total_spent": 50522,
+  "hire_rate": 0.44
+ },
+ "c-dev-we-0140": {
+  "client_id": "c-dev-we-0140",
+  "name": "Client 0140",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 16,
+  "total_spent": 52355,
+  "hire_rate": 0.73
+ },
+ "c-dev-we-0141": {
+  "client_id": "c-dev-we-0141",
+  "name": "Client 0141",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 3,
+  "total_spent": 30120,
+  "hire_rate": 0.49
+ },
+ "c-dev-we-0142": {
+  "client_id": "c-dev-we-0142",
+  "name": "Client 0142",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 12,
+  "total_spent": 6899,
+  "hire_rate": 0.44
+ },
+ "c-dev-we-0143": {
+  "client_id": "c-dev-we-0143",
+  "name": "Client 0143",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 26,
+  "total_spent": 13682,
+  "hire_rate": 0.47
+ },
+ "c-dev-we-0144": {
+  "client_id": "c-dev-we-0144",
+  "name": "Client 0144",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 2,
+  "total_spent": 21732,
+  "hire_rate": 0.51
+ },
+ "c-dev-we-0145": {
+  "client_id": "c-dev-we-0145",
+  "name": "Client 0145",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 9,
+  "total_spent": 9857,
+  "hire_rate": 0.65
+ },
+ "c-dev-we-0146": {
+  "client_id": "c-dev-we-0146",
+  "name": "Client 0146",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 29,
+  "total_spent": 44703,
+  "hire_rate": 0.43
+ },
+ "c-dev-we-0147": {
+  "client_id": "c-dev-we-0147",
+  "name": "Client 0147",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 6,
+  "total_spent": 37826,
+  "hire_rate": 0.41
+ },
+ "c-dev-we-0148": {
+  "client_id": "c-dev-we-0148",
+  "name": "Client 0148",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 31,
+  "total_spent": 12236,
+  "hire_rate": 0.63
+ },
+ "c-dev-we-0149": {
+  "client_id": "c-dev-we-0149",
+  "name": "Client 0149",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 12,
+  "total_spent": 13735,
+  "hire_rate": 0.69
+ },
+ "c-dev-we-0150": {
+  "client_id": "c-dev-we-0150",
+  "name": "Client 0150",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 30,
+  "total_spent": 21346,
+  "hire_rate": 0.46
+ },
+ "c-dev-we-0151": {
+  "client_id": "c-dev-we-0151",
+  "name": "Client 0151",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 30,
+  "total_spent": 43788,
+  "hire_rate": 0.81
+ },
+ "c-dev-we-0152": {
+  "client_id": "c-dev-we-0152",
+  "name": "Client 0152",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 9,
+  "total_spent": 6356,
+  "hire_rate": 0.79
+ },
+ "c-dev-we-0153": {
+  "client_id": "c-dev-we-0153",
+  "name": "Client 0153",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 8,
+  "total_spent": 33980,
+  "hire_rate": 0.62
+ },
+ "c-dev-we-0154": {
+  "client_id": "c-dev-we-0154",
+  "name": "Client 0154",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 32,
+  "total_spent": 40433,
+  "hire_rate": 0.36
+ },
+ "c-dev-we-0155": {
+  "client_id": "c-dev-we-0155",
+  "name": "Client 0155",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 18,
+  "total_spent": 40827,
+  "hire_rate": 0.38
+ },
+ "c-dev-we-0156": {
+  "client_id": "c-dev-we-0156",
+  "name": "Client 0156",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 10,
+  "total_spent": 7694,
+  "hire_rate": 0.59
+ },
+ "c-dev-we-0157": {
+  "client_id": "c-dev-we-0157",
+  "name": "Client 0157",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 9,
+  "total_spent": 23898,
+  "hire_rate": 0.79
+ },
+ "c-dev-we-0158": {
+  "client_id": "c-dev-we-0158",
+  "name": "Client 0158",
+  "payment_verified": false,
+  "average_rating": 4.5,
+  "completed_projects": 17,
+  "total_spent": 40475,
+  "hire_rate": 0.52
+ },
+ "c-dev-we-0159": {
+  "client_id": "c-dev-we-0159",
+  "name": "Client 0159",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 18,
+  "total_spent": 5613,
+  "hire_rate": 0.38
+ },
+ "c-dev-we-0160": {
+  "client_id": "c-dev-we-0160",
+  "name": "Client 0160",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 21,
+  "total_spent": 43800,
+  "hire_rate": 0.66
+ },
+ "c-dev-we-0161": {
+  "client_id": "c-dev-we-0161",
+  "name": "Client 0161",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 7,
+  "total_spent": 33774,
+  "hire_rate": 0.42
+ },
+ "c-dev-we-0162": {
+  "client_id": "c-dev-we-0162",
+  "name": "Client 0162",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 35,
+  "total_spent": 46836,
+  "hire_rate": 0.33
+ },
+ "c-dev-we-0163": {
+  "client_id": "c-dev-we-0163",
+  "name": "Client 0163",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 35,
+  "total_spent": 52061,
+  "hire_rate": 0.89
+ },
+ "c-dev-we-0164": {
+  "client_id": "c-dev-we-0164",
+  "name": "Client 0164",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 5,
+  "total_spent": 24061,
+  "hire_rate": 0.73
+ },
+ "c-dev-we-0165": {
+  "client_id": "c-dev-we-0165",
+  "name": "Client 0165",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 19,
+  "total_spent": 19687,
+  "hire_rate": 0.56
+ },
+ "c-dev-we-0166": {
+  "client_id": "c-dev-we-0166",
+  "name": "Client 0166",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 10,
+  "total_spent": 50699,
+  "hire_rate": 0.59
+ },
+ "c-dev-we-0167": {
+  "client_id": "c-dev-we-0167",
+  "name": "Client 0167",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 2,
+  "total_spent": 26851,
+  "hire_rate": 0.5
+ },
+ "c-dev-we-0168": {
+  "client_id": "c-dev-we-0168",
+  "name": "Client 0168",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 7,
+  "total_spent": 54631,
+  "hire_rate": 0.63
+ },
+ "c-dev-we-0169": {
+  "client_id": "c-dev-we-0169",
+  "name": "Client 0169",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 29,
+  "total_spent": 28006,
+  "hire_rate": 0.37
+ },
+ "c-dev-we-0170": {
+  "client_id": "c-dev-we-0170",
+  "name": "Client 0170",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 9,
+  "total_spent": 32636,
+  "hire_rate": 0.48
+ },
+ "c-dev-we-0171": {
+  "client_id": "c-dev-we-0171",
+  "name": "Client 0171",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 5,
+  "total_spent": 38012,
+  "hire_rate": 0.75
+ },
+ "c-dev-we-0172": {
+  "client_id": "c-dev-we-0172",
+  "name": "Client 0172",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 14,
+  "total_spent": 26124,
+  "hire_rate": 0.69
+ },
+ "c-dev-we-0173": {
+  "client_id": "c-dev-we-0173",
+  "name": "Client 0173",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 8,
+  "total_spent": 15608,
+  "hire_rate": 0.79
+ },
+ "c-dev-we-0174": {
+  "client_id": "c-dev-we-0174",
+  "name": "Client 0174",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 10,
+  "total_spent": 11301,
+  "hire_rate": 0.32
+ },
+ "c-dev-we-0175": {
+  "client_id": "c-dev-we-0175",
+  "name": "Client 0175",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 40,
+  "total_spent": 13964,
+  "hire_rate": 0.34
+ },
+ "c-dev-we-0176": {
+  "client_id": "c-dev-we-0176",
+  "name": "Client 0176",
+  "payment_verified": false,
+  "average_rating": 4.2,
+  "completed_projects": 20,
+  "total_spent": 40889,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0177": {
+  "client_id": "c-dev-we-0177",
+  "name": "Client 0177",
+  "payment_verified": false,
+  "average_rating": 3.5,
+  "completed_projects": 1,
+  "total_spent": 183,
+  "hire_rate": 0.17
+ },
+ "c-dev-we-0178": {
+  "client_id": "c-dev-we-0178",
+  "name": "Client 0178",
+  "payment_verified": false,
+  "average_rating": 1.7,
+  "completed_projects": 1,
+  "total_spent": 110,
+  "hire_rate": 0.17
+ },
+ "c-dev-we-0179": {
+  "client_id": "c-dev-we-0179",
+  "name": "Client 0179",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 1,
+  "total_spent": 33526,
+  "hire_rate": 0.72
+ },
+ "c-dev-we-0180": {
+  "client_id": "c-dev-we-0180",
+  "name": "Client 0180",
+  "payment_verified": false,
+  "average_rating": 1.7,
+  "completed_projects": 2,
+  "total_spent": 10,
+  "hire_rate": 0.1
+ },
+ "c-dev-we-0181": {
+  "client_id": "c-dev-we-0181",
+  "name": "Client 0181",
+  "payment_verified": false,
+  "average_rating": 3.2,
+  "completed_projects": 2,
+  "total_spent": 87,
+  "hire_rate": 0.11
+ },
+ "c-dev-we-0182": {
+  "client_id": "c-dev-we-0182",
+  "name": "Client 0182",
+  "payment_verified": false,
+  "average_rating": 2.8,
+  "completed_projects": 0,
+  "total_spent": 110,
+  "hire_rate": 0.12
+ },
+ "c-dev-we-0183": {
+  "client_id": "c-dev-we-0183",
+  "name": "Client 0183",
+  "payment_verified": false,
+  "average_rating": 2.2,
+  "completed_projects": 2,
+  "total_spent": 186,
+  "hire_rate": 0.12
+ },
+ "c-dev-we-0184": {
+  "client_id": "c-dev-we-0184",
+  "name": "Client 0184",
+  "payment_verified": false,
+  "average_rating": 2.8,
+  "completed_projects": 1,
+  "total_spent": 188,
+  "hire_rate": 0.18
+ },
+ "c-dev-we-0185": {
+  "client_id": "c-dev-we-0185",
+  "name": "Client 0185",
+  "payment_verified": false,
+  "average_rating": 1.6,
+  "completed_projects": 2,
+  "total_spent": 29,
+  "hire_rate": 0.13
+ },
+ "c-dev-we-0186": {
+  "client_id": "c-dev-we-0186",
+  "name": "Client 0186",
+  "payment_verified": false,
+  "average_rating": 2.5,
+  "completed_projects": 1,
+  "total_spent": 5,
+  "hire_rate": 0.15
+ },
+ "c-dev-we-0187": {
+  "client_id": "c-dev-we-0187",
+  "name": "Client 0187",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 23,
+  "total_spent": 48062,
+  "hire_rate": 0.51
+ },
+ "c-dev-we-0188": {
+  "client_id": "c-dev-we-0188",
+  "name": "Client 0188",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 30,
+  "total_spent": 56924,
+  "hire_rate": 0.32
+ },
+ "c-dev-we-0189": {
+  "client_id": "c-dev-we-0189",
+  "name": "Client 0189",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 35,
+  "total_spent": 59572,
+  "hire_rate": 0.84
+ },
+ "c-dev-we-0190": {
+  "client_id": "c-dev-we-0190",
+  "name": "Client 0190",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 14,
+  "total_spent": 59283,
+  "hire_rate": 0.62
+ },
+ "c-dev-we-0191": {
+  "client_id": "c-dev-we-0191",
+  "name": "Client 0191",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 26,
+  "total_spent": 28891,
+  "hire_rate": 0.69
+ },
+ "c-dev-we-0192": {
+  "client_id": "c-dev-we-0192",
+  "name": "Client 0192",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 6,
+  "total_spent": 45257,
+  "hire_rate": 0.8
+ },
+ "c-dev-we-0193": {
+  "client_id": "c-dev-we-0193",
+  "name": "Client 0193",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 22,
+  "total_spent": 9906,
+  "hire_rate": 0.89
+ },
+ "c-dev-we-0194": {
+  "client_id": "c-dev-we-0194",
+  "name": "Client 0194",
+  "payment_verified": false,
+  "average_rating": 3.9,
+  "completed_projects": 25,
+  "total_spent": 35443,
+  "hire_rate": 0.61
+ },
+ "c-dev-we-0195": {
+  "client_id": "c-dev-we-0195",
+  "name": "Client 0195",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 13,
+  "total_spent": 2404,
+  "hire_rate": 0.78
+ },
+ "c-dev-we-0196": {
+  "client_id": "c-dev-we-0196",
+  "name": "Client 0196",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 37,
+  "total_spent": 22598,
+  "hire_rate": 0.9
+ },
+ "c-dev-we-0197": {
+  "client_id": "c-dev-we-0197",
+  "name": "Client 0197",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 20,
+  "total_spent": 42524,
+  "hire_rate": 0.32
+ },
+ "c-dev-we-0198": {
+  "client_id": "c-dev-we-0198",
+  "name": "Client 0198",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 36,
+  "total_spent": 6132,
+  "hire_rate": 0.86
+ },
+ "c-dev-we-0199": {
+  "client_id": "c-dev-we-0199",
+  "name": "Client 0199",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 19,
+  "total_spent": 59074,
+  "hire_rate": 0.54
+ },
+ "c-dev-da-0000": {
+  "client_id": "c-dev-da-0000",
+  "name": "Client 0000",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 40,
+  "total_spent": 46024,
+  "hire_rate": 0.41
+ },
+ "c-dev-da-0001": {
+  "client_id": "c-dev-da-0001",
+  "name": "Client 0001",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 4,
+  "total_spent": 47817,
+  "hire_rate": 0.92
+ },
+ "c-dev-da-0002": {
+  "client_id": "c-dev-da-0002",
+  "name": "Client 0002",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 35,
+  "total_spent": 51032,
+  "hire_rate": 0.5
+ },
+ "c-dev-da-0003": {
+  "client_id": "c-dev-da-0003",
+  "name": "Client 0003",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 20,
+  "total_spent": 42133,
+  "hire_rate": 0.53
+ },
+ "c-dev-da-0004": {
+  "client_id": "c-dev-da-0004",
+  "name": "Client 0004",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 40,
+  "total_spent": 32229,
+  "hire_rate": 0.37
+ },
+ "c-dev-da-0005": {
+  "client_id": "c-dev-da-0005",
+  "name": "Client 0005",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 15,
+  "total_spent": 30181,
+  "hire_rate": 0.52
+ },
+ "c-dev-da-0006": {
+  "client_id": "c-dev-da-0006",
+  "name": "Client 0006",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 12,
+  "total_spent": 2853,
+  "hire_rate": 0.65
+ },
+ "c-dev-da-0007": {
+  "client_id": "c-dev-da-0007",
+  "name": "Client 0007",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 35,
+  "total_spent": 16553,
+  "hire_rate": 0.46
+ },
+ "c-dev-da-0008": {
+  "client_id": "c-dev-da-0008",
+  "name": "Client 0008",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 40,
+  "total_spent": 54658,
+  "hire_rate": 0.57
+ },
+ "c-dev-da-0009": {
+  "client_id": "c-dev-da-0009",
+  "name": "Client 0009",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 14,
+  "total_spent": 57054,
+  "hire_rate": 0.74
+ },
+ "c-dev-da-0010": {
+  "client_id": "c-dev-da-0010",
+  "name": "Client 0010",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 37,
+  "total_spent": 14371,
+  "hire_rate": 0.58
+ },
+ "c-dev-da-0011": {
+  "client_id": "c-dev-da-0011",
+  "name": "Client 0011",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 15,
+  "total_spent": 48006,
+  "hire_rate": 0.54
+ },
+ "c-dev-da-0012": {
+  "client_id": "c-dev-da-0012",
+  "name": "Client 0012",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 13,
+  "total_spent": 25582,
+  "hire_rate": 0.31
+ },
+ "c-dev-da-0013": {
+  "client_id": "c-dev-da-0013",
+  "name": "Client 0013",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 27,
+  "total_spent": 13841,
+  "hire_rate": 0.44
+ },
+ "c-dev-da-0014": {
+  "client_id": "c-dev-da-0014",
+  "name": "Client 0014",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 9,
+  "total_spent": 30705,
+  "hire_rate": 0.91
+ },
+ "c-dev-da-0015": {
+  "client_id": "c-dev-da-0015",
+  "name": "Client 0015",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 25,
+  "total_spent": 7665,
+  "hire_rate": 0.51
+ },
+ "c-dev-da-0016": {
+  "client_id": "c-dev-da-0016",
+  "name": "Client 0016",
+  "payment_verified": false,
+  "average_rating": 4.9,
+  "completed_projects": 14,
+  "total_spent": 48141,
+  "hire_rate": 0.9
+ },
+ "c-dev-da-0017": {
+  "client_id": "c-dev-da-0017",
+  "name": "Client 0017",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 29,
+  "total_spent": 53774,
+  "hire_rate": 0.82
+ },
+ "c-dev-da-0018": {
+  "client_id": "c-dev-da-0018",
+  "name": "Client 0018",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 9,
+  "total_spent": 51848,
+  "hire_rate": 0.53
+ },
+ "c-dev-da-0019": {
+  "client_id": "c-dev-da-0019",
+  "name": "Client 0019",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 17,
+  "total_spent": 38100,
+  "hire_rate": 0.91
+ },
+ "c-dev-da-0020": {
+  "client_id": "c-dev-da-0020",
+  "name": "Client 0020",
+  "payment_verified": false,
+  "average_rating": 3.9,
+  "completed_projects": 18,
+  "total_spent": 36052,
+  "hire_rate": 0.35
+ },
+ "c-dev-da-0021": {
+  "client_id": "c-dev-da-0021",
+  "name": "Client 0021",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 12,
+  "total_spent": 44651,
+  "hire_rate": 0.67
+ },
+ "c-dev-da-0022": {
+  "client_id": "c-dev-da-0022",
+  "name": "Client 0022",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 7,
+  "total_spent": 51199,
+  "hire_rate": 0.57
+ },
+ "c-dev-da-0023": {
+  "client_id": "c-dev-da-0023",
+  "name": "Client 0023",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 30,
+  "total_spent": 3077,
+  "hire_rate": 0.94
+ },
+ "c-dev-da-0024": {
+  "client_id": "c-dev-da-0024",
+  "name": "Client 0024",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 21,
+  "total_spent": 13556,
+  "hire_rate": 0.46
+ },
+ "c-dev-da-0025": {
+  "client_id": "c-dev-da-0025",
+  "name": "Client 0025",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 10,
+  "total_spent": 26801,
+  "hire_rate": 0.83
+ },
+ "c-dev-da-0026": {
+  "client_id": "c-dev-da-0026",
+  "name": "Client 0026",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 12,
+  "total_spent": 12979,
+  "hire_rate": 0.66
+ },
+ "c-dev-da-0027": {
+  "client_id": "c-dev-da-0027",
+  "name": "Client 0027",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 28,
+  "total_spent": 59444,
+  "hire_rate": 0.36
+ },
+ "c-dev-da-0028": {
+  "client_id": "c-dev-da-0028",
+  "name": "Client 0028",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 40,
+  "total_spent": 27907,
+  "hire_rate": 0.6
+ },
+ "c-dev-da-0029": {
+  "client_id": "c-dev-da-0029",
+  "name": "Client 0029",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 36,
+  "total_spent": 4855,
+  "hire_rate": 0.93
+ },
+ "c-dev-da-0030": {
+  "client_id": "c-dev-da-0030",
+  "name": "Client 0030",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 38,
+  "total_spent": 12486,
+  "hire_rate": 0.5
+ },
+ "c-dev-da-0031": {
+  "client_id": "c-dev-da-0031",
+  "name": "Client 0031",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 36,
+  "total_spent": 53494,
+  "hire_rate": 0.71
+ },
+ "c-dev-da-0032": {
+  "client_id": "c-dev-da-0032",
+  "name": "Client 0032",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 20,
+  "total_spent": 35580,
+  "hire_rate": 0.42
+ },
+ "c-dev-da-0033": {
+  "client_id": "c-dev-da-0033",
+  "name": "Client 0033",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 40,
+  "total_spent": 41021,
+  "hire_rate": 0.81
+ },
+ "c-dev-da-0034": {
+  "client_id": "c-dev-da-0034",
+  "name": "Client 0034",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 31,
+  "total_spent": 19377,
+  "hire_rate": 0.79
+ },
+ "c-dev-da-0035": {
+  "client_id": "c-dev-da-0035",
+  "name": "Client 0035",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 6,
+  "total_spent": 35956,
+  "hire_rate": 0.45
+ },
+ "c-dev-da-0036": {
+  "client_id": "c-dev-da-0036",
+  "name": "Client 0036",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 22,
+  "total_spent": 4188,
+  "hire_rate": 0.37
+ },
+ "c-dev-da-0037": {
+  "client_id": "c-dev-da-0037",
+  "name": "Client 0037",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 37,
+  "total_spent": 51082,
+  "hire_rate": 0.7
+ },
+ "c-dev-da-0038": {
+  "client_id": "c-dev-da-0038",
+  "name": "Client 0038",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 34,
+  "total_spent": 30039,
+  "hire_rate": 0.37
+ },
+ "c-dev-da-0039": {
+  "client_id": "c-dev-da-0039",
+  "name": "Client 0039",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 37,
+  "total_spent": 31112,
+  "hire_rate": 0.42
+ },
+ "c-dev-da-0040": {
+  "client_id": "c-dev-da-0040",
+  "name": "Client 0040",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 11,
+  "total_spent": 16647,
+  "hire_rate": 0.91
+ },
+ "c-dev-da-0041": {
+  "client_id": "c-dev-da-0041",
+  "name": "Client 0041",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 7,
+  "total_spent": 55207,
+  "hire_rate": 0.87
+ },
+ "c-dev-da-0042": {
+  "client_id": "c-dev-da-0042",
+  "name": "Client 0042",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 28,
+  "total_spent": 841,
+  "hire_rate": 0.32
+ },
+ "c-dev-da-0043": {
+  "client_id": "c-dev-da-0043",
+  "name": "Client 0043",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 6,
+  "total_spent": 48908,
+  "hire_rate": 0.3
+ },
+ "c-dev-da-0044": {
+  "client_id": "c-dev-da-0044",
+  "name": "Client 0044",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 36,
+  "total_spent": 58191,
+  "hire_rate": 0.85
+ },
+ "c-dev-da-0045": {
+  "client_id": "c-dev-da-0045",
+  "name": "Client 0045",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 23,
+  "total_spent": 50762,
+  "hire_rate": 0.86
+ },
+ "c-dev-da-0046": {
+  "client_id": "c-dev-da-0046",
+  "name": "Client 0046",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 31,
+  "total_spent": 4760,
+  "hire_rate": 0.43
+ },
+ "c-dev-da-0047": {
+  "client_id": "c-dev-da-0047",
+  "name": "Client 0047",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 28,
+  "total_spent": 5754,
+  "hire_rate": 0.86
+ },
+ "c-dev-da-0048": {
+  "client_id": "c-dev-da-0048",
+  "name": "Client 0048",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 20,
+  "total_spent": 19080,
+  "hire_rate": 0.83
+ },
+ "c-dev-da-0049": {
+  "client_id": "c-dev-da-0049",
+  "name": "Client 0049",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 19,
+  "total_spent": 17207,
+  "hire_rate": 0.61
+ },
+ "c-dev-da-0050": {
+  "client_id": "c-dev-da-0050",
+  "name": "Client 0050",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 36,
+  "total_spent": 25939,
+  "hire_rate": 0.65
+ },
+ "c-dev-da-0051": {
+  "client_id": "c-dev-da-0051",
+  "name": "Client 0051",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 20,
+  "total_spent": 58085,
+  "hire_rate": 0.59
+ },
+ "c-dev-da-0052": {
+  "client_id": "c-dev-da-0052",
+  "name": "Client 0052",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 26,
+  "total_spent": 11653,
+  "hire_rate": 0.37
+ },
+ "c-dev-da-0053": {
+  "client_id": "c-dev-da-0053",
+  "name": "Client 0053",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 1,
+  "total_spent": 31840,
+  "hire_rate": 0.44
+ },
+ "c-dev-da-0054": {
+  "client_id": "c-dev-da-0054",
+  "name": "Client 0054",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 18,
+  "total_spent": 15092,
+  "hire_rate": 0.45
+ },
+ "c-dev-da-0055": {
+  "client_id": "c-dev-da-0055",
+  "name": "Client 0055",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 13,
+  "total_spent": 28162,
+  "hire_rate": 0.53
+ },
+ "c-dev-da-0056": {
+  "client_id": "c-dev-da-0056",
+  "name": "Client 0056",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 8,
+  "total_spent": 57192,
+  "hire_rate": 0.35
+ },
+ "c-dev-da-0057": {
+  "client_id": "c-dev-da-0057",
+  "name": "Client 0057",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 25,
+  "total_spent": 54380,
+  "hire_rate": 0.62
+ },
+ "c-dev-da-0058": {
+  "client_id": "c-dev-da-0058",
+  "name": "Client 0058",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 18,
+  "total_spent": 48893,
+  "hire_rate": 0.49
+ },
+ "c-dev-da-0059": {
+  "client_id": "c-dev-da-0059",
+  "name": "Client 0059",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 30,
+  "total_spent": 59515,
+  "hire_rate": 0.4
+ },
+ "c-dev-da-0060": {
+  "client_id": "c-dev-da-0060",
+  "name": "Client 0060",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 3,
+  "total_spent": 49174,
+  "hire_rate": 0.81
+ },
+ "c-dev-da-0061": {
+  "client_id": "c-dev-da-0061",
+  "name": "Client 0061",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 27,
+  "total_spent": 35019,
+  "hire_rate": 0.54
+ },
+ "c-dev-da-0062": {
+  "client_id": "c-dev-da-0062",
+  "name": "Client 0062",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 36,
+  "total_spent": 56224,
+  "hire_rate": 0.36
+ },
+ "c-dev-da-0063": {
+  "client_id": "c-dev-da-0063",
+  "name": "Client 0063",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 33,
+  "total_spent": 40412,
+  "hire_rate": 0.31
+ },
+ "c-dev-da-0064": {
+  "client_id": "c-dev-da-0064",
+  "name": "Client 0064",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 21,
+  "total_spent": 29602,
+  "hire_rate": 0.79
+ },
+ "c-dev-da-0065": {
+  "client_id": "c-dev-da-0065",
+  "name": "Client 0065",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 3,
+  "total_spent": 45621,
+  "hire_rate": 0.94
+ },
+ "c-dev-da-0066": {
+  "client_id": "c-dev-da-0066",
+  "name": "Client 0066",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 20,
+  "total_spent": 51310,
+  "hire_rate": 0.44
+ },
+ "c-dev-da-0067": {
+  "client_id": "c-dev-da-0067",
+  "name": "Client 0067",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 25,
+  "total_spent": 37582,
+  "hire_rate": 0.78
+ },
+ "c-dev-da-0068": {
+  "client_id": "c-dev-da-0068",
+  "name": "Client 0068",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 18,
+  "total_spent": 55376,
+  "hire_rate": 0.69
+ },
+ "c-dev-da-0069": {
+  "client_id": "c-dev-da-0069",
+  "name": "Client 0069",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 26,
+  "total_spent": 46536,
+  "hire_rate": 0.74
+ },
+ "c-dev-da-0070": {
+  "client_id": "c-dev-da-0070",
+  "name": "Client 0070",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 21,
+  "total_spent": 42243,
+  "hire_rate": 0.94
+ },
+ "c-dev-da-0071": {
+  "client_id": "c-dev-da-0071",
+  "name": "Client 0071",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 20,
+  "total_spent": 2838,
+  "hire_rate": 0.58
+ },
+ "c-dev-da-0072": {
+  "client_id": "c-dev-da-0072",
+  "name": "Client 0072",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 25,
+  "total_spent": 40437,
+  "hire_rate": 0.89
+ },
+ "c-dev-da-0073": {
+  "client_id": "c-dev-da-0073",
+  "name": "Client 0073",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 22,
+  "total_spent": 37706,
+  "hire_rate": 0.61
+ },
+ "c-dev-da-0074": {
+  "client_id": "c-dev-da-0074",
+  "name": "Client 0074",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 21,
+  "total_spent": 46469,
+  "hire_rate": 0.68
+ },
+ "c-dev-da-0075": {
+  "client_id": "c-dev-da-0075",
+  "name": "Client 0075",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 6,
+  "total_spent": 46483,
+  "hire_rate": 0.41
+ },
+ "c-dev-da-0076": {
+  "client_id": "c-dev-da-0076",
+  "name": "Client 0076",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 39,
+  "total_spent": 24951,
+  "hire_rate": 0.35
+ },
+ "c-dev-da-0077": {
+  "client_id": "c-dev-da-0077",
+  "name": "Client 0077",
+  "payment_verified": false,
+  "average_rating": 2.5,
+  "completed_projects": 0,
+  "total_spent": 34,
+  "hire_rate": 0.13
+ },
+ "c-dev-da-0078": {
+  "client_id": "c-dev-da-0078",
+  "name": "Client 0078",
+  "payment_verified": false,
+  "average_rating": 3.1,
+  "completed_projects": 0,
+  "total_spent": 77,
+  "hire_rate": 0.17
+ },
+ "c-dev-da-0079": {
+  "client_id": "c-dev-da-0079",
+  "name": "Client 0079",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 40,
+  "total_spent": 29869,
+  "hire_rate": 0.85
+ },
+ "c-dev-da-0080": {
+  "client_id": "c-dev-da-0080",
+  "name": "Client 0080",
+  "payment_verified": false,
+  "average_rating": 3.5,
+  "completed_projects": 1,
+  "total_spent": 122,
+  "hire_rate": 0.01
+ },
+ "c-dev-da-0081": {
+  "client_id": "c-dev-da-0081",
+  "name": "Client 0081",
+  "payment_verified": false,
+  "average_rating": 1.8,
+  "completed_projects": 0,
+  "total_spent": 166,
+  "hire_rate": 0.11
+ },
+ "c-dev-da-0082": {
+  "client_id": "c-dev-da-0082",
+  "name": "Client 0082",
+  "payment_verified": false,
+  "average_rating": 1.9,
+  "completed_projects": 0,
+  "total_spent": 105,
+  "hire_rate": 0.18
+ },
+ "c-dev-da-0083": {
+  "client_id": "c-dev-da-0083",
+  "name": "Client 0083",
+  "payment_verified": false,
+  "average_rating": 1.9,
+  "completed_projects": 2,
+  "total_spent": 133,
+  "hire_rate": 0.04
+ },
+ "c-dev-da-0084": {
+  "client_id": "c-dev-da-0084",
+  "name": "Client 0084",
+  "payment_verified": false,
+  "average_rating": 1.9,
+  "completed_projects": 1,
+  "total_spent": 92,
+  "hire_rate": 0.17
+ },
+ "c-dev-da-0085": {
+  "client_id": "c-dev-da-0085",
+  "name": "Client 0085",
+  "payment_verified": false,
+  "average_rating": 3.5,
+  "completed_projects": 2,
+  "total_spent": 189,
+  "hire_rate": 0.15
+ },
+ "c-dev-da-0086": {
+  "client_id": "c-dev-da-0086",
+  "name": "Client 0086",
+  "payment_verified": false,
+  "average_rating": 1.5,
+  "completed_projects": 1,
+  "total_spent": 114,
+  "hire_rate": 0.09
+ },
+ "c-dev-da-0087": {
+  "client_id": "c-dev-da-0087",
+  "name": "Client 0087",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 16,
+  "total_spent": 24840,
+  "hire_rate": 0.66
+ },
+ "c-dev-da-0088": {
+  "client_id": "c-dev-da-0088",
+  "name": "Client 0088",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 7,
+  "total_spent": 30060,
+  "hire_rate": 0.51
+ },
+ "c-dev-da-0089": {
+  "client_id": "c-dev-da-0089",
+  "name": "Client 0089",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 37,
+  "total_spent": 49788,
+  "hire_rate": 0.76
+ },
+ "c-dev-da-0090": {
+  "client_id": "c-dev-da-0090",
+  "name": "Client 0090",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 14,
+  "total_spent": 13204,
+  "hire_rate": 0.91
+ },
+ "c-dev-da-0091": {
+  "client_id": "c-dev-da-0091",
+  "name": "Client 0091",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 25,
+  "total_spent": 18434,
+  "hire_rate": 0.88
+ },
+ "c-dev-da-0092": {
+  "client_id": "c-dev-da-0092",
+  "name": "Client 0092",
+  "payment_verified": false,
+  "average_rating": 4.2,
+  "completed_projects": 23,
+  "total_spent": 47403,
+  "hire_rate": 0.71
+ },
+ "c-dev-da-0093": {
+  "client_id": "c-dev-da-0093",
+  "name": "Client 0093",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 14,
+  "total_spent": 47800,
+  "hire_rate": 0.36
+ },
+ "c-dev-da-0094": {
+  "client_id": "c-dev-da-0094",
+  "name": "Client 0094",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 31,
+  "total_spent": 10566,
+  "hire_rate": 0.92
+ },
+ "c-dev-da-0095": {
+  "client_id": "c-dev-da-0095",
+  "name": "Client 0095",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 14,
+  "total_spent": 36016,
+  "hire_rate": 0.77
+ },
+ "c-dev-da-0096": {
+  "client_id": "c-dev-da-0096",
+  "name": "Client 0096",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 16,
+  "total_spent": 55526,
+  "hire_rate": 0.54
+ },
+ "c-dev-da-0097": {
+  "client_id": "c-dev-da-0097",
+  "name": "Client 0097",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 22,
+  "total_spent": 15808,
+  "hire_rate": 0.37
+ },
+ "c-dev-da-0098": {
+  "client_id": "c-dev-da-0098",
+  "name": "Client 0098",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 7,
+  "total_spent": 20269,
+  "hire_rate": 0.73
+ },
+ "c-dev-da-0099": {
+  "client_id": "c-dev-da-0099",
+  "name": "Client 0099",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 28,
+  "total_spent": 54272,
+  "hire_rate": 0.51
+ },
+ "c-dev-da-0100": {
+  "client_id": "c-dev-da-0100",
+  "name": "Client 0100",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 19,
+  "total_spent": 45771,
+  "hire_rate": 0.57
+ },
+ "c-dev-da-0101": {
+  "client_id": "c-dev-da-0101",
+  "name": "Client 0101",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 16,
+  "total_spent": 37197,
+  "hire_rate": 0.6
+ },
+ "c-dev-da-0102": {
+  "client_id": "c-dev-da-0102",
+  "name": "Client 0102",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 14,
+  "total_spent": 32187,
+  "hire_rate": 0.88
+ },
+ "c-dev-da-0103": {
+  "client_id": "c-dev-da-0103",
+  "name": "Client 0103",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 39,
+  "total_spent": 40599,
+  "hire_rate": 0.92
+ },
+ "c-dev-da-0104": {
+  "client_id": "c-dev-da-0104",
+  "name": "Client 0104",
+  "payment_verified": false,
+  "average_rating": 4.5,
+  "completed_projects": 37,
+  "total_spent": 49320,
+  "hire_rate": 0.57
+ },
+ "c-dev-da-0105": {
+  "client_id": "c-dev-da-0105",
+  "name": "Client 0105",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 19,
+  "total_spent": 54638,
+  "hire_rate": 0.48
+ },
+ "c-dev-da-0106": {
+  "client_id": "c-dev-da-0106",
+  "name": "Client 0106",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 17,
+  "total_spent": 58937,
+  "hire_rate": 0.51
+ },
+ "c-dev-da-0107": {
+  "client_id": "c-dev-da-0107",
+  "name": "Client 0107",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 1,
+  "total_spent": 15337,
+  "hire_rate": 0.49
+ },
+ "c-dev-da-0108": {
+  "client_id": "c-dev-da-0108",
+  "name": "Client 0108",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 23,
+  "total_spent": 31384,
+  "hire_rate": 0.49
+ },
+ "c-dev-da-0109": {
+  "client_id": "c-dev-da-0109",
+  "name": "Client 0109",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 29,
+  "total_spent": 53332,
+  "hire_rate": 0.63
+ },
+ "c-dev-da-0110": {
+  "client_id": "c-dev-da-0110",
+  "name": "Client 0110",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 39,
+  "total_spent": 49251,
+  "hire_rate": 0.41
+ },
+ "c-dev-da-0111": {
+  "client_id": "c-dev-da-0111",
+  "name": "Client 0111",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 19,
+  "total_spent": 22742,
+  "hire_rate": 0.52
+ },
+ "c-dev-da-0112": {
+  "client_id": "c-dev-da-0112",
+  "name": "Client 0112",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 27,
+  "total_spent": 43495,
+  "hire_rate": 0.72
+ },
+ "c-dev-da-0113": {
+  "client_id": "c-dev-da-0113",
+  "name": "Client 0113",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 36,
+  "total_spent": 18446,
+  "hire_rate": 0.82
+ },
+ "c-dev-da-0114": {
+  "client_id": "c-dev-da-0114",
+  "name": "Client 0114",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 27,
+  "total_spent": 47386,
+  "hire_rate": 0.61
+ },
+ "c-dev-da-0115": {
+  "client_id": "c-dev-da-0115",
+  "name": "Client 0115",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 3,
+  "total_spent": 34042,
+  "hire_rate": 0.39
+ },
+ "c-dev-da-0116": {
+  "client_id": "c-dev-da-0116",
+  "name": "Client 0116",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 20,
+  "total_spent": 48219,
+  "hire_rate": 0.84
+ },
+ "c-dev-da-0117": {
+  "client_id": "c-dev-da-0117",
+  "name": "Client 0117",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 27,
+  "total_spent": 31900,
+  "hire_rate": 0.32
+ },
+ "c-dev-da-0118": {
+  "client_id": "c-dev-da-0118",
+  "name": "Client 0118",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 21,
+  "total_spent": 38603,
+  "hire_rate": 0.88
+ },
+ "c-dev-da-0119": {
+  "client_id": "c-dev-da-0119",
+  "name": "Client 0119",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 5,
+  "total_spent": 44911,
+  "hire_rate": 0.5
+ },
+ "c-dev-da-0120": {
+  "client_id": "c-dev-da-0120",
+  "name": "Client 0120",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 6,
+  "total_spent": 16946,
+  "hire_rate": 0.92
+ },
+ "c-dev-da-0121": {
+  "client_id": "c-dev-da-0121",
+  "name": "Client 0121",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 14,
+  "total_spent": 24372,
+  "hire_rate": 0.45
+ },
+ "c-dev-da-0122": {
+  "client_id": "c-dev-da-0122",
+  "name": "Client 0122",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 34,
+  "total_spent": 21155,
+  "hire_rate": 0.45
+ },
+ "c-dev-da-0123": {
+  "client_id": "c-dev-da-0123",
+  "name": "Client 0123",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 40,
+  "total_spent": 49930,
+  "hire_rate": 0.7
+ },
+ "c-dev-da-0124": {
+  "client_id": "c-dev-da-0124",
+  "name": "Client 0124",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 9,
+  "total_spent": 21498,
+  "hire_rate": 0.52
+ },
+ "c-dev-da-0125": {
+  "client_id": "c-dev-da-0125",
+  "name": "Client 0125",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 9,
+  "total_spent": 34453,
+  "hire_rate": 0.74
+ },
+ "c-dev-da-0126": {
+  "client_id": "c-dev-da-0126",
+  "name": "Client 0126",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 29,
+  "total_spent": 43754,
+  "hire_rate": 0.51
+ },
+ "c-dev-da-0127": {
+  "client_id": "c-dev-da-0127",
+  "name": "Client 0127",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 32,
+  "total_spent": 27378,
+  "hire_rate": 0.85
+ },
+ "c-dev-da-0128": {
+  "client_id": "c-dev-da-0128",
+  "name": "Client 0128",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 24,
+  "total_spent": 24655,
+  "hire_rate": 0.52
+ },
+ "c-dev-da-0129": {
+  "client_id": "c-dev-da-0129",
+  "name": "Client 0129",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 19,
+  "total_spent": 20594,
+  "hire_rate": 0.64
+ },
+ "c-dev-da-0130": {
+  "client_id": "c-dev-da-0130",
+  "name": "Client 0130",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 8,
+  "total_spent": 50596,
+  "hire_rate": 0.46
+ },
+ "c-dev-da-0131": {
+  "client_id": "c-dev-da-0131",
+  "name": "Client 0131",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 26,
+  "total_spent": 24500,
+  "hire_rate": 0.45
+ },
+ "c-dev-da-0132": {
+  "client_id": "c-dev-da-0132",
+  "name": "Client 0132",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 11,
+  "total_spent": 22353,
+  "hire_rate": 0.78
+ },
+ "c-dev-da-0133": {
+  "client_id": "c-dev-da-0133",
+  "name": "Client 0133",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 27,
+  "total_spent": 1741,
+  "hire_rate": 0.86
+ },
+ "c-dev-da-0134": {
+  "client_id": "c-dev-da-0134",
+  "name": "Client 0134",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 21,
+  "total_spent": 40319,
+  "hire_rate": 0.89
+ },
+ "c-dev-da-0135": {
+  "client_id": "c-dev-da-0135",
+  "name": "Client 0135",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 6,
+  "total_spent": 38427,
+  "hire_rate": 0.91
+ },
+ "c-dev-da-0136": {
+  "client_id": "c-dev-da-0136",
+  "name": "Client 0136",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 35,
+  "total_spent": 52870,
+  "hire_rate": 0.72
+ },
+ "c-dev-da-0137": {
+  "client_id": "c-dev-da-0137",
+  "name": "Client 0137",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 17,
+  "total_spent": 32937,
+  "hire_rate": 0.92
+ },
+ "c-dev-da-0138": {
+  "client_id": "c-dev-da-0138",
+  "name": "Client 0138",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 22,
+  "total_spent": 20067,
+  "hire_rate": 0.38
+ },
+ "c-dev-da-0139": {
+  "client_id": "c-dev-da-0139",
+  "name": "Client 0139",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 2,
+  "total_spent": 53138,
+  "hire_rate": 0.49
+ },
+ "c-dev-da-0140": {
+  "client_id": "c-dev-da-0140",
+  "name": "Client 0140",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 12,
+  "total_spent": 53425,
+  "hire_rate": 0.59
+ },
+ "c-dev-da-0141": {
+  "client_id": "c-dev-da-0141",
+  "name": "Client 0141",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 20,
+  "total_spent": 36527,
+  "hire_rate": 0.83
+ },
+ "c-dev-da-0142": {
+  "client_id": "c-dev-da-0142",
+  "name": "Client 0142",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 27,
+  "total_spent": 56871,
+  "hire_rate": 0.53
+ },
+ "c-dev-da-0143": {
+  "client_id": "c-dev-da-0143",
+  "name": "Client 0143",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 11,
+  "total_spent": 22072,
+  "hire_rate": 0.85
+ },
+ "c-dev-da-0144": {
+  "client_id": "c-dev-da-0144",
+  "name": "Client 0144",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 30,
+  "total_spent": 12818,
+  "hire_rate": 0.41
+ },
+ "c-dev-da-0145": {
+  "client_id": "c-dev-da-0145",
+  "name": "Client 0145",
+  "payment_verified": false,
+  "average_rating": 4.6,
+  "completed_projects": 24,
+  "total_spent": 11705,
+  "hire_rate": 0.41
+ },
+ "c-dev-da-0146": {
+  "client_id": "c-dev-da-0146",
+  "name": "Client 0146",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 12,
+  "total_spent": 12491,
+  "hire_rate": 0.32
+ },
+ "c-dev-da-0147": {
+  "client_id": "c-dev-da-0147",
+  "name": "Client 0147",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 23,
+  "total_spent": 40218,
+  "hire_rate": 0.57
+ },
+ "c-dev-da-0148": {
+  "client_id": "c-dev-da-0148",
+  "name": "Client 0148",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 25,
+  "total_spent": 54132,
+  "hire_rate": 0.31
+ },
+ "c-dev-da-0149": {
+  "client_id": "c-dev-da-0149",
+  "name": "Client 0149",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 7,
+  "total_spent": 29267,
+  "hire_rate": 0.66
+ },
+ "c-dev-da-0150": {
+  "client_id": "c-dev-da-0150",
+  "name": "Client 0150",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 20,
+  "total_spent": 42243,
+  "hire_rate": 0.87
+ },
+ "c-dev-da-0151": {
+  "client_id": "c-dev-da-0151",
+  "name": "Client 0151",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 37,
+  "total_spent": 47230,
+  "hire_rate": 0.81
+ },
+ "c-dev-da-0152": {
+  "client_id": "c-dev-da-0152",
+  "name": "Client 0152",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 34,
+  "total_spent": 10656,
+  "hire_rate": 0.92
+ },
+ "c-dev-da-0153": {
+  "client_id": "c-dev-da-0153",
+  "name": "Client 0153",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 35,
+  "total_spent": 29536,
+  "hire_rate": 0.48
+ },
+ "c-dev-da-0154": {
+  "client_id": "c-dev-da-0154",
+  "name": "Client 0154",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 15,
+  "total_spent": 44217,
+  "hire_rate": 0.74
+ },
+ "c-dev-da-0155": {
+  "client_id": "c-dev-da-0155",
+  "name": "Client 0155",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 20,
+  "total_spent": 46003,
+  "hire_rate": 0.64
+ },
+ "c-dev-da-0156": {
+  "client_id": "c-dev-da-0156",
+  "name": "Client 0156",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 30,
+  "total_spent": 59938,
+  "hire_rate": 0.67
+ },
+ "c-dev-da-0157": {
+  "client_id": "c-dev-da-0157",
+  "name": "Client 0157",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 13,
+  "total_spent": 35121,
+  "hire_rate": 0.59
+ },
+ "c-dev-da-0158": {
+  "client_id": "c-dev-da-0158",
+  "name": "Client 0158",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 21,
+  "total_spent": 40756,
+  "hire_rate": 0.79
+ },
+ "c-dev-da-0159": {
+  "client_id": "c-dev-da-0159",
+  "name": "Client 0159",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 29,
+  "total_spent": 43546,
+  "hire_rate": 0.8
+ },
+ "c-dev-da-0160": {
+  "client_id": "c-dev-da-0160",
+  "name": "Client 0160",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 6,
+  "total_spent": 35206,
+  "hire_rate": 0.93
+ },
+ "c-dev-da-0161": {
+  "client_id": "c-dev-da-0161",
+  "name": "Client 0161",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 33,
+  "total_spent": 11413,
+  "hire_rate": 0.62
+ },
+ "c-dev-da-0162": {
+  "client_id": "c-dev-da-0162",
+  "name": "Client 0162",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 36,
+  "total_spent": 40107,
+  "hire_rate": 0.68
+ },
+ "c-dev-da-0163": {
+  "client_id": "c-dev-da-0163",
+  "name": "Client 0163",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 24,
+  "total_spent": 40196,
+  "hire_rate": 0.9
+ },
+ "c-dev-da-0164": {
+  "client_id": "c-dev-da-0164",
+  "name": "Client 0164",
+  "payment_verified": false,
+  "average_rating": 4.6,
+  "completed_projects": 22,
+  "total_spent": 3741,
+  "hire_rate": 0.68
+ },
+ "c-dev-da-0165": {
+  "client_id": "c-dev-da-0165",
+  "name": "Client 0165",
+  "payment_verified": false,
+  "average_rating": 4.7,
+  "completed_projects": 24,
+  "total_spent": 35617,
+  "hire_rate": 0.82
+ },
+ "c-dev-da-0166": {
+  "client_id": "c-dev-da-0166",
+  "name": "Client 0166",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 25,
+  "total_spent": 36572,
+  "hire_rate": 0.84
+ },
+ "c-dev-da-0167": {
+  "client_id": "c-dev-da-0167",
+  "name": "Client 0167",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 36,
+  "total_spent": 37720,
+  "hire_rate": 0.89
+ },
+ "c-dev-da-0168": {
+  "client_id": "c-dev-da-0168",
+  "name": "Client 0168",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 19,
+  "total_spent": 45029,
+  "hire_rate": 0.56
+ },
+ "c-dev-da-0169": {
+  "client_id": "c-dev-da-0169",
+  "name": "Client 0169",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 22,
+  "total_spent": 9123,
+  "hire_rate": 0.78
+ },
+ "c-dev-da-0170": {
+  "client_id": "c-dev-da-0170",
+  "name": "Client 0170",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 26,
+  "total_spent": 3110,
+  "hire_rate": 0.8
+ },
+ "c-dev-da-0171": {
+  "client_id": "c-dev-da-0171",
+  "name": "Client 0171",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 16,
+  "total_spent": 38853,
+  "hire_rate": 0.74
+ },
+ "c-dev-da-0172": {
+  "client_id": "c-dev-da-0172",
+  "name": "Client 0172",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 26,
+  "total_spent": 25227,
+  "hire_rate": 0.31
+ },
+ "c-dev-da-0173": {
+  "client_id": "c-dev-da-0173",
+  "name": "Client 0173",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 19,
+  "total_spent": 24624,
+  "hire_rate": 0.31
+ },
+ "c-dev-da-0174": {
+  "client_id": "c-dev-da-0174",
+  "name": "Client 0174",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 6,
+  "total_spent": 7647,
+  "hire_rate": 0.71
+ },
+ "c-dev-da-0175": {
+  "client_id": "c-dev-da-0175",
+  "name": "Client 0175",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 38,
+  "total_spent": 32820,
+  "hire_rate": 0.83
+ },
+ "c-dev-da-0176": {
+  "client_id": "c-dev-da-0176",
+  "name": "Client 0176",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 19,
+  "total_spent": 10484,
+  "hire_rate": 0.78
+ },
+ "c-dev-da-0177": {
+  "client_id": "c-dev-da-0177",
+  "name": "Client 0177",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 8,
+  "total_spent": 40265,
+  "hire_rate": 0.72
+ },
+ "c-dev-da-0178": {
+  "client_id": "c-dev-da-0178",
+  "name": "Client 0178",
+  "payment_verified": false,
+  "average_rating": 1.8,
+  "completed_projects": 0,
+  "total_spent": 174,
+  "hire_rate": 0.05
+ },
+ "c-dev-da-0179": {
+  "client_id": "c-dev-da-0179",
+  "name": "Client 0179",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 14,
+  "total_spent": 6363,
+  "hire_rate": 0.34
+ },
+ "c-dev-da-0180": {
+  "client_id": "c-dev-da-0180",
+  "name": "Client 0180",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 34,
+  "total_spent": 48918,
+  "hire_rate": 0.93
+ },
+ "c-dev-da-0181": {
+  "client_id": "c-dev-da-0181",
+  "name": "Client 0181",
+  "payment_verified": false,
+  "average_rating": 1.5,
+  "completed_projects": 2,
+  "total_spent": 118,
+  "hire_rate": 0.06
+ },
+ "c-dev-da-0182": {
+  "client_id": "c-dev-da-0182",
+  "name": "Client 0182",
+  "payment_verified": false,
+  "average_rating": 2.0,
+  "completed_projects": 0,
+  "total_spent": 127,
+  "hire_rate": 0.18
+ },
+ "c-dev-da-0183": {
+  "client_id": "c-dev-da-0183",
+  "name": "Client 0183",
+  "payment_verified": false,
+  "average_rating": 2.5,
+  "completed_projects": 2,
+  "total_spent": 145,
+  "hire_rate": 0.03
+ },
+ "c-dev-da-0184": {
+  "client_id": "c-dev-da-0184",
+  "name": "Client 0184",
+  "payment_verified": false,
+  "average_rating": 2.2,
+  "completed_projects": 2,
+  "total_spent": 85,
+  "hire_rate": 0.02
+ },
+ "c-dev-da-0185": {
+  "client_id": "c-dev-da-0185",
+  "name": "Client 0185",
+  "payment_verified": false,
+  "average_rating": 1.7,
+  "completed_projects": 2,
+  "total_spent": 115,
+  "hire_rate": 0.2
+ },
+ "c-dev-da-0186": {
+  "client_id": "c-dev-da-0186",
+  "name": "Client 0186",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 27,
+  "total_spent": 28470,
+  "hire_rate": 0.88
+ },
+ "c-dev-da-0187": {
+  "client_id": "c-dev-da-0187",
+  "name": "Client 0187",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 10,
+  "total_spent": 48671,
+  "hire_rate": 0.5
+ },
+ "c-dev-da-0188": {
+  "client_id": "c-dev-da-0188",
+  "name": "Client 0188",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 17,
+  "total_spent": 43525,
+  "hire_rate": 0.36
+ },
+ "c-dev-da-0189": {
+  "client_id": "c-dev-da-0189",
+  "name": "Client 0189",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 38,
+  "total_spent": 18712,
+  "hire_rate": 0.71
+ },
+ "c-dev-da-0190": {
+  "client_id": "c-dev-da-0190",
+  "name": "Client 0190",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 38,
+  "total_spent": 21597,
+  "hire_rate": 0.61
+ },
+ "c-dev-da-0191": {
+  "client_id": "c-dev-da-0191",
+  "name": "Client 0191",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 3,
+  "total_spent": 14332,
+  "hire_rate": 0.44
+ },
+ "c-dev-da-0192": {
+  "client_id": "c-dev-da-0192",
+  "name": "Client 0192",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 21,
+  "total_spent": 21200,
+  "hire_rate": 0.82
+ },
+ "c-dev-da-0193": {
+  "client_id": "c-dev-da-0193",
+  "name": "Client 0193",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 11,
+  "total_spent": 9476,
+  "hire_rate": 0.56
+ },
+ "c-dev-da-0194": {
+  "client_id": "c-dev-da-0194",
+  "name": "Client 0194",
+  "payment_verified": false,
+  "average_rating": 5.0,
+  "completed_projects": 11,
+  "total_spent": 25127,
+  "hire_rate": 0.69
+ },
+ "c-dev-da-0195": {
+  "client_id": "c-dev-da-0195",
+  "name": "Client 0195",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 12,
+  "total_spent": 1503,
+  "hire_rate": 0.4
+ },
+ "c-dev-da-0196": {
+  "client_id": "c-dev-da-0196",
+  "name": "Client 0196",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 31,
+  "total_spent": 7018,
+  "hire_rate": 0.68
+ },
+ "c-dev-da-0197": {
+  "client_id": "c-dev-da-0197",
+  "name": "Client 0197",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 33,
+  "total_spent": 2887,
+  "hire_rate": 0.31
+ },
+ "c-dev-da-0198": {
+  "client_id": "c-dev-da-0198",
+  "name": "Client 0198",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 17,
+  "total_spent": 14861,
+  "hire_rate": 0.86
+ },
+ "c-dev-da-0199": {
+  "client_id": "c-dev-da-0199",
+  "name": "Client 0199",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 38,
+  "total_spent": 50086,
+  "hire_rate": 0.37
+ },
+ "c-live-0000": {
+  "client_id": "c-live-0000",
+  "name": "Client 0000",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 40,
+  "total_spent": 33130,
+  "hire_rate": 0.53
+ },
+ "c-live-0001": {
+  "client_id": "c-live-0001",
+  "name": "Client 0001",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 29,
+  "total_spent": 7829,
+  "hire_rate": 0.61
+ },
+ "c-live-0002": {
+  "client_id": "c-live-0002",
+  "name": "Client 0002",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 37,
+  "total_spent": 33089,
+  "hire_rate": 0.74
+ },
+ "c-live-0003": {
+  "client_id": "c-live-0003",
+  "name": "Client 0003",
+  "payment_verified": false,
+  "average_rating": 4.9,
+  "completed_projects": 39,
+  "total_spent": 15551,
+  "hire_rate": 0.58
+ },
+ "c-live-0004": {
+  "client_id": "c-live-0004",
+  "name": "Client 0004",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 38,
+  "total_spent": 38273,
+  "hire_rate": 0.84
+ },
+ "c-live-0005": {
+  "client_id": "c-live-0005",
+  "name": "Client 0005",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 20,
+  "total_spent": 23154,
+  "hire_rate": 0.46
+ },
+ "c-live-0006": {
+  "client_id": "c-live-0006",
+  "name": "Client 0006",
+  "payment_verified": false,
+  "average_rating": 2.4,
+  "completed_projects": 2,
+  "total_spent": 30,
+  "hire_rate": 0.11
+ },
+ "c-live-0007": {
+  "client_id": "c-live-0007",
+  "name": "Client 0007",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 3,
+  "total_spent": 49647,
+  "hire_rate": 0.48
+ },
+ "c-live-0008": {
+  "client_id": "c-live-0008",
+  "name": "Client 0008",
+  "payment_verified": false,
+  "average_rating": 3.6,
+  "completed_projects": 2,
+  "total_spent": 29,
+  "hire_rate": 0.02
+ },
+ "c-live-0009": {
+  "client_id": "c-live-0009",
+  "name": "Client 0009",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 1,
+  "total_spent": 21556,
+  "hire_rate": 0.56
+ },
+ "c-live-0010": {
+  "client_id": "c-live-0010",
+  "name": "Client 0010",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 1,
+  "total_spent": 39647,
+  "hire_rate": 0.76
+ },
+ "c-live-0011": {
+  "client_id": "c-live-0011",
+  "name": "Client 0011",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 26,
+  "total_spent": 42523,
+  "hire_rate": 0.71
+ },
+ "c-live-0012": {
+  "client_id": "c-live-0012",
+  "name": "Client 0012",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 15,
+  "total_spent": 12265,
+  "hire_rate": 0.77
+ },
+ "c-live-0013": {
+  "client_id": "c-live-0013",
+  "name": "Client 0013",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 11,
+  "total_spent": 41996,
+  "hire_rate": 0.47
+ },
+ "c-live-0014": {
+  "client_id": "c-live-0014",
+  "name": "Client 0014",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 35,
+  "total_spent": 48109,
+  "hire_rate": 0.75
+ },
+ "c-live-0015": {
+  "client_id": "c-live-0015",
+  "name": "Client 0015",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 18,
+  "total_spent": 20667,
+  "hire_rate": 0.76
+ },
+ "c-live-0016": {
+  "client_id": "c-live-0016",
+  "name": "Client 0016",
+  "payment_verified": false,
+  "average_rating": 4.0,
+  "completed_projects": 7,
+  "total_spent": 54384,
+  "hire_rate": 0.33
+ },
+ "c-live-0017": {
+  "client_id": "c-live-0017",
+  "name": "Client 0017",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 21,
+  "total_spent": 38334,
+  "hire_rate": 0.3
+ },
+ "c-live-0018": {
+  "client_id": "c-live-0018",
+  "name": "Client 0018",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 2,
+  "total_spent": 14328,
+  "hire_rate": 0.68
+ },
+ "c-live-0019": {
+  "client_id": "c-live-0019",
+  "name": "Client 0019",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 15,
+  "total_spent": 48386,
+  "hire_rate": 0.38
+ },
+ "c-live-0020": {
+  "client_id": "c-live-0020",
+  "name": "Client 0020",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 7,
+  "total_spent": 56289,
+  "hire_rate": 0.8
+ },
+ "c-live-0021": {
+  "client_id": "c-live-0021",
+  "name": "Client 0021",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 1,
+  "total_spent": 4198,
+  "hire_rate": 0.44
+ },
+ "c-live-0022": {
+  "client_id": "c-live-0022",
+  "name": "Client 0022",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 25,
+  "total_spent": 52993,
+  "hire_rate": 0.62
+ },
+ "c-live-0023": {
+  "client_id": "c-live-0023",
+  "name": "Client 0023",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 32,
+  "total_spent": 23812,
+  "hire_rate": 0.86
+ },
+ "c-live-0024": {
+  "client_id": "c-live-0024",
+  "name": "Client 0024",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 1,
+  "total_spent": 23770,
+  "hire_rate": 0.6
+ },
+ "c-live-0025": {
+  "client_id": "c-live-0025",
+  "name": "Client 0025",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 33,
+  "total_spent": 55680,
+  "hire_rate": 0.33
+ },
+ "c-live-0026": {
+  "client_id": "c-live-0026",
+  "name": "Client 0026",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 25,
+  "total_spent": 47577,
+  "hire_rate": 0.64
+ },
+ "c-live-0027": {
+  "client_id": "c-live-0027",
+  "name": "Client 0027",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 32,
+  "total_spent": 43300,
+  "hire_rate": 0.37
+ },
+ "c-live-0028": {
+  "client_id": "c-live-0028",
+  "name": "Client 0028",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 29,
+  "total_spent": 12414,
+  "hire_rate": 0.79
+ },
+ "c-live-0029": {
+  "client_id": "c-live-0029",
+  "name": "Client 0029",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 28,
+  "total_spent": 10117,
+  "hire_rate": 0.7
+ },
+ "c-live-0030": {
+  "client_id": "c-live-0030",
+  "name": "Client 0030",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 13,
+  "total_spent": 6855,
+  "hire_rate": 0.65
+ },
+ "c-live-0031": {
+  "client_id": "c-live-0031",
+  "name": "Client 0031",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 17,
+  "total_spent": 54780,
+  "hire_rate": 0.72
+ },
+ "c-live-0032": {
+  "client_id": "c-live-0032",
+  "name": "Client 0032",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 39,
+  "total_spent": 9187,
+  "hire_rate": 0.73
+ },
+ "c-live-0033": {
+  "client_id": "c-live-0033",
+  "name": "Client 0033",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 34,
+  "total_spent": 12039,
+  "hire_rate": 0.93
+ },
+ "c-live-0034": {
+  "client_id": "c-live-0034",
+  "name": "Client 0034",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 10,
+  "total_spent": 28167,
+  "hire_rate": 0.5
+ },
+ "c-live-0035": {
+  "client_id": "c-live-0035",
+  "name": "Client 0035",
+  "payment_verified": false,
+  "average_rating": 2.4,
+  "completed_projects": 0,
+  "total_spent": 98,
+  "hire_rate": 0.04
+ },
+ "c-live-0036": {
+  "client_id": "c-live-0036",
+  "name": "Client 0036",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 8,
+  "total_spent": 45352,
+  "hire_rate": 0.47
+ },
+ "c-live-0037": {
+  "client_id": "c-live-0037",
+  "name": "Client 0037",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 14,
+  "total_spent": 48903,
+  "hire_rate": 0.78
+ },
+ "c-live-0038": {
+  "client_id": "c-live-0038",
+  "name": "Client 0038",
+  "payment_verified": false,
+  "average_rating": 2.6,
+  "completed_projects": 0,
+  "total_spent": 187,
+  "hire_rate": 0.17
+ },
+ "c-live-0039": {
+  "client_id": "c-live-0039",
+  "name": "Client 0039",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 34,
+  "total_spent": 41285,
+  "hire_rate": 0.42
+ },
+ "c-live-0040": {
+  "client_id": "c-live-0040",
+  "name": "Client 0040",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 34,
+  "total_spent": 38146,
+  "hire_rate": 0.61
+ },
+ "c-live-0041": {
+  "client_id": "c-live-0041",
+  "name": "Client 0041",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 25,
+  "total_spent": 25764,
+  "hire_rate": 0.51
+ },
+ "c-live-0042": {
+  "client_id": "c-live-0042",
+  "name": "Client 0042",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 27,
+  "total_spent": 50228,
+  "hire_rate": 0.44
+ },
+ "c-live-0043": {
+  "client_id": "c-live-0043",
+  "name": "Client 0043",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 38,
+  "total_spent": 49239,
+  "hire_rate": 0.83
+ },
+ "c-live-0044": {
+  "client_id": "c-live-0044",
+  "name": "Client 0044",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 39,
+  "total_spent": 3223,
+  "hire_rate": 0.47
+ },
+ "c-live-0045": {
+  "client_id": "c-live-0045",
+  "name": "Client 0045",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 24,
+  "total_spent": 4796,
+  "hire_rate": 0.69
+ },
+ "c-live-0046": {
+  "client_id": "c-live-0046",
+  "name": "Client 0046",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 10,
+  "total_spent": 9516,
+  "hire_rate": 0.87
+ },
+ "c-live-0047": {
+  "client_id": "c-live-0047",
+  "name": "Client 0047",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 12,
+  "total_spent": 44093,
+  "hire_rate": 0.45
+ },
+ "c-live-0048": {
+  "client_id": "c-live-0048",
+  "name": "Client 0048",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 35,
+  "total_spent": 50765,
+  "hire_rate": 0.64
+ },
+ "c-live-0049": {
+  "client_id": "c-live-0049",
+  "name": "Client 0049",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 2,
+  "total_spent": 41893,
+  "hire_rate": 0.45
+ },
+ "c-live-0050": {
+  "client_id": "c-live-0050",
+  "name": "Client 0050",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 4,
+  "total_spent": 16519,
+  "hire_rate": 0.39
+ },
+ "c-live-0051": {
+  "client_id": "c-live-0051",
+  "name": "Client 0051",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 25,
+  "total_spent": 56210,
+  "hire_rate": 0.68
+ },
+ "c-live-0052": {
+  "client_id": "c-live-0052",
+  "name": "Client 0052",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 18,
+  "total_spent": 30094,
+  "hire_rate": 0.4
+ },
+ "c-live-0053": {
+  "client_id": "c-live-0053",
+  "name": "Client 0053",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 5,
+  "total_spent": 16916,
+  "hire_rate": 0.85
+ },
+ "c-live-0054": {
+  "client_id": "c-live-0054",
+  "name": "Client 0054",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 37,
+  "total_spent": 49610,
+  "hire_rate": 0.43
+ },
+ "c-live-0055": {
+  "client_id": "c-live-0055",
+  "name": "Client 0055",
+  "payment_verified": false,
+  "average_rating": 4.2,
+  "completed_projects": 4,
+  "total_spent": 50637,
+  "hire_rate": 0.91
+ },
+ "c-live-0056": {
+  "client_id": "c-live-0056",
+  "name": "Client 0056",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 24,
+  "total_spent": 2041,
+  "hire_rate": 0.39
+ },
+ "c-live-0057": {
+  "client_id": "c-live-0057",
+  "name": "Client 0057",
+  "payment_verified": false,
+  "average_rating": 4.3,
+  "completed_projects": 40,
+  "total_spent": 6436,
+  "hire_rate": 0.66
+ },
+ "c-live-0058": {
+  "client_id": "c-live-0058",
+  "name": "Client 0058",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 16,
+  "total_spent": 24812,
+  "hire_rate": 0.95
+ },
+ "c-live-0059": {
+  "client_id": "c-live-0059",
+  "name": "Client 0059",
+  "payment_verified": true,
+  "average_rating": 4.8,
+  "completed_projects": 24,
+  "total_spent": 56901,
+  "hire_rate": 0.71
+ },
+ "c-live-0060": {
+  "client_id": "c-live-0060",
+  "name": "Client 0060",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 4,
+  "total_spent": 16819,
+  "hire_rate": 0.7
+ },
+ "c-live-0061": {
+  "client_id": "c-live-0061",
+  "name": "Client 0061",
+  "payment_verified": true,
+  "average_rating": 4.5,
+  "completed_projects": 17,
+  "total_spent": 37524,
+  "hire_rate": 0.58
+ },
+ "c-live-0062": {
+  "client_id": "c-live-0062",
+  "name": "Client 0062",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 33,
+  "total_spent": 15166,
+  "hire_rate": 0.34
+ },
+ "c-live-0063": {
+  "client_id": "c-live-0063",
+  "name": "Client 0063",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 27,
+  "total_spent": 23415,
+  "hire_rate": 0.84
+ },
+ "c-live-0064": {
+  "client_id": "c-live-0064",
+  "name": "Client 0064",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 21,
+  "total_spent": 30907,
+  "hire_rate": 0.69
+ },
+ "c-live-0065": {
+  "client_id": "c-live-0065",
+  "name": "Client 0065",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 6,
+  "total_spent": 45279,
+  "hire_rate": 0.64
+ },
+ "c-live-0066": {
+  "client_id": "c-live-0066",
+  "name": "Client 0066",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 22,
+  "total_spent": 33533,
+  "hire_rate": 0.67
+ },
+ "c-live-0067": {
+  "client_id": "c-live-0067",
+  "name": "Client 0067",
+  "payment_verified": true,
+  "average_rating": 3.9,
+  "completed_projects": 28,
+  "total_spent": 58823,
+  "hire_rate": 0.93
+ },
+ "c-live-0068": {
+  "client_id": "c-live-0068",
+  "name": "Client 0068",
+  "payment_verified": true,
+  "average_rating": 4.1,
+  "completed_projects": 4,
+  "total_spent": 16880,
+  "hire_rate": 0.67
+ },
+ "c-live-0069": {
+  "client_id": "c-live-0069",
+  "name": "Client 0069",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 5,
+  "total_spent": 28676,
+  "hire_rate": 0.69
+ },
+ "c-live-0070": {
+  "client_id": "c-live-0070",
+  "name": "Client 0070",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 36,
+  "total_spent": 55974,
+  "hire_rate": 0.49
+ },
+ "c-live-0071": {
+  "client_id": "c-live-0071",
+  "name": "Client 0071",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 38,
+  "total_spent": 35086,
+  "hire_rate": 0.68
+ },
+ "c-live-0072": {
+  "client_id": "c-live-0072",
+  "name": "Client 0072",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 32,
+  "total_spent": 40172,
+  "hire_rate": 0.86
+ },
+ "c-live-0073": {
+  "client_id": "c-live-0073",
+  "name": "Client 0073",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 27,
+  "total_spent": 49713,
+  "hire_rate": 0.36
+ },
+ "c-live-0074": {
+  "client_id": "c-live-0074",
+  "name": "Client 0074",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 37,
+  "total_spent": 25402,
+  "hire_rate": 0.79
+ },
+ "c-live-0075": {
+  "client_id": "c-live-0075",
+  "name": "Client 0075",
+  "payment_verified": true,
+  "average_rating": 4.0,
+  "completed_projects": 7,
+  "total_spent": 42372,
+  "hire_rate": 0.83
+ },
+ "c-live-0076": {
+  "client_id": "c-live-0076",
+  "name": "Client 0076",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 8,
+  "total_spent": 20606,
+  "hire_rate": 0.31
+ },
+ "c-live-0077": {
+  "client_id": "c-live-0077",
+  "name": "Client 0077",
+  "payment_verified": true,
+  "average_rating": 4.3,
+  "completed_projects": 27,
+  "total_spent": 47189,
+  "hire_rate": 0.75
+ },
+ "c-live-0078": {
+  "client_id": "c-live-0078",
+  "name": "Client 0078",
+  "payment_verified": false,
+  "average_rating": 4.4,
+  "completed_projects": 14,
+  "total_spent": 26046,
+  "hire_rate": 0.59
+ },
+ "c-live-0079": {
+  "client_id": "c-live-0079",
+  "name": "Client 0079",
+  "payment_verified": false,
+  "average_rating": 4.8,
+  "completed_projects": 32,
+  "total_spent": 43972,
+  "hire_rate": 0.47
+ },
+ "c-live-0080": {
+  "client_id": "c-live-0080",
+  "name": "Client 0080",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 38,
+  "total_spent": 45498,
+  "hire_rate": 0.37
+ },
+ "c-live-0081": {
+  "client_id": "c-live-0081",
+  "name": "Client 0081",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 37,
+  "total_spent": 14325,
+  "hire_rate": 0.94
+ },
+ "c-live-0082": {
+  "client_id": "c-live-0082",
+  "name": "Client 0082",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 21,
+  "total_spent": 10797,
+  "hire_rate": 0.84
+ },
+ "c-live-0083": {
+  "client_id": "c-live-0083",
+  "name": "Client 0083",
+  "payment_verified": true,
+  "average_rating": 4.7,
+  "completed_projects": 17,
+  "total_spent": 13946,
+  "hire_rate": 0.73
+ },
+ "c-live-0084": {
+  "client_id": "c-live-0084",
+  "name": "Client 0084",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 2,
+  "total_spent": 37093,
+  "hire_rate": 0.43
+ },
+ "c-live-0085": {
+  "client_id": "c-live-0085",
+  "name": "Client 0085",
+  "payment_verified": true,
+  "average_rating": 4.4,
+  "completed_projects": 35,
+  "total_spent": 30851,
+  "hire_rate": 0.39
+ },
+ "c-live-0086": {
+  "client_id": "c-live-0086",
+  "name": "Client 0086",
+  "payment_verified": true,
+  "average_rating": 4.9,
+  "completed_projects": 19,
+  "total_spent": 19038,
+  "hire_rate": 0.34
+ },
+ "c-live-0087": {
+  "client_id": "c-live-0087",
+  "name": "Client 0087",
+  "payment_verified": true,
+  "average_rating": 4.6,
+  "completed_projects": 25,
+  "total_spent": 9848,
+  "hire_rate": 0.38
+ },
+ "c-live-0088": {
+  "client_id": "c-live-0088",
+  "name": "Client 0088",
+  "payment_verified": true,
+  "average_rating": 4.2,
+  "completed_projects": 30,
+  "total_spent": 36401,
+  "hire_rate": 0.58
+ },
+ "c-live-0089": {
+  "client_id": "c-live-0089",
+  "name": "Client 0089",
+  "payment_verified": true,
+  "average_rating": 5.0,
+  "completed_projects": 31,
+  "total_spent": 25065,
+  "hire_rate": 0.43
+ }
+}

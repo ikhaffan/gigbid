@@ -1,0 +1,3508 @@
+[
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "skills": [
+   "React",
+   "Tailwind CSS",
+   "AWS"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Loyalty programme for a fintech company",
+  "outcome": "cut manual review time by 22%",
+  "evidence_id": "web_developer-p01-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p01.md",
+  "summary": "A fintech client needed a loyalty programme. I delivered it using React and Tailwind CSS. The work also involved running it in the cloud with backups. I wrote a handover guide and trained two staff members. The result cut manual review time by 22%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "skills": [
+   "React",
+   "Tailwind CSS",
+   "AWS"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Loyalty programme for a fintech company",
+  "outcome": null,
+  "evidence_id": "web_developer-p01-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p01/README.md",
+  "summary": "loyalty-programme repository. Setup, configuration and tests. Stack: Tailwind CSS, AWS. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "skills": [
+   "React",
+   "Tailwind CSS",
+   "AWS"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Loyalty programme for a fintech company",
+  "outcome": null,
+  "evidence_id": "web_developer-p01-code",
+  "type": "code",
+  "source": "repos/web_developer-p01/main",
+  "summary": "import { useState } from 'react'\n// className='grid gap-4 md:grid-cols-2'\nimport { S3Client } from '@aws-sdk/client-s3'\n# loyalty programme entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "skills": [
+   "React",
+   "Tailwind CSS",
+   "AWS"
+  ],
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "title": "Loyalty programme for a fintech company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p01-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a snappy single page front end. Would hire again for our loyalty programme."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "skills": [
+   "Next.js",
+   "Stripe",
+   "Node.js"
+  ],
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "title": "Clinic scheduler for a real estate company",
+  "outcome": "saved the team 15 hours a month",
+  "evidence_id": "web_developer-p02-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p02.md",
+  "summary": "A real estate client needed a clinic scheduler. I delivered it using Next.js and Stripe. The work also involved a JavaScript backend. I wrote a handover guide and trained two staff members. The result saved the team 15 hours a month."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "skills": [
+   "Next.js",
+   "Stripe",
+   "Node.js"
+  ],
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "title": "Clinic scheduler for a real estate company",
+  "outcome": null,
+  "evidence_id": "web_developer-p02-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p02/README.md",
+  "summary": "clinic-scheduler repository. Setup, configuration and tests. Stack: Stripe, Node.js. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "skills": [
+   "Next.js",
+   "Stripe",
+   "Node.js"
+  ],
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "title": "Clinic scheduler for a real estate company",
+  "outcome": null,
+  "evidence_id": "web_developer-p02-code",
+  "type": "code",
+  "source": "repos/web_developer-p02/main",
+  "summary": "import { NextResponse } from 'next/server'\nimport Stripe from 'stripe'\nimport express from 'express'\n# clinic scheduler entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "skills": [
+   "Next.js",
+   "Stripe",
+   "Node.js"
+  ],
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "title": "Clinic scheduler for a real estate company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p02-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a marketing site with fast first load. Would hire again for our clinic scheduler."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "skills": [
+   "TypeScript",
+   "Redis",
+   "WebSockets",
+   "Playwright"
+  ],
+  "date": "2024-05",
+  "client_industry": "energy",
+  "title": "Supplier portal for a energy company",
+  "outcome": "cut manual review time by 47%",
+  "evidence_id": "web_developer-p03-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p03.md",
+  "summary": "A energy client needed a supplier portal. I delivered it using TypeScript and Redis. The work also involved live updates without refreshing and end to end browser tests. I wrote a handover guide and trained two staff members. The result cut manual review time by 47%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "skills": [
+   "TypeScript",
+   "Redis",
+   "WebSockets",
+   "Playwright"
+  ],
+  "date": "2024-05",
+  "client_industry": "energy",
+  "title": "Supplier portal for a energy company",
+  "outcome": null,
+  "evidence_id": "web_developer-p03-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p03/README.md",
+  "summary": "supplier-portal repository. Setup, configuration and tests. Stack: Redis, WebSockets, Playwright. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "skills": [
+   "TypeScript",
+   "Redis",
+   "WebSockets",
+   "Playwright"
+  ],
+  "date": "2024-05",
+  "client_industry": "energy",
+  "title": "Supplier portal for a energy company",
+  "outcome": null,
+  "evidence_id": "web_developer-p03-code",
+  "type": "code",
+  "source": "repos/web_developer-p03/main",
+  "summary": "type Props = { id: string }\nimport Redis from 'ioredis'\nimport { Server } from 'socket.io'\nimport { test } from '@playwright/test'\n# supplier portal entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "skills": [
+   "TypeScript",
+   "Redis",
+   "WebSockets",
+   "Playwright"
+  ],
+  "date": "2024-05",
+  "client_industry": "energy",
+  "title": "Supplier portal for a energy company",
+  "outcome": "4 stars",
+  "evidence_id": "web_developer-p03-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on catching bugs before the browser does. Would hire again for our supplier portal."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "skills": [
+   "Node.js",
+   "TypeScript",
+   "Playwright",
+   "Redis"
+  ],
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "title": "Inventory planner for a healthcare company",
+  "outcome": "reduced page load time by 36%",
+  "evidence_id": "web_developer-p04-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p04.md",
+  "summary": "A healthcare client needed a inventory planner. I delivered it using Node.js and TypeScript. The work also involved end to end browser tests and keeping sessions fast under load. I wrote a handover guide and trained two staff members. The result reduced page load time by 36%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "skills": [
+   "Node.js",
+   "TypeScript",
+   "Playwright",
+   "Redis"
+  ],
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "title": "Inventory planner for a healthcare company",
+  "outcome": null,
+  "evidence_id": "web_developer-p04-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p04/README.md",
+  "summary": "inventory-planner repository. Setup, configuration and tests. Stack: TypeScript, Playwright, Redis. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "skills": [
+   "Node.js",
+   "TypeScript",
+   "Playwright",
+   "Redis"
+  ],
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "title": "Inventory planner for a healthcare company",
+  "outcome": null,
+  "evidence_id": "web_developer-p04-code",
+  "type": "code",
+  "source": "repos/web_developer-p04/main",
+  "summary": "import express from 'express'\ntype Props = { id: string }\nimport { test } from '@playwright/test'\nimport Redis from 'ioredis'\n# inventory planner entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "skills": [
+   "Node.js",
+   "TypeScript",
+   "Playwright",
+   "Redis"
+  ],
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "title": "Inventory planner for a healthcare company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p04-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a JavaScript backend. Would hire again for our inventory planner."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "skills": [
+   "PostgreSQL",
+   "TypeScript",
+   "Node.js"
+  ],
+  "date": "2025-12",
+  "client_industry": "education",
+  "title": "Booking portal for a education company",
+  "outcome": "lowered error reports by 54%",
+  "evidence_id": "web_developer-p05-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p05.md",
+  "summary": "A education client needed a booking portal. I delivered it using PostgreSQL and TypeScript. The work also involved a JavaScript backend. I wrote a handover guide and trained two staff members. The result lowered error reports by 54%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "skills": [
+   "PostgreSQL",
+   "TypeScript",
+   "Node.js"
+  ],
+  "date": "2025-12",
+  "client_industry": "education",
+  "title": "Booking portal for a education company",
+  "outcome": null,
+  "evidence_id": "web_developer-p05-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p05/README.md",
+  "summary": "booking-portal repository. Setup, configuration and tests. Stack: TypeScript, Node.js. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "skills": [
+   "PostgreSQL",
+   "TypeScript",
+   "Node.js"
+  ],
+  "date": "2025-12",
+  "client_industry": "education",
+  "title": "Booking portal for a education company",
+  "outcome": null,
+  "evidence_id": "web_developer-p05-code",
+  "type": "code",
+  "source": "repos/web_developer-p05/main",
+  "summary": "import { Pool } from 'pg'\ntype Props = { id: string }\nimport express from 'express'\n# booking portal entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "skills": [
+   "PostgreSQL",
+   "TypeScript",
+   "Node.js"
+  ],
+  "date": "2025-12",
+  "client_industry": "education",
+  "title": "Booking portal for a education company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p05-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a reliable relational database. Would hire again for our booking portal."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "skills": [
+   "Stripe",
+   "Playwright",
+   "TypeScript"
+  ],
+  "date": "2025-11",
+  "client_industry": "travel",
+  "title": "Route planner for a travel company",
+  "outcome": "handled 54k records a day",
+  "evidence_id": "web_developer-p06-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p06.md",
+  "summary": "A travel client needed a route planner. I delivered it using Stripe and Playwright. The work also involved typed front end code we can maintain. I wrote a handover guide and trained two staff members. The result handled 54k records a day."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "skills": [
+   "Stripe",
+   "Playwright",
+   "TypeScript"
+  ],
+  "date": "2025-11",
+  "client_industry": "travel",
+  "title": "Route planner for a travel company",
+  "outcome": null,
+  "evidence_id": "web_developer-p06-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p06/README.md",
+  "summary": "route-planner repository. Setup, configuration and tests. Stack: Playwright, TypeScript. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "skills": [
+   "Stripe",
+   "Playwright",
+   "TypeScript"
+  ],
+  "date": "2025-11",
+  "client_industry": "travel",
+  "title": "Route planner for a travel company",
+  "outcome": null,
+  "evidence_id": "web_developer-p06-code",
+  "type": "code",
+  "source": "repos/web_developer-p06/main",
+  "summary": "import Stripe from 'stripe'\nimport { test } from '@playwright/test'\ntype Props = { id: string }\n# route planner entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "skills": [
+   "Stripe",
+   "Playwright",
+   "TypeScript"
+  ],
+  "date": "2025-11",
+  "client_industry": "travel",
+  "title": "Route planner for a travel company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p06-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on taking card payments and subscriptions. Would hire again for our route planner."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "skills": [
+   "GraphQL",
+   "Node.js",
+   "Tailwind CSS",
+   "Redis"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Tutor matching service for a telecom company",
+  "outcome": "handled 48k records a day",
+  "evidence_id": "web_developer-p07-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p07.md",
+  "summary": "A telecom client needed a tutor matching service. I delivered it using GraphQL and Node.js. The work also involved a clean responsive look and keeping sessions fast under load. I wrote a handover guide and trained two staff members. The result handled 48k records a day."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "skills": [
+   "GraphQL",
+   "Node.js",
+   "Tailwind CSS",
+   "Redis"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Tutor matching service for a telecom company",
+  "outcome": null,
+  "evidence_id": "web_developer-p07-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p07/README.md",
+  "summary": "tutor-matching-service repository. Setup, configuration and tests. Stack: Node.js, Tailwind CSS, Redis. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "skills": [
+   "GraphQL",
+   "Node.js",
+   "Tailwind CSS",
+   "Redis"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Tutor matching service for a telecom company",
+  "outcome": null,
+  "evidence_id": "web_developer-p07-code",
+  "type": "code",
+  "source": "repos/web_developer-p07/main",
+  "summary": "import { gql } from 'graphql-tag'\nimport express from 'express'\n// className='grid gap-4 md:grid-cols-2'\nimport Redis from 'ioredis'\n# tutor matching service entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "skills": [
+   "GraphQL",
+   "Node.js",
+   "Tailwind CSS",
+   "Redis"
+  ],
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "title": "Tutor matching service for a telecom company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p07-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a flexible query layer for mobile and web. Would hire again for our tutor matching service."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "skills": [
+   "Tailwind CSS",
+   "GraphQL",
+   "React"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": "saved the team 58 hours a month",
+  "evidence_id": "web_developer-p08-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p08.md",
+  "summary": "A retail client needed a refund checker. I delivered it using Tailwind CSS and GraphQL. The work also involved an interactive interface in the browser. I wrote a handover guide and trained two staff members. The result saved the team 58 hours a month."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "skills": [
+   "Tailwind CSS",
+   "GraphQL",
+   "React"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": null,
+  "evidence_id": "web_developer-p08-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p08/README.md",
+  "summary": "refund-checker repository. Setup, configuration and tests. Stack: GraphQL, React. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "skills": [
+   "Tailwind CSS",
+   "GraphQL",
+   "React"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": null,
+  "evidence_id": "web_developer-p08-code",
+  "type": "code",
+  "source": "repos/web_developer-p08/main",
+  "summary": "// className='grid gap-4 md:grid-cols-2'\nimport { gql } from 'graphql-tag'\nimport { useState } from 'react'\n# refund checker entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "skills": [
+   "Tailwind CSS",
+   "GraphQL",
+   "React"
+  ],
+  "date": "2023-04",
+  "client_industry": "retail",
+  "title": "Refund checker for a retail company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p08-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on matching our Figma design on every screen size. Would hire again for our refund checker."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "skills": [
+   "Playwright",
+   "React",
+   "TypeScript"
+  ],
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "title": "Tenant app for a logistics company",
+  "outcome": "lowered error reports by 47%",
+  "evidence_id": "web_developer-p09-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p09.md",
+  "summary": "A logistics client needed a tenant app. I delivered it using Playwright and React. The work also involved typed front end code we can maintain. I wrote a handover guide and trained two staff members. The result lowered error reports by 47%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "skills": [
+   "Playwright",
+   "React",
+   "TypeScript"
+  ],
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "title": "Tenant app for a logistics company",
+  "outcome": null,
+  "evidence_id": "web_developer-p09-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p09/README.md",
+  "summary": "tenant-app repository. Setup, configuration and tests. Stack: React, TypeScript. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "skills": [
+   "Playwright",
+   "React",
+   "TypeScript"
+  ],
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "title": "Tenant app for a logistics company",
+  "outcome": null,
+  "evidence_id": "web_developer-p09-code",
+  "type": "code",
+  "source": "repos/web_developer-p09/main",
+  "summary": "import { test } from '@playwright/test'\nimport { useState } from 'react'\ntype Props = { id: string }\n# tenant app entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "skills": [
+   "Playwright",
+   "React",
+   "TypeScript"
+  ],
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "title": "Tenant app for a logistics company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p09-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on end to end browser tests. Would hire again for our tenant app."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "skills": [
+   "AWS",
+   "PostgreSQL",
+   "TypeScript"
+  ],
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "title": "Fleet monitor for a fintech company",
+  "outcome": "saved the team 17 hours a month",
+  "evidence_id": "web_developer-p10-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p10.md",
+  "summary": "A fintech client needed a fleet monitor. I delivered it using AWS and PostgreSQL. The work also involved catching bugs before the browser does. I wrote a handover guide and trained two staff members. The result saved the team 17 hours a month."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "skills": [
+   "AWS",
+   "PostgreSQL",
+   "TypeScript"
+  ],
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "title": "Fleet monitor for a fintech company",
+  "outcome": null,
+  "evidence_id": "web_developer-p10-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p10/README.md",
+  "summary": "fleet-monitor repository. Setup, configuration and tests. Stack: PostgreSQL, TypeScript. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "skills": [
+   "AWS",
+   "PostgreSQL",
+   "TypeScript"
+  ],
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "title": "Fleet monitor for a fintech company",
+  "outcome": null,
+  "evidence_id": "web_developer-p10-code",
+  "type": "code",
+  "source": "repos/web_developer-p10/main",
+  "summary": "import { S3Client } from '@aws-sdk/client-s3'\nimport { Pool } from 'pg'\ntype Props = { id: string }\n# fleet monitor entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "skills": [
+   "AWS",
+   "PostgreSQL",
+   "TypeScript"
+  ],
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "title": "Fleet monitor for a fintech company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p10-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on hosting that scales with traffic. Would hire again for our fleet monitor."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "skills": [
+   "Redis",
+   "React",
+   "Tailwind CSS"
+  ],
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "title": "Support inbox for a real estate company",
+  "outcome": "lowered error reports by 18%",
+  "evidence_id": "web_developer-p11-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p11.md",
+  "summary": "A real estate client needed a support inbox. I delivered it using Redis and React. The work also involved matching our Figma design on every screen size. I wrote a handover guide and trained two staff members. The result lowered error reports by 18%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "skills": [
+   "Redis",
+   "React",
+   "Tailwind CSS"
+  ],
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "title": "Support inbox for a real estate company",
+  "outcome": null,
+  "evidence_id": "web_developer-p11-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p11/README.md",
+  "summary": "support-inbox repository. Setup, configuration and tests. Stack: React, Tailwind CSS. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "skills": [
+   "Redis",
+   "React",
+   "Tailwind CSS"
+  ],
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "title": "Support inbox for a real estate company",
+  "outcome": null,
+  "evidence_id": "web_developer-p11-code",
+  "type": "code",
+  "source": "repos/web_developer-p11/main",
+  "summary": "import Redis from 'ioredis'\nimport { useState } from 'react'\n// className='grid gap-4 md:grid-cols-2'\n# support inbox entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "skills": [
+   "Redis",
+   "React",
+   "Tailwind CSS"
+  ],
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "title": "Support inbox for a real estate company",
+  "outcome": "4 stars",
+  "evidence_id": "web_developer-p11-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on keeping sessions fast under load. Would hire again for our support inbox."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "skills": [
+   "React",
+   "GraphQL",
+   "WebSockets",
+   "Next.js"
+  ],
+  "date": "2025-10",
+  "client_industry": "energy",
+  "title": "Property listings for a energy company",
+  "outcome": "lowered error reports by 17%",
+  "evidence_id": "web_developer-p12-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p12.md",
+  "summary": "A energy client needed a property listings. I delivered it using React and GraphQL. The work also involved live updates without refreshing and a marketing site with fast first load. I wrote a handover guide and trained two staff members. The result lowered error reports by 17%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "skills": [
+   "React",
+   "GraphQL",
+   "WebSockets",
+   "Next.js"
+  ],
+  "date": "2025-10",
+  "client_industry": "energy",
+  "title": "Property listings for a energy company",
+  "outcome": null,
+  "evidence_id": "web_developer-p12-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p12/README.md",
+  "summary": "property-listings repository. Setup, configuration and tests. Stack: GraphQL, WebSockets, Next.js. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "skills": [
+   "React",
+   "GraphQL",
+   "WebSockets",
+   "Next.js"
+  ],
+  "date": "2025-10",
+  "client_industry": "energy",
+  "title": "Property listings for a energy company",
+  "outcome": null,
+  "evidence_id": "web_developer-p12-code",
+  "type": "code",
+  "source": "repos/web_developer-p12/main",
+  "summary": "import { useState } from 'react'\nimport { gql } from 'graphql-tag'\nimport { Server } from 'socket.io'\nimport { NextResponse } from 'next/server'\n# property listings entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "skills": [
+   "React",
+   "GraphQL",
+   "WebSockets",
+   "Next.js"
+  ],
+  "date": "2025-10",
+  "client_industry": "energy",
+  "title": "Property listings for a energy company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p12-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a snappy single page front end. Would hire again for our property listings."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "skills": [
+   "React",
+   "GraphQL",
+   "Redis",
+   "Tailwind CSS"
+  ],
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "title": "Meter readings hub for a healthcare company",
+  "outcome": "cut manual review time by 59%",
+  "evidence_id": "web_developer-p13-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p13.md",
+  "summary": "A healthcare client needed a meter readings hub. I delivered it using React and GraphQL. The work also involved caching slow pages and matching our Figma design on every screen size. I wrote a handover guide and trained two staff members. The result cut manual review time by 59%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "skills": [
+   "React",
+   "GraphQL",
+   "Redis",
+   "Tailwind CSS"
+  ],
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "title": "Meter readings hub for a healthcare company",
+  "outcome": null,
+  "evidence_id": "web_developer-p13-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p13/README.md",
+  "summary": "meter-readings-hub repository. Setup, configuration and tests. Stack: GraphQL, Redis, Tailwind CSS. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "skills": [
+   "React",
+   "GraphQL",
+   "Redis",
+   "Tailwind CSS"
+  ],
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "title": "Meter readings hub for a healthcare company",
+  "outcome": null,
+  "evidence_id": "web_developer-p13-code",
+  "type": "code",
+  "source": "repos/web_developer-p13/main",
+  "summary": "import { useState } from 'react'\nimport { gql } from 'graphql-tag'\nimport Redis from 'ioredis'\n// className='grid gap-4 md:grid-cols-2'\n# meter readings hub entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "skills": [
+   "React",
+   "GraphQL",
+   "Redis",
+   "Tailwind CSS"
+  ],
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "title": "Meter readings hub for a healthcare company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p13-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a snappy single page front end. Would hire again for our meter readings hub."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL"
+  ],
+  "date": "2025-09",
+  "client_industry": "education",
+  "title": "Claims intake for a education company",
+  "outcome": "raised weekly usage by 56%",
+  "evidence_id": "web_developer-p14-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p14.md",
+  "summary": "A education client needed a claims intake. I delivered it using Stripe and Next.js. The work also involved a reliable relational database. I wrote a handover guide and trained two staff members. The result raised weekly usage by 56%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL"
+  ],
+  "date": "2025-09",
+  "client_industry": "education",
+  "title": "Claims intake for a education company",
+  "outcome": null,
+  "evidence_id": "web_developer-p14-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p14/README.md",
+  "summary": "claims-intake repository. Setup, configuration and tests. Stack: Next.js, PostgreSQL. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL"
+  ],
+  "date": "2025-09",
+  "client_industry": "education",
+  "title": "Claims intake for a education company",
+  "outcome": null,
+  "evidence_id": "web_developer-p14-code",
+  "type": "code",
+  "source": "repos/web_developer-p14/main",
+  "summary": "import Stripe from 'stripe'\nimport { NextResponse } from 'next/server'\nimport { Pool } from 'pg'\n# claims intake entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL"
+  ],
+  "date": "2025-09",
+  "client_industry": "education",
+  "title": "Claims intake for a education company",
+  "outcome": "4 stars",
+  "evidence_id": "web_developer-p14-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on taking card payments and subscriptions. Would hire again for our claims intake."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "skills": [
+   "TypeScript",
+   "AWS",
+   "Tailwind CSS"
+  ],
+  "date": "2023-08",
+  "client_industry": "travel",
+  "title": "Loan review tool for a travel company",
+  "outcome": "reduced page load time by 19%",
+  "evidence_id": "web_developer-p15-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p15.md",
+  "summary": "A travel client needed a loan review tool. I delivered it using TypeScript and AWS. The work also involved a clean responsive look. I wrote a handover guide and trained two staff members. The result reduced page load time by 19%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "skills": [
+   "TypeScript",
+   "AWS",
+   "Tailwind CSS"
+  ],
+  "date": "2023-08",
+  "client_industry": "travel",
+  "title": "Loan review tool for a travel company",
+  "outcome": null,
+  "evidence_id": "web_developer-p15-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p15/README.md",
+  "summary": "loan-review-tool repository. Setup, configuration and tests. Stack: AWS, Tailwind CSS. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "skills": [
+   "TypeScript",
+   "AWS",
+   "Tailwind CSS"
+  ],
+  "date": "2023-08",
+  "client_industry": "travel",
+  "title": "Loan review tool for a travel company",
+  "outcome": null,
+  "evidence_id": "web_developer-p15-code",
+  "type": "code",
+  "source": "repos/web_developer-p15/main",
+  "summary": "type Props = { id: string }\nimport { S3Client } from '@aws-sdk/client-s3'\n// className='grid gap-4 md:grid-cols-2'\n# loan review tool entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "skills": [
+   "TypeScript",
+   "AWS",
+   "Tailwind CSS"
+  ],
+  "date": "2023-08",
+  "client_industry": "travel",
+  "title": "Loan review tool for a travel company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p15-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on catching bugs before the browser does. Would hire again for our loan review tool."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "skills": [
+   "Node.js",
+   "Playwright",
+   "WebSockets",
+   "AWS"
+  ],
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "title": "Course catalogue for a telecom company",
+  "outcome": "handled 27k records a day",
+  "evidence_id": "web_developer-p16-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p16.md",
+  "summary": "A telecom client needed a course catalogue. I delivered it using Node.js and Playwright. The work also involved real time chat between users and running it in the cloud with backups. I wrote a handover guide and trained two staff members. The result handled 27k records a day."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "skills": [
+   "Node.js",
+   "Playwright",
+   "WebSockets",
+   "AWS"
+  ],
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "title": "Course catalogue for a telecom company",
+  "outcome": null,
+  "evidence_id": "web_developer-p16-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p16/README.md",
+  "summary": "course-catalogue repository. Setup, configuration and tests. Stack: Playwright, WebSockets, AWS. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "skills": [
+   "Node.js",
+   "Playwright",
+   "WebSockets",
+   "AWS"
+  ],
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "title": "Course catalogue for a telecom company",
+  "outcome": null,
+  "evidence_id": "web_developer-p16-code",
+  "type": "code",
+  "source": "repos/web_developer-p16/main",
+  "summary": "import express from 'express'\nimport { test } from '@playwright/test'\nimport { Server } from 'socket.io'\nimport { S3Client } from '@aws-sdk/client-s3'\n# course catalogue entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "skills": [
+   "Node.js",
+   "Playwright",
+   "WebSockets",
+   "AWS"
+  ],
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "title": "Course catalogue for a telecom company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p16-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a JavaScript backend. Would hire again for our course catalogue."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL",
+   "GraphQL"
+  ],
+  "date": "2024-08",
+  "client_industry": "retail",
+  "title": "Returns desk for a retail company",
+  "outcome": "raised weekly usage by 46%",
+  "evidence_id": "web_developer-p17-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p17.md",
+  "summary": "A retail client needed a returns desk. I delivered it using Stripe and Next.js. The work also involved a reliable relational database and a flexible query layer for mobile and web. I wrote a handover guide and trained two staff members. The result raised weekly usage by 46%."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL",
+   "GraphQL"
+  ],
+  "date": "2024-08",
+  "client_industry": "retail",
+  "title": "Returns desk for a retail company",
+  "outcome": null,
+  "evidence_id": "web_developer-p17-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p17/README.md",
+  "summary": "returns-desk repository. Setup, configuration and tests. Stack: Next.js, PostgreSQL, GraphQL. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL",
+   "GraphQL"
+  ],
+  "date": "2024-08",
+  "client_industry": "retail",
+  "title": "Returns desk for a retail company",
+  "outcome": null,
+  "evidence_id": "web_developer-p17-code",
+  "type": "code",
+  "source": "repos/web_developer-p17/main",
+  "summary": "import Stripe from 'stripe'\nimport { NextResponse } from 'next/server'\nimport { Pool } from 'pg'\nimport { gql } from 'graphql-tag'\n# returns desk entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "skills": [
+   "Stripe",
+   "Next.js",
+   "PostgreSQL",
+   "GraphQL"
+  ],
+  "date": "2024-08",
+  "client_industry": "retail",
+  "title": "Returns desk for a retail company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p17-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on taking card payments and subscriptions. Would hire again for our returns desk."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "skills": [
+   "Stripe",
+   "AWS",
+   "TypeScript",
+   "WebSockets"
+  ],
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "title": "Churn watch for a logistics company",
+  "outcome": "saved the team 22 hours a month",
+  "evidence_id": "web_developer-p18-case",
+  "type": "case_study",
+  "source": "cases/web_developer-p18.md",
+  "summary": "A logistics client needed a churn watch. I delivered it using Stripe and AWS. The work also involved catching bugs before the browser does and live updates without refreshing. I wrote a handover guide and trained two staff members. The result saved the team 22 hours a month."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "skills": [
+   "Stripe",
+   "AWS",
+   "TypeScript",
+   "WebSockets"
+  ],
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "title": "Churn watch for a logistics company",
+  "outcome": null,
+  "evidence_id": "web_developer-p18-readme",
+  "type": "repo_readme",
+  "source": "repos/web_developer-p18/README.md",
+  "summary": "churn-watch repository. Setup, configuration and tests. Stack: AWS, TypeScript, WebSockets. Run make dev, then open the local address."
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "skills": [
+   "Stripe",
+   "AWS",
+   "TypeScript",
+   "WebSockets"
+  ],
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "title": "Churn watch for a logistics company",
+  "outcome": null,
+  "evidence_id": "web_developer-p18-code",
+  "type": "code",
+  "source": "repos/web_developer-p18/main",
+  "summary": "import Stripe from 'stripe'\nimport { S3Client } from '@aws-sdk/client-s3'\ntype Props = { id: string }\nimport { Server } from 'socket.io'\n# churn watch entry point"
+ },
+ {
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "skills": [
+   "Stripe",
+   "AWS",
+   "TypeScript",
+   "WebSockets"
+  ],
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "title": "Churn watch for a logistics company",
+  "outcome": "5 stars",
+  "evidence_id": "web_developer-p18-review",
+  "type": "review",
+  "source": "marketplace review",
+  "summary": "Client review: good communication and solid work on a checkout flow with monthly plans. Would hire again for our churn watch."
+ },
+ {
+  "evidence_id": "web_developer-prop001",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions end to end browser tests. I did this for a logistics client with Playwright; it lowered error reports by 47%.",
+  "outcome": "replied",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop002",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know PostgreSQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop003",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop004",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know GraphQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop005",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions end to end browser tests. I did this for a travel client with Playwright; it handled 54k records a day.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop006",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know GraphQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop007",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop008",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "type": "past_proposal",
+  "skills": [
+   "WebSockets"
+  ],
+  "title": "Past proposal: WebSockets work",
+  "summary": "Your brief mentions live updates without refreshing. I did this for a energy client with WebSockets; it cut manual review time by 47%.",
+  "outcome": "replied",
+  "date": "2024-05",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop009",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "Your brief mentions a JavaScript backend. I did this for a education client with Node.js; it lowered error reports by 54%.",
+  "outcome": "won",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop010",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "Your brief mentions a marketing site with fast first load. I did this for a retail client with Next.js; it raised weekly usage by 46%.",
+  "outcome": "won",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop011",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "Your brief mentions caching slow pages. I did this for a energy client with Redis; it cut manual review time by 47%.",
+  "outcome": "ignored",
+  "date": "2024-05",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop012",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop013",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Playwright and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop014",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "type": "past_proposal",
+  "skills": [
+   "AWS"
+  ],
+  "title": "Past proposal: AWS work",
+  "summary": "Your brief mentions hosting that scales with traffic. I did this for a telecom client with AWS; it handled 27k records a day.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop015",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop016",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Node.js and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop017",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions a checkout flow with monthly plans. I did this for a retail client with Stripe; it raised weekly usage by 46%.",
+  "outcome": "won",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop018",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "AWS"
+  ],
+  "title": "Past proposal: AWS work",
+  "summary": "Your brief mentions hosting that scales with traffic. I did this for a travel client with AWS; it reduced page load time by 19%.",
+  "outcome": "replied",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop019",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions catching bugs before the browser does. I did this for a logistics client with TypeScript; it lowered error reports by 47%.",
+  "outcome": "won",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop020",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Redis and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop021",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "Your brief mentions a clean responsive look. I did this for a travel client with Tailwind CSS; it reduced page load time by 19%.",
+  "outcome": "won",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop022",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a travel client with TypeScript; it reduced page load time by 19%.",
+  "outcome": "replied",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop023",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "Your brief mentions keeping sessions fast under load. I did this for a telecom client with Redis; it handled 48k records a day.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop024",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop025",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop026",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "Your brief mentions keeping sessions fast under load. I did this for a real estate client with Redis; it lowered error reports by 18%.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop027",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "Your brief mentions a clean responsive look. I did this for a real estate client with Tailwind CSS; it lowered error reports by 18%.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop028",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop029",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a travel client with Stripe; it handled 54k records a day.",
+  "outcome": "won",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop030",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a real estate client with Stripe; it saved the team 15 hours a month.",
+  "outcome": "won",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop031",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "Your brief mentions keeping sessions fast under load. I did this for a healthcare client with Redis; it reduced page load time by 36%.",
+  "outcome": "ignored",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop032",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions automated checks that click through the site. I did this for a travel client with Playwright; it handled 54k records a day.",
+  "outcome": "won",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop033",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "Your brief mentions matching our Figma design on every screen size. I did this for a healthcare client with Tailwind CSS; it cut manual review time by 59%.",
+  "outcome": "ignored",
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop034",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a education client with Stripe; it raised weekly usage by 56%.",
+  "outcome": "won",
+  "date": "2025-09",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop035",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "Your brief mentions server rendered pages that rank on Google. I did this for a energy client with Next.js; it lowered error reports by 17%.",
+  "outcome": "ignored",
+  "date": "2025-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop036",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Node.js and many other tools.",
+  "outcome": "replied",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop037",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "type": "past_proposal",
+  "skills": [
+   "WebSockets"
+  ],
+  "title": "Past proposal: WebSockets work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know WebSockets and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop038",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Redis and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop039",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "Your brief mentions a marketing site with fast first load. I did this for a retail client with Next.js; it raised weekly usage by 46%.",
+  "outcome": "replied",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop040",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop041",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions end to end browser tests. I did this for a telecom client with Playwright; it handled 27k records a day.",
+  "outcome": "replied",
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop042",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Next.js and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop043",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "Your brief mentions an interactive interface in the browser. I did this for a fintech client with React; it cut manual review time by 22%.",
+  "outcome": "won",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop044",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a travel client with TypeScript; it handled 54k records a day.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop045",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions end to end browser tests. I did this for a logistics client with Playwright; it lowered error reports by 47%.",
+  "outcome": "replied",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop046",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a education client with TypeScript; it lowered error reports by 54%.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop047",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop048",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Node.js and many other tools.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop049",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop050",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "replied",
+  "date": "2025-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop051",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-09",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop052",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop053",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know GraphQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop054",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions a checkout flow with monthly plans. I did this for a retail client with Stripe; it raised weekly usage by 46%.",
+  "outcome": "won",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop055",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop056",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "Your brief mentions a reliable relational database. I did this for a education client with PostgreSQL; it lowered error reports by 54%.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop057",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop058",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Playwright and many other tools.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop059",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "Your brief mentions a clean responsive look. I did this for a travel client with Tailwind CSS; it reduced page load time by 19%.",
+  "outcome": "replied",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop060",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop061",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop062",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop063",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop064",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know PostgreSQL and many other tools.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop065",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know GraphQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop066",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions one endpoint where clients ask for the fields they need. I did this for a telecom client with GraphQL; it handled 48k records a day.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop067",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop068",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "type": "past_proposal",
+  "skills": [
+   "WebSockets"
+  ],
+  "title": "Past proposal: WebSockets work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know WebSockets and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop069",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a fintech client with TypeScript; it saved the team 17 hours a month.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop070",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Redis and many other tools.",
+  "outcome": "replied",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop071",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions a flexible query layer for mobile and web. I did this for a healthcare client with GraphQL; it cut manual review time by 59%.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop072",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "Your brief mentions caching slow pages. I did this for a energy client with Redis; it cut manual review time by 47%.",
+  "outcome": "ignored",
+  "date": "2024-05",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop073",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "replied",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop074",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop075",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Node.js and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop076",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p16",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Playwright and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-04",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop077",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions automated checks that click through the site. I did this for a healthcare client with Playwright; it reduced page load time by 36%.",
+  "outcome": "replied",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop078",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "AWS"
+  ],
+  "title": "Past proposal: AWS work",
+  "summary": "Your brief mentions hosting that scales with traffic. I did this for a travel client with AWS; it reduced page load time by 19%.",
+  "outcome": "replied",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop079",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "Your brief mentions a marketing site with fast first load. I did this for a retail client with Next.js; it raised weekly usage by 46%.",
+  "outcome": "won",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop080",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop081",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Next.js and many other tools.",
+  "outcome": "replied",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop082",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "Your brief mentions moving our data out of spreadsheets into tables. I did this for a retail client with PostgreSQL; it raised weekly usage by 46%.",
+  "outcome": "ignored",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop083",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop084",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a real estate client with Stripe; it saved the team 15 hours a month.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop085",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "won",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop086",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop087",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "Your brief mentions an event driven API server. I did this for a healthcare client with Node.js; it reduced page load time by 36%.",
+  "outcome": "ignored",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop088",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions one endpoint where clients ask for the fields they need. I did this for a energy client with GraphQL; it lowered error reports by 17%.",
+  "outcome": "won",
+  "date": "2025-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop089",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions a flexible query layer for mobile and web. I did this for a retail client with GraphQL; it raised weekly usage by 46%.",
+  "outcome": "replied",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop090",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "Your brief mentions matching our Figma design on every screen size. I did this for a travel client with Tailwind CSS; it reduced page load time by 19%.",
+  "outcome": "replied",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop091",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know GraphQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop092",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop093",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "Your brief mentions a reliable relational database. I did this for a fintech client with PostgreSQL; it saved the team 17 hours a month.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop094",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "Your brief mentions an interactive interface in the browser. I did this for a logistics client with React; it lowered error reports by 47%.",
+  "outcome": "replied",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop095",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "Your brief mentions a JavaScript backend. I did this for a real estate client with Node.js; it saved the team 15 hours a month.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop096",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions catching bugs before the browser does. I did this for a logistics client with TypeScript; it lowered error reports by 47%.",
+  "outcome": "ignored",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop097",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p13",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions a flexible query layer for mobile and web. I did this for a healthcare client with GraphQL; it cut manual review time by 59%.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop098",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop099",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop100",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop101",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-09",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop102",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a retail client with Stripe; it raised weekly usage by 46%.",
+  "outcome": "ignored",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop103",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "replied",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop104",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "Your brief mentions an interactive interface in the browser. I did this for a retail client with React; it saved the team 58 hours a month.",
+  "outcome": "ignored",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop105",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Next.js and many other tools.",
+  "outcome": "replied",
+  "date": "2025-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop106",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop107",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions automated checks that click through the site. I did this for a logistics client with Playwright; it lowered error reports by 47%.",
+  "outcome": "won",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop108",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop109",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions automated checks that click through the site. I did this for a travel client with Playwright; it handled 54k records a day.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop110",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "type": "past_proposal",
+  "skills": [
+   "AWS"
+  ],
+  "title": "Past proposal: AWS work",
+  "summary": "Your brief mentions hosting that scales with traffic. I did this for a fintech client with AWS; it saved the team 17 hours a month.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop111",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p10",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "Your brief mentions a reliable relational database. I did this for a fintech client with PostgreSQL; it saved the team 17 hours a month.",
+  "outcome": "replied",
+  "date": "2024-10",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop112",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "type": "past_proposal",
+  "skills": [
+   "WebSockets"
+  ],
+  "title": "Past proposal: WebSockets work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know WebSockets and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-05",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop113",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions a checkout flow with monthly plans. I did this for a real estate client with Stripe; it saved the team 15 hours a month.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop114",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p15",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-08",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop115",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions one endpoint where clients ask for the fields they need. I did this for a retail client with GraphQL; it raised weekly usage by 46%.",
+  "outcome": "ignored",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop116",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Tailwind CSS and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop117",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop118",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop119",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "Your brief mentions a marketing site with fast first load. I did this for a real estate client with Next.js; it saved the team 15 hours a month.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop120",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "PostgreSQL"
+  ],
+  "title": "Past proposal: PostgreSQL work",
+  "summary": "Your brief mentions moving our data out of spreadsheets into tables. I did this for a education client with PostgreSQL; it lowered error reports by 54%.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop121",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "ignored",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop122",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p12",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Next.js and many other tools.",
+  "outcome": "replied",
+  "date": "2025-10",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop123",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Tailwind CSS"
+  ],
+  "title": "Past proposal: Tailwind CSS work",
+  "summary": "Your brief mentions matching our Figma design on every screen size. I did this for a real estate client with Tailwind CSS; it lowered error reports by 18%.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop124",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know GraphQL and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop125",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop126",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know TypeScript and many other tools.",
+  "outcome": "won",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop127",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "Your brief mentions a JavaScript backend. I did this for a education client with Node.js; it lowered error reports by 54%.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop128",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "Your brief mentions an interactive interface in the browser. I did this for a logistics client with React; it lowered error reports by 47%.",
+  "outcome": "ignored",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop129",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "type": "past_proposal",
+  "skills": [
+   "WebSockets"
+  ],
+  "title": "Past proposal: WebSockets work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know WebSockets and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-05",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop130",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a logistics client with TypeScript; it lowered error reports by 47%.",
+  "outcome": "ignored",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop131",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Playwright and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop132",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "Your brief mentions an event driven API server. I did this for a real estate client with Node.js; it saved the team 15 hours a month.",
+  "outcome": "ignored",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop133",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a logistics client with TypeScript; it lowered error reports by 47%.",
+  "outcome": "replied",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop134",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p04",
+  "type": "past_proposal",
+  "skills": [
+   "TypeScript"
+  ],
+  "title": "Past proposal: TypeScript work",
+  "summary": "Your brief mentions typed front end code we can maintain. I did this for a healthcare client with TypeScript; it reduced page load time by 36%.",
+  "outcome": "replied",
+  "date": "2026-09",
+  "client_industry": "healthcare",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop135",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p03",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Redis and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-05",
+  "client_industry": "energy",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop136",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p07",
+  "type": "past_proposal",
+  "skills": [
+   "GraphQL"
+  ],
+  "title": "Past proposal: GraphQL work",
+  "summary": "Your brief mentions one endpoint where clients ask for the fields they need. I did this for a telecom client with GraphQL; it handled 48k records a day.",
+  "outcome": "won",
+  "date": "2025-05",
+  "client_industry": "telecom",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop137",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p18",
+  "type": "past_proposal",
+  "skills": [
+   "WebSockets"
+  ],
+  "title": "Past proposal: WebSockets work",
+  "summary": "Your brief mentions live updates without refreshing. I did this for a logistics client with WebSockets; it saved the team 22 hours a month.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop138",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p14",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a education client with Stripe; it raised weekly usage by 56%.",
+  "outcome": "replied",
+  "date": "2025-09",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop139",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "replied",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop140",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p09",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2024-04",
+  "client_industry": "logistics",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop141",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p08",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "Your brief mentions a snappy single page front end. I did this for a retail client with React; it saved the team 58 hours a month.",
+  "outcome": "replied",
+  "date": "2023-04",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop142",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p17",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions a checkout flow with monthly plans. I did this for a retail client with Stripe; it raised weekly usage by 46%.",
+  "outcome": "replied",
+  "date": "2024-08",
+  "client_industry": "retail",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop143",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know React and many other tools.",
+  "outcome": "ignored",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop144",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p01",
+  "type": "past_proposal",
+  "skills": [
+   "React"
+  ],
+  "title": "Past proposal: React work",
+  "summary": "Your brief mentions a snappy single page front end. I did this for a fintech client with React; it cut manual review time by 22%.",
+  "outcome": "replied",
+  "date": "2025-12",
+  "client_industry": "fintech",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop145",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Playwright"
+  ],
+  "title": "Past proposal: Playwright work",
+  "summary": "Your brief mentions automated checks that click through the site. I did this for a travel client with Playwright; it handled 54k records a day.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop146",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p11",
+  "type": "past_proposal",
+  "skills": [
+   "Redis"
+  ],
+  "title": "Past proposal: Redis work",
+  "summary": "Your brief mentions caching slow pages. I did this for a real estate client with Redis; it lowered error reports by 18%.",
+  "outcome": "won",
+  "date": "2023-01",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop147",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Stripe and many other tools.",
+  "outcome": "ignored",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop148",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p06",
+  "type": "past_proposal",
+  "skills": [
+   "Stripe"
+  ],
+  "title": "Past proposal: Stripe work",
+  "summary": "Your brief mentions taking card payments and subscriptions. I did this for a travel client with Stripe; it handled 54k records a day.",
+  "outcome": "replied",
+  "date": "2025-11",
+  "client_industry": "travel",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop149",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p05",
+  "type": "past_proposal",
+  "skills": [
+   "Node.js"
+  ],
+  "title": "Past proposal: Node.js work",
+  "summary": "Your brief mentions an event driven API server. I did this for a education client with Node.js; it lowered error reports by 54%.",
+  "outcome": "ignored",
+  "date": "2025-12",
+  "client_industry": "education",
+  "source": "marketplace export"
+ },
+ {
+  "evidence_id": "web_developer-prop150",
+  "freelancer_id": "web_developer",
+  "project": "web_developer-p02",
+  "type": "past_proposal",
+  "skills": [
+   "Next.js"
+  ],
+  "title": "Past proposal: Next.js work",
+  "summary": "I am a motivated Full-Stack Web Developer and a perfect fit. I know Next.js and many other tools.",
+  "outcome": "replied",
+  "date": "2024-07",
+  "client_industry": "real estate",
+  "source": "marketplace export"
+ }
+]

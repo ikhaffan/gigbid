@@ -1,0 +1,41 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.next/
+dist/
+build/
+data/processed/
+var/
+apps/web/test-results/
+apps/web/playwright-report/
+*.egg-info/
+
+# secrets: only the example file is ever committed
+.env.*
+!.env.example
+*.pem
+*.key
+
+# local data and logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.log
+.fastembed_cache/
+
+# editors, tools and operating systems
+venv/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+.coverage
+htmlcov/

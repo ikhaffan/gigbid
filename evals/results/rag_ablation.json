@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "generated": "2026-12-29 23:24",
+  "model_profile": "offline",
+  "machine": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+ },
+ "split": "holdout",
+ "jobs": 60,
+ "rows": [
+  {
+   "pipeline": "full (V3)",
+   "recall5": 0.5514,
+   "mrr": 0.7076,
+   "ndcg10": 0.6881,
+   "n": 60
+  },
+  {
+   "pipeline": "without decompose",
+   "recall5": 0.4986,
+   "mrr": 0.6254,
+   "ndcg10": 0.5665,
+   "n": 60
+  },
+  {
+   "pipeline": "without hybrid",
+   "recall5": 0.5083,
+   "mrr": 0.6844,
+   "ndcg10": 0.6704,
+   "n": 60
+  },
+  {
+   "pipeline": "without rerank",
+   "recall5": 0.5689,
+   "mrr": 0.6704,
+   "ndcg10": 0.6823,
+   "n": 60
+  }
+ ]
+}
